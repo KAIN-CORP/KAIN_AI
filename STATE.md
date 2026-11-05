@@ -2,7 +2,7 @@
 
 ## Current phase and step
 
-Phase A: CPU environment and pinned base dependencies completed in root `.venv`. Phase B: exact model/optimizer/scheduler/RNG resume is implemented and tested; 20 uninterrupted steps match 10 steps + checkpoint + 10 resumed steps. Manifest split and text streaming checks pass; memmap storage is not implemented. Tokenizer round-trip and 50 MiB throughput tests pass. Arbitrary code execution is fail-closed by default; the restricted coding grader does not call Python exec or a shell. Mock emergency stop starts latched and requires explicit operator confirmation to reset. Public camera, microphone, speaker, desktop-click, and desktop-paste entry points now stop before I/O; their old code remains behind the centralized `MOCK_ONLY` boundary. Latest root suite: 137 passed, 38 subtests; nested: 36 passed, 3 subtests. Next: verify current gates, then implement the mock tutor loop. Canonical root is `D:\KAIN CORP\KAIN_AI`; KAIN_AI and Jarvis are the same project.
+Phase A: CPU environment and pinned base dependencies completed in root `.venv`. Latest verifier: 10 PASS, 12 FAIL (2026-11-05); see `VERIFY_RESULT.json` (generated, ignored) and `VERIFICATION_LOG.md`. Passing gates include CPU tensor operation, full tests, CPU overfit, exact RNG resume, manifest split/streaming, tokenizer scale, parameter sizes, disabled code execution, mock safety, and secret scan. Missing gates: fresh clone install, full training artifact, tutor + final exam, data sources, notebooks, guide, fresh-clone audit, final report. Resume file cursor and memmap data remain deviations from the detailed phase B requirements. Latest root suite: 137 passed, 38 subtests; nested: 36 passed, 3 subtests. Next: establish licensed self-generated training data and build the bounded mock tutor loop. Canonical root is `D:\KAIN CORP\KAIN_AI`; KAIN_AI and Jarvis are the same project.
 
 ## Completed
 
@@ -23,6 +23,7 @@ Phase A: CPU environment and pinned base dependencies completed in root `.venv`.
 - Added a fail-closed arbitrary-code entry point. Tests confirm infinite-loop and memory-bomb snippets are rejected before execution, even with the opt-in flag; arbitrary execution stays disabled until a real OS sandbox exists. Focused tests: 8 passed, 7 subtests; root and nested suites pass.
 - Added a simulation-only fail-closed emergency-stop latch and zero-force/zero-speed MOCK safety limits. Tests confirm sensitive capabilities stay locked by default, stop starts latched, and reset needs explicit presence/confirmation. Focused tests: 14 passed, 14 subtests; full root and nested suites passed.
 - Placed live camera, microphone, speaker, desktop-click, and desktop-paste calls behind a central MOCK boundary. Added tests proving these entry points return before prompting, importing device packages, or writing click/paste results. Corrected README claims and expanded G10 verification to cover both the stop and boundary tests. Full root: 137 passed, 38 subtests; nested: 36 passed, 3 subtests.
+- Ran the current 22-gate verifier: 10 PASS / 12 FAIL. It re-ran both complete suites and captured the detailed real results in `VERIFICATION_LOG.md`.
 - Fixed the verifier's first-run report `NameError` and a false positive on an empty API-key setting; both fixes were followed by passing root and nested suites.
 
 ## Next step

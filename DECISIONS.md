@@ -30,3 +30,11 @@
 - **Decision:** Validate the root project's existing explicit whole-file manifest and streaming reader rather than introducing a second binary token-data pipeline alongside the dynamic-tokenizer trainer.
 - **Reason:** `train.py` already consumes only manifest train files, and `core.feed_files` streams them in bounded chunks. Tests now verify split disjointness and streamed-text ordering.
 - **Rejected alternative:** Add `train.bin`/`val.bin` files that the active trainer would not consume. This would create redundant data paths without strengthening the actual training run.
+- **Unresolved deviation:** The user specifically required `train.bin`/`val.bin` as NumPy memmaps. The current existing trainer reads manifest-pinned text streams and no memmap adapter has been integrated. G06 currently checks its actual stream/leakage guarantees, but the stricter B2 requirement remains open and is not claimed as complete.
+
+## Safety boundary
+
+- **Decision:** Keep the repository’s current public live camera, microphone, speaker, click, and paste entry points blocked by `safety.mock_boundary.MOCK_ONLY`.
+- **Reason:** The project rules require peripherals and device features to stay MOCK-only; the existing live implementations did not meet that requirement.
+- **Rejected alternative:** Leave real I/O available behind prompts. Human confirmation alone does not satisfy MOCK-only mode or provide an emergency stop.
+- **Limit:** `MockEmergencyStop` is a software simulation and cannot stop physical hardware.

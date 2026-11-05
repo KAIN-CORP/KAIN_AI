@@ -563,3 +563,51 @@ ERROR: file or directory not found: test_hardware_safety.py
 ....................................                                  [100%]
 36 passed, 3 subtests passed in 3.39s
 ```
+
+## Verifier run 2026-11-05T08:05:32.771158+00:00
+
+Command: `python.exe verify_all.py`
+
+- G01 FAIL: Python 3.11.9; in root .venv=True; pip check exit=0; unpinned requirements=False; fresh-clone requirements install recorded=False
+- G02 PASS: PyTorch 2.15.0+cpu; CPU tensor operation succeeded
+- G03 PASS: root={'passed': 137, 'subtests': 38, 'skipped': 0, 'failed': 0, 'errors': 0}, nested={'passed': 36, 'subtests': 3, 'skipped': 0, 'failed': 0, 'errors': 0}, baseline=119; exit codes root=0, nested=0
+- G04 PASS: {"elapsed_seconds": 0.27313219999996363, "final_loss": 0.00155819917563349, "initial_loss": 2.811540365219116, "loss_ratio": 0.0005542154738056029, "parameter_count": 26496, "steps": 120}
+- G05 PASS: .                                                                        [100%]
+1 passed in 2.88s
+- G06 PASS: ..                                                                       [100%]
+2 passed in 1.56s
+- G07 PASS: ..                                                                       [100%]
+2 passed in 12.85s
+- G08 PASS: ..                                                                       [100%]
+2 passed in 1.85s
+- G09 PASS: ...                                                                      [100%]
+3 passed in 4.94s
+- G10 PASS: ...                                                                      [100%]
+3 passed in 5.26s
+
+..                                                                       [100%]
+2 passed in 5.09s
+- G11 FAIL: no real reports/train_log.csv exists
+- G12 FAIL: missing or empty real training artifacts: ['loss.png', 'samples.md']
+- G13 FAIL: automated tutor loop tests and log-derived progress chart are not complete
+- G14 FAIL: no tutor interruption/resume test exists
+- G15 FAIL: EVAL_REPORT.md with per-topic and overall exam results is missing
+- G16 FAIL: tutor_report.md with measured mastery status is missing
+- G17 FAIL: DATA_SOURCES.md is missing
+- G18 FAIL: cloud\colab_train.ipynb is missing from the canonical project root
+- G19 PASS: no credential values found in tracked text; environment files are not tracked
+- G20 FAIL: TRAIN_GUIDE.md is missing
+- G21 FAIL: FRESH_CLONE_AUDIT.md is missing; independent clone/venv run has not been recorded
+- G22 FAIL: missing records: ['FINAL_REPORT.md']
+
+### Captured test command output
+
+```text
+................................................ [ 35%]
+.........................................................................................                                          [100%]
+137 passed, 38 subtests passed in 25.07s
+
+--- nested scaffold tests ---
+....................................                                  [100%]
+36 passed, 3 subtests passed in 3.38s
+```
