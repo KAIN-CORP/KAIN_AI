@@ -2,7 +2,7 @@
 
 ## Current phase and step
 
-Phase A: CPU environment and pinned base dependencies completed in root `.venv`. Actual CPU tutor run: both topics NOT_MASTERED at 0.0 after 8 rounds; held-out exam 0/100, overlap 0. That is the real result and G16 is NOT_MET after max rounds. Dataset manifests now require a license and provenance on each source record. A deterministic self-authored CC0 corpus was generated and verified (train 7,134 bytes, validation 1,826, test 1,827). Existing starter_books are not used because provenance is unknown. Latest root suite: 145 passed, 38 subtests; nested: 36 passed, 3 subtests. Next: implement real training CSV, loss plot, samples, and checkpoint outputs, then run training. Memmap and file-stream cursor resume remain open. Canonical root: `D:\KAIN CORP\KAIN_AI`.
+Phase A: CPU-only Python 3.11/PyTorch 2.15 environment works. Dataset manifests require per-file license and provenance. A deterministic CC0 demo corpus has train 7,134 bytes, validation 1,826, test 1,827. Real CPU training completed 10 passes / 49 optimizer steps on an 861,824-parameter random-init Transformer: train loss 6.004657→1.297904; validation 6.000447→1.724988; 8,211.65 tokens/s; 20 fixed-seed samples and non-empty checkpoint/chart/log saved. Actual tutor run exhausted 8 rounds per topic and scored 0/100 on the held-out exam; both topics remain NOT_MASTERED, overlap 0 (G16 NOT_MET after max rounds). Latest full suites: root 146 passed, 38 subtests; nested 36 passed, 3 subtests. Next: resume-equivalence for training-file cursor/memmap gap or proceed to notebooks and beginner guides. Canonical root is `D:\KAIN CORP\KAIN_AI`.
 
 ## Completed
 
@@ -27,6 +27,7 @@ Phase A: CPU environment and pinned base dependencies completed in root `.venv`.
 - Implemented the bounded tutor loop and tests for learnable/impossible mock students, fresh question hashes, code-only scoring, and pause/resume. The student adapter also trains/queries the actual from-scratch `AutonomousBrain`; no model mastery result has yet been claimed. Root suite: 142 passed, 38 subtests; nested: 36 passed, 3 subtests.
 - Ran the real CPU Transformer through the configured tutor curriculum. It exhausted 8 rounds/topic and measured 0/100 on the final 100-question held-out exam; both topics stayed NOT_MASTERED. Hash overlap was zero. Restored the pre-existing tracked Tutor App `tutor_state.json` after discovering the first implementation used that path, moved new resume state to `data/tutor/loop_state.json`, and reran both full suites successfully.
 - Extended the dataset manifest schema to require per-file license and provenance, updated callers/tests, and created a deterministic self-generated CC0 arithmetic corpus. Actual corpus generation and manifest verification succeeded; focused dataset tests 11 passed; full root 145 passed / nested 36 passed (no skipped tests).
+- Added actual per-run train/validation CSV measurements, log-derived loss chart, and 20 fixed-seed samples. Corrected an initial missing `time` import, reran training successfully, and recorded its real loss/throughput/checkpoint values. Latest suites: root 146 passed, nested 36 passed (no skips).
 - Fixed the verifier's first-run report `NameError` and a false positive on an empty API-key setting; both fixes were followed by passing root and nested suites.
 
 ## Next step

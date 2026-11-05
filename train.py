@@ -15,11 +15,16 @@ sources (e.g. corpus/books, corpus/code, corpus/recipes).
 from __future__ import annotations
 
 import argparse
+import csv
+from datetime import datetime, timezone
 import logging
 import os
 import sys
+import time
 from pathlib import Path
 from typing import List
+
+from PIL import Image, ImageDraw
 
 from core import AutonomousBrain
 from dataset_manifest import DEFAULT_MANIFEST, load_manifest
@@ -53,6 +58,56 @@ def _evaluate_validation(brain: AutonomousBrain, paths: List[Path]) -> dict[str,
     }
 
 
+def _append_training_row(path: Path, row: dict[str, object]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    new_file = not path.exists()
+    with path.open("a", newline="", encoding="utf-8") as stream:
+        writer = csv.DictWriter(stream, fieldnames=list(row))
+        if new_file:
+            writer.writeheader()
+        writer.writerow(row)
+
+
+def _draw_loss_chart(csv_path: Path, output_path: Path, run_id: str) -> None:
+    with csv_path.open("r", encoding="utf-8", newline="") as stream:
+        rows = [row for row in csv.DictReader(stream) if row["run_id"] == run_id]
+    width, height, pad = 800, 440, 55
+    image = Image.new("RGB", (width, height), "white")
+    draw = ImageDraw.Draw(image)
+    draw.line((pad, pad, pad, height - pad), fill="black", width=2)
+    draw.line((pad, height - pad, width - pad, height - pad), fill="black", width=2)
+    values = [float(row[key]) for row in rows for key in ("train_loss", "val_loss")]
+    low, high = min(values), max(values)
+    spread = max(high - low, 1e-9)
+    for column, color in (("train_loss", "#2563eb"), ("val_loss", "#dc2626")):
+        points = []
+        for index, row in enumerate(rows):
+            x = pad + index * (width - 2 * pad) // max(1, len(rows) - 1)
+            y = height - pad - int((float(row[column]) - low) / spread * (height - 2 * pad))
+            points.append((x, y))
+        if len(points) > 1:
+            draw.line(points, fill=color, width=3)
+        for x, y in points:
+            draw.ellipse((x - 3, y - 3, x + 3, y + 3), fill=color)
+    draw.text((pad, 18), "Blue: train loss | Red: validation loss", fill="black")
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    image.save(output_path)
+
+
+def _write_samples(brain: AutonomousBrain, output_path: Path, count: int, seed: int) -> None:
+    import torch
+
+    prompts = ["Arithmetic practice", "A sum is", "Two numbers", "Addition practice"]
+    torch.manual_seed(seed)
+    samples = [brain.generate(prompts[index % len(prompts)], max_new_tokens=20,
+                              temperature=0.8, top_k=20) for index in range(count)]
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    lines = ["# Fixed-seed KAIN_AI samples", "", f"Seed: {seed}", "",
+             "These are raw outputs from the random-init model after the recorded run.", ""]
+    lines.extend(f"{index}. {sample}" for index, sample in enumerate(samples, start=1))
+    output_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
 def _train_checkpoint(args, files: List[str], validation_paths: List[Path], log) -> int:
     if os.path.exists(args.checkpoint):
         brain = AutonomousBrain.from_checkpoint(args.checkpoint, device=args.device)
@@ -75,6 +130,17 @@ def _train_checkpoint(args, files: List[str], validation_paths: List[Path], log)
     # scores. New-brain bootstrap is drawn only from the manifest train split.
     brain.tokenizer.configure_growth(max_merges_per_expand=0, add_new_chars=False)
     validation_before = _evaluate_validation(brain, validation_paths)
+    train_probe = sample_text(files, min(50_000, max(1, sum(Path(path).stat().st_size for path in files))))
+    train_loss_before = brain.evaluate_loss(train_probe)
+    run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+    run_started = time.perf_counter()
+    _append_training_row(args.run_log, {
+        "run_id": run_id, "phase": "before", "step": brain.global_step,
+        "train_loss": f"{train_loss_before:.8f}",
+        "val_loss": f"{float(validation_before['loss']):.8f}",
+        "tokens_per_sec": 0.0, "parameters": brain.model.num_parameters(),
+        "elapsed_seconds": 0.0,
+    })
     before_cost = validation_before["metabolic_cost"]
     cost_display = f"{before_cost:.4f}" if before_cost is not None else "disabled"
     log.info("validation loss before training: %.4f | perplexity %.3f | metabolic cost %s",
@@ -99,6 +165,15 @@ def _train_checkpoint(args, files: List[str], validation_paths: List[Path], log)
                  if report.mean_metabolic_cost is not None else "disabled"),
             )
             brain.save_checkpoint(args.checkpoint)
+            validation_after_pass = _evaluate_validation(brain, validation_paths)
+            _append_training_row(args.run_log, {
+                "run_id": run_id, "phase": f"pass_{sweep + 1}", "step": brain.global_step,
+                "train_loss": f"{report.tail_mean(10):.8f}",
+                "val_loss": f"{float(validation_after_pass['loss']):.8f}",
+                "tokens_per_sec": f"{report.tokens_per_sec:.4f}",
+                "parameters": brain.model.num_parameters(),
+                "elapsed_seconds": f"{time.perf_counter() - run_started:.4f}",
+            })
         validation_after = _evaluate_validation(brain, validation_paths)
         after_cost = validation_after["metabolic_cost"]
         cost_display = f"{after_cost:.4f}" if after_cost is not None else "disabled"
@@ -116,6 +191,9 @@ def _train_checkpoint(args, files: List[str], validation_paths: List[Path], log)
 
     print("\n--- sample ---")
     print(args.prompt + brain.generate(args.prompt, max_new_tokens=200, temperature=0.8, top_k=40))
+    _draw_loss_chart(args.run_log, args.loss_plot, run_id)
+    _write_samples(brain, args.samples_output, args.sample_count, args.sample_seed)
+    print(f"Training evidence saved: {args.run_log}, {args.loss_plot}, {args.samples_output}")
     return 0
 
 
@@ -140,6 +218,11 @@ def main() -> int:
                         help="training device (CPU by default; request another device explicitly after validating it)")
     parser.add_argument("--seed", type=int, default=1337)
     parser.add_argument("--prompt", default="The ", help="prompt for the final sample")
+    parser.add_argument("--run-log", type=Path, default=ROOT / "reports" / "train_log.csv")
+    parser.add_argument("--loss-plot", type=Path, default=ROOT / "loss.png")
+    parser.add_argument("--samples-output", type=Path, default=ROOT / "samples.md")
+    parser.add_argument("--sample-count", type=int, default=20)
+    parser.add_argument("--sample-seed", type=int, default=20261105)
     parser.add_argument("--ontic-monad", action="store_true",
                         help="enable bounded novelty memories and report their measured residual cost")
     args = parser.parse_args()
@@ -148,8 +231,8 @@ def main() -> int:
         parser.error("--passes, --epochs-per-chunk, and --chunk-chars must be >= 1")
     if args.save_every < 0 or args.bootstrap_mb < 0 or args.merges_per_chunk < 0:
         parser.error("--save-every, --bootstrap-mb, and --merges-per-chunk must be >= 0")
-    if args.vocab_size < 1:
-        parser.error("--vocab-size must be >= 1")
+    if args.vocab_size < 1 or args.sample_count < 1:
+        parser.error("--vocab-size and --sample-count must be >= 1")
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
     log = logging.getLogger("train")

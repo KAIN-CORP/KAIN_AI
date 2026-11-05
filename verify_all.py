@@ -7,6 +7,7 @@ unmeasured evidence is a failure; it is never guessed or filled with a mock.
 from __future__ import annotations
 
 import argparse
+import csv
 import datetime as dt
 import json
 import os
@@ -250,14 +251,23 @@ def _run_gates() -> list[dict[str, Any]]:
         path = ROOT / "reports" / "train_log.csv"
         if not path.is_file():
             return False, "no real reports/train_log.csv exists"
-        rows = path.read_text(encoding="utf-8").splitlines()
-        if len(rows) < 3:
+        with path.open("r", encoding="utf-8", newline="") as stream:
+            rows = list(csv.DictReader(stream))
+        if len(rows) < 2:
             return False, "training log needs a header and multiple measured rows"
-        return False, "training and validation loss trend analysis has not been recorded"
+        latest_run = rows[-1]["run_id"]
+        run_rows = [row for row in rows if row["run_id"] == latest_run]
+        if len(run_rows) < 2:
+            return False, "latest run needs before and after measurements"
+        train_start, train_end = float(run_rows[0]["train_loss"]), float(run_rows[-1]["train_loss"])
+        val_start, val_end = float(run_rows[0]["val_loss"]), float(run_rows[-1]["val_loss"])
+        passed = train_end < train_start and val_end < val_start
+        return passed, (f"latest run {latest_run}: train loss {train_start:.6f}->{train_end:.6f}; "
+                        f"validation loss {val_start:.6f}->{val_end:.6f}")
     add("G11", training_log_check)
 
     def artifacts_check() -> tuple[bool, str]:
-        expected = [ROOT / "loss.png", ROOT / "samples.md", ROOT / "kain_checkpoint.pt"]
+        expected = [ROOT / "loss.png", ROOT / "samples.md", ROOT / "checkpoints" / "demo_train.pt"]
         missing = [str(path.relative_to(ROOT)) for path in expected if not path.is_file() or path.stat().st_size == 0]
         return not missing, f"missing or empty real training artifacts: {missing}" if missing else "loss plot, samples, and checkpoint are non-empty"
     add("G12", artifacts_check)

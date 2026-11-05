@@ -267,6 +267,22 @@ test: 1 file(s)
 
 Full root suite: `145 passed, 38 subtests passed in 51.34s`; nested suite: `36 passed, 3 subtests passed in 8.85s`.
 
+### First real CPU training run and artifacts (2026-11-05)
+
+The first command stopped before optimization with `NameError: time is not defined` while creating a run timer. The exact traceback and correction are in `reports/errors.log`. After importing the missing standard-library module, the same training command completed:
+
+```text
+new 'tiny' brain on cpu: 842,880 parameters
+tokenizer bootstrap: +148 tokens (vocab 407)
+validation loss before training: 6.0004
+10 passes; final checkpoint at optimizer step 49
+validation loss after training: 1.7250 (change -4.2755)
+```
+
+Latest run log measurements: train loss `6.00465699 -> 1.29790437`; validation loss `6.00044706 -> 1.72498840`; final throughput `8211.6509` tokens/second. The measured run used the CPU-only tiny preset with 861,824 active parameters. It generated 20 fixed-seed samples. Non-empty outputs: `checkpoints/demo_train.pt` (10,654,195 bytes), `loss.png` (5,770 bytes), and `samples.md` (1,845 bytes).
+
+Focused artifact tests: `3 passed in 6.30s`; latest full root suite: `146 passed, 38 subtests passed in 50.27s`; nested suite: `36 passed, 3 subtests passed in 8.33s`.
+
 ## Verifier run 2026-11-05T07:31:14.393387+00:00
 
 Command: `python.exe verify_all.py`
