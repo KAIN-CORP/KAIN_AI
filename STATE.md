@@ -1,0 +1,32 @@
+# KAIN_AI project state
+
+## Current phase and step
+
+Phase A: environment and baseline records completed. Next is Phase B, first deliverable: build the unmodified real-check verifier at the repository root. The canonical project root is `D:\KAIN CORP\KAIN_AI`; KAIN_AI and Jarvis are the same project.
+
+## Completed
+
+- Read the autonomous project requirements and recovery rules.
+- Confirmed Python 3.11.9 is installed.
+- Created the root `.venv` and installed CPU-only PyTorch plus the root project's declared requirements inside it.
+- Verified PyTorch 2.15.0+cpu imports and runs a tensor operation.
+- Ran the root suite separately from the earlier nested scaffold: 119 passed, 38 subtests passed.
+- Ran the earlier nested scaffold suite separately: 36 passed, 3 subtests passed.
+- Created baseline Git commit `94f03af6` (`baseline`). Environments, caches, and checkpoint weights remain on disk and are excluded from Git.
+- Added root state, decision, verification, and human-action records. Both test suites passed again after these documentation changes.
+
+## Next step
+
+Build `verify_all.py` at the repository root before changing model or tutor code. Then add exact tests and artifacts for each gate, keeping the root project as the active KAIN_AI implementation.
+
+## Open problems and attempts
+
+| Problem | Attempts | Status / evidence |
+|---|---:|---|
+| Existing root `venv` PyTorch fails to load `c10_xpu.dll` | 1 | Avoided it; clean root `.venv` with CPU-only PyTorch works. |
+| Package host unavailable in default sandbox | 1 | Retried with approved network access; install completed inside root `.venv`. |
+| `pytest` collection mixes root and nested scaffold imports | 1 | Root suite passes when run from the root with `--ignore=jarvis`; nested suite passes from its own directory. Keep active work and records in the root. |
+| Root requirements omit `aiohttp`, used by `tutor_app.py` | 1 | Installed in `.venv`; must add it to the pinned project requirements. |
+| Full month-scale training/evaluation not yet demonstrated | 0 | Open. |
+| Tutor loop with fresh quizzes, two-pass mastery, and final 100-question exam | 0 | Open. |
+| Fresh-clone audit and human cloud account actions | 0 | Open; see `HUMAN_TODO.md`. |
