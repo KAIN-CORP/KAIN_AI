@@ -263,7 +263,7 @@ def _run_gates() -> list[dict[str, Any]]:
     add("G12", artifacts_check)
 
     def tutor_check() -> tuple[bool, str]:
-        tests = ROOT / "test_teacher_tutor.py"
+        tests = ROOT / "test_tutor_loop.py"
         required = [ROOT / "tutor_log.csv", ROOT / "mastery_progress.png"]
         if not tests.is_file() or any(not p.is_file() or p.stat().st_size == 0 for p in required):
             return False, "automated tutor loop tests and log-derived progress chart are not complete"
@@ -272,7 +272,7 @@ def _run_gates() -> list[dict[str, Any]]:
     add("G13", tutor_check)
 
     def resumable_tutor_check() -> tuple[bool, str]:
-        path = ROOT / "test_teacher_tutor.py"
+        path = ROOT / "test_tutor_loop.py"
         if not path.is_file() or "resume" not in path.read_text(encoding="utf-8").lower():
             return False, "no tutor interruption/resume test exists"
         result = run_command([sys.executable, "-m", "pytest", "-q", str(path), "-k", "resume"])

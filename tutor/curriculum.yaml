@@ -1,0 +1,13 @@
+topics:
+  - name: color fact blue
+    answer: blue
+    mastery_threshold: 0.90
+    max_rounds: 8
+    lessons_per_round: 4
+    material_license: CC0-1.0
+  - name: arithmetic fact two plus two
+    answer: "4"
+    mastery_threshold: 0.90
+    max_rounds: 8
+    lessons_per_round: 4
+    material_license: CC0-1.0
