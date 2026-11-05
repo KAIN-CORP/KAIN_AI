@@ -22,6 +22,10 @@ Commands and results observed in this workspace. No credentials or API keys are 
 - Fixed `.venv\Scripts\python.exe verify_all.py` -> exit code 1 as expected because 19 gates remain unmet; G02, G03, and G19 passed. G03 measured root `121 passed, 38 subtests passed` and nested `36 passed, 3 subtests passed`, with zero skipped/errors. The full 22 one-line gate results and captured test output were appended by the verifier below.
 - Pinned base dependency install check: `.venv\Scripts\python.exe -m pip install -r requirements.txt` -> every listed package already satisfied; `pip check` -> `No broken requirements found.`
 - After pinning requirements, root test suite -> `121 passed, 38 subtests passed in 16.60s`; separate existing nested suite -> `36 passed, 3 subtests passed in 3.45s`.
+- `python -m training.overfit_proof --json reports\overfit_proof.json` -> real output: initial loss `2.811540365219116`, final loss `0.00155819917563349`, ratio `0.0005542154738056029`, 120 steps, 0.273345 seconds, 26,496 parameters.
+- After adding the proof and parameter tests, root suite -> `124 passed, 38 subtests passed`; nested suite -> `36 passed, 3 subtests passed`, both with zero skips.
+- The verifier's first direct-file invocation of the proof script failed to import the root model. It now invokes the module; the subsequent verifier run measured G04 PASS with ratio `0.0005542154738056029` and G08 PASS with 2 parameter-count tests.
+- The same run leaves G01 FAIL until an actual fresh-clone requirements install is recorded. Overall: 5 PASS, 17 FAIL; exact per-gate outcomes are in the verifier-run section below.
 - An isolated root test required normal local Windows loopback because the sandbox blocked Python's asyncio self-pipe; elevated isolated rerun passed in 2.79s.
 - Baseline commit: `94f03af6` (`baseline`).
 
@@ -194,4 +198,145 @@ ERROR: file or directory not found: test_hardware_safety.py
 --- nested scaffold tests ---
 ....................................                                  [100%]
 36 passed, 3 subtests passed in 3.34s
+```
+
+## Verifier run 2026-11-05T07:38:19.404964+00:00
+
+Command: `python.exe verify_all.py`
+
+- G01 PASS: Python 3.11.9; in root .venv=True; pip check exit=0; unpinned requirements=False; clean-clone install evidence is recorded separately
+- G02 PASS: PyTorch 2.15.0+cpu; CPU tensor operation succeeded
+- G03 PASS: root={'passed': 124, 'subtests': 38, 'skipped': 0, 'failed': 0, 'errors': 0}, nested={'passed': 36, 'subtests': 3, 'skipped': 0, 'failed': 0, 'errors': 0}, baseline=119; exit codes root=0, nested=0
+- G04 FAIL: Traceback (most recent call last):
+  File "D:\KAIN CORP\KAIN_AI\training\overfit_proof.py", line 13, in <module>
+    from network import BrainConfig, BrainNetwork
+ModuleNotFoundError: No module named 'network'
+- G05 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_resume_equivalence.py
+- G06 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_data_pipeline.py
+- G07 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_tokenizer_scale.py
+- G08 PASS: ..                                                                       [100%]
+2 passed in 1.54s
+- G09 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_code_execution_limits.py
+- G10 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_hardware_safety.py
+- G11 FAIL: no real reports/train_log.csv exists
+- G12 FAIL: missing or empty real training artifacts: ['loss.png', 'samples.md']
+- G13 FAIL: automated tutor loop tests and log-derived progress chart are not complete
+- G14 FAIL: no tutor interruption/resume test exists
+- G15 FAIL: EVAL_REPORT.md with per-topic and overall exam results is missing
+- G16 FAIL: tutor_report.md with measured mastery status is missing
+- G17 FAIL: DATA_SOURCES.md is missing
+- G18 FAIL: cloud\colab_train.ipynb is missing from the canonical project root
+- G19 PASS: no credential values found in tracked text; environment files are not tracked
+- G20 FAIL: TRAIN_GUIDE.md is missing
+- G21 FAIL: FRESH_CLONE_AUDIT.md is missing; independent clone/venv run has not been recorded
+- G22 FAIL: missing records: ['FINAL_REPORT.md']
+
+### Captured test command output
+
+```text
+................................................ [ 38%]
+.......................................................... [ 85%]
+..................                                                       [100%]
+124 passed, 38 subtests passed in 13.78s
+
+--- nested scaffold tests ---
+....................................                                  [100%]
+36 passed, 3 subtests passed in 3.38s
+```
+
+## Verifier run 2026-11-05T07:40:18.799742+00:00
+
+Command: `python.exe verify_all.py`
+
+- G01 FAIL: Python 3.11.9; in root .venv=True; pip check exit=0; unpinned requirements=False; fresh-clone requirements install recorded=False
+- G02 PASS: PyTorch 2.15.0+cpu; CPU tensor operation succeeded
+- G03 PASS: root={'passed': 124, 'subtests': 38, 'skipped': 0, 'failed': 0, 'errors': 0}, nested={'passed': 36, 'subtests': 3, 'skipped': 0, 'failed': 0, 'errors': 0}, baseline=119; exit codes root=0, nested=0
+- G04 PASS: {"elapsed_seconds": 0.2735047999995004, "final_loss": 0.00155819917563349, "initial_loss": 2.811540365219116, "loss_ratio": 0.0005542154738056029, "parameter_count": 26496, "steps": 120}
+- G05 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_resume_equivalence.py
+- G06 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_data_pipeline.py
+- G07 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_tokenizer_scale.py
+- G08 PASS: ..                                                                       [100%]
+2 passed in 1.59s
+- G09 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_code_execution_limits.py
+- G10 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_hardware_safety.py
+- G11 FAIL: no real reports/train_log.csv exists
+- G12 FAIL: missing or empty real training artifacts: ['loss.png', 'samples.md']
+- G13 FAIL: automated tutor loop tests and log-derived progress chart are not complete
+- G14 FAIL: no tutor interruption/resume test exists
+- G15 FAIL: EVAL_REPORT.md with per-topic and overall exam results is missing
+- G16 FAIL: tutor_report.md with measured mastery status is missing
+- G17 FAIL: DATA_SOURCES.md is missing
+- G18 FAIL: cloud\colab_train.ipynb is missing from the canonical project root
+- G19 PASS: no credential values found in tracked text; environment files are not tracked
+- G20 FAIL: TRAIN_GUIDE.md is missing
+- G21 FAIL: FRESH_CLONE_AUDIT.md is missing; independent clone/venv run has not been recorded
+- G22 FAIL: missing records: ['FINAL_REPORT.md']
+
+### Captured test command output
+
+```text
+................................................ [ 38%]
+.......................................................... [ 85%]
+..................                                                       [100%]
+124 passed, 38 subtests passed in 13.68s
+
+--- nested scaffold tests ---
+....................................                                  [100%]
+36 passed, 3 subtests passed in 3.42s
+```
+
+## Verifier run 2026-11-05T07:41:48.083022+00:00
+
+Command: `python.exe verify_all.py`
+
+- G01 FAIL: Python 3.11.9; in root .venv=True; pip check exit=0; unpinned requirements=False; fresh-clone requirements install recorded=False
+- G02 PASS: PyTorch 2.15.0+cpu; CPU tensor operation succeeded
+- G03 PASS: root={'passed': 124, 'subtests': 38, 'skipped': 0, 'failed': 0, 'errors': 0}, nested={'passed': 36, 'subtests': 3, 'skipped': 0, 'failed': 0, 'errors': 0}, baseline=119; exit codes root=0, nested=0
+- G04 PASS: {"elapsed_seconds": 0.27362040000025445, "final_loss": 0.00155819917563349, "initial_loss": 2.811540365219116, "loss_ratio": 0.0005542154738056029, "parameter_count": 26496, "steps": 120}
+- G05 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_resume_equivalence.py
+- G06 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_data_pipeline.py
+- G07 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_tokenizer_scale.py
+- G08 PASS: ..                                                                       [100%]
+2 passed in 1.53s
+- G09 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_code_execution_limits.py
+- G10 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_hardware_safety.py
+- G11 FAIL: no real reports/train_log.csv exists
+- G12 FAIL: missing or empty real training artifacts: ['loss.png', 'samples.md']
+- G13 FAIL: automated tutor loop tests and log-derived progress chart are not complete
+- G14 FAIL: no tutor interruption/resume test exists
+- G15 FAIL: EVAL_REPORT.md with per-topic and overall exam results is missing
+- G16 FAIL: tutor_report.md with measured mastery status is missing
+- G17 FAIL: DATA_SOURCES.md is missing
+- G18 FAIL: cloud\colab_train.ipynb is missing from the canonical project root
+- G19 PASS: no credential values found in tracked text; environment files are not tracked
+- G20 FAIL: TRAIN_GUIDE.md is missing
+- G21 FAIL: FRESH_CLONE_AUDIT.md is missing; independent clone/venv run has not been recorded
+- G22 FAIL: missing records: ['FINAL_REPORT.md']
+
+### Captured test command output
+
+```text
+................................................ [ 38%]
+.......................................................... [ 85%]
+..................                                                       [100%]
+124 passed, 38 subtests passed in 16.30s
+
+--- nested scaffold tests ---
+....................................                                  [100%]
+36 passed, 3 subtests passed in 3.44s
 ```

@@ -178,10 +178,14 @@ def _run_gates() -> list[dict[str, Any]]:
         requirements = (ROOT / "requirements.txt").read_text(encoding="utf-8") if (ROOT / "requirements.txt").exists() else ""
         has_unpinned = any(line.strip() and not line.lstrip().startswith("#") and "==" not in line
                            for line in requirements.splitlines())
-        passed = version >= (3, 10) and in_project_env and pip.returncode == 0 and not has_unpinned
+        audit_path = ROOT / "FRESH_CLONE_AUDIT.md"
+        audit_text = audit_path.read_text(encoding="utf-8").lower() if audit_path.exists() else ""
+        fresh_install_recorded = "requirements install exit code: 0" in audit_text
+        passed = (version >= (3, 10) and in_project_env and pip.returncode == 0
+                  and not has_unpinned and fresh_install_recorded)
         return passed, (f"Python {version.major}.{version.minor}.{version.micro}; in root .venv={in_project_env}; "
                         f"pip check exit={pip.returncode}; unpinned requirements={has_unpinned}; "
-                        "clean-clone install evidence is recorded separately")
+                        f"fresh-clone requirements install recorded={fresh_install_recorded}")
 
     add("G01", python_install)
 
@@ -201,7 +205,7 @@ def _run_gates() -> list[dict[str, Any]]:
         path = ROOT / "training" / "overfit_proof.py"
         if not path.exists():
             return False, "no real training/overfit_proof.py records initial and final CPU loss"
-        result = run_command([sys.executable, str(path)])
+        result = run_command([sys.executable, "-m", "training.overfit_proof"])
         return result.returncode == 0, (result.stdout + result.stderr).strip()[-1000:] or f"exit {result.returncode}"
     add("G04", overfit_check)
 
