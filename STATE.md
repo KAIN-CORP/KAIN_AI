@@ -2,7 +2,7 @@
 
 ## Current phase and step
 
-Phase A: CPU environment and pinned base dependencies completed in root `.venv`. Phase B: exact model/optimizer/scheduler/RNG resume is implemented and tested; 20 uninterrupted steps match 10 steps + checkpoint + 10 resumed steps. Manifest split and text streaming checks pass; memmap storage is not implemented. Tokenizer round-trip and 50 MiB throughput tests pass. Arbitrary code execution is fail-closed by default and cannot be enabled without an OS sandbox; the existing coding grader uses its restricted interpreter. Latest full root suite: 132 passed, 38 subtests; nested legacy suite: 36 passed, 3 subtests. Next: safety evidence and tutor loop. The canonical project root is `D:\KAIN CORP\KAIN_AI`; KAIN_AI and Jarvis are the same project.
+Phase A: CPU environment and pinned base dependencies completed in root `.venv`. Phase B: exact model/optimizer/scheduler/RNG resume is implemented and tested; 20 uninterrupted steps match 10 steps + checkpoint + 10 resumed steps. Manifest split and text streaming checks pass; memmap storage is not implemented. Tokenizer round-trip and 50 MiB throughput tests pass. Arbitrary code execution is fail-closed by default; the restricted coding grader does not call Python exec or a shell. Added a MOCK emergency stop that starts latched and requires explicit operator confirmation to reset. The existing real camera, microphone, and desktop routines remain an unresolved R6 safety issue. Latest root suite: 135 passed, 38 subtests; nested: 36 passed, 3 subtests. Next: disable or isolate the real I/O features, then implement the tutor loop. Canonical root is `D:\KAIN CORP\KAIN_AI`; KAIN_AI and Jarvis are the same project.
 
 ## Completed
 
@@ -21,11 +21,12 @@ Phase A: CPU environment and pinned base dependencies completed in root `.venv`.
 - Added data-pipeline tests that build and load a real three-split manifest, ensure train/validation/test paths do not overlap, and stream multi-chunk UTF-8 text without reordering or including held-out files.
 - Added tokenizer round-trip tests for Unicode, empty text, and whitespace plus a real streamed 50 MiB throughput measurement (2 passed; 15.24 seconds).
 - Added a fail-closed arbitrary-code entry point. Tests confirm infinite-loop and memory-bomb snippets are rejected before execution, even with the opt-in flag; arbitrary execution stays disabled until a real OS sandbox exists. Focused tests: 8 passed, 7 subtests; root and nested suites pass.
+- Added a simulation-only fail-closed emergency-stop latch and zero-force/zero-speed MOCK safety limits. Tests confirm sensitive capabilities stay locked by default, stop starts latched, and reset needs explicit presence/confirmation. Focused tests: 14 passed, 14 subtests; full root and nested suites passed.
 - Fixed the verifier's first-run report `NameError` and a false positive on an empty API-key setting; both fixes were followed by passing root and nested suites.
 
 ## Next step
 
-Add MOCK-only safety evidence and proceed to the tutor loop. Still required: memmap data preparation or a documented failure, file-stream position resume, and remaining evidence gates.
+Disable or isolate existing real camera, microphone, and desktop controls to satisfy the MOCK-only rule. Then implement the mock tutor loop. Still required: memmap data prep or documented unresolved status, file-stream position resume, and remaining evidence gates.
 
 ## Open problems and attempts
 

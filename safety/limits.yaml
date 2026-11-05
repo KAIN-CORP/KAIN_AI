@@ -1,0 +1,7 @@
+# MOCK simulation limits only. No physical actuator connector is enabled.
+mode: mock
+max_force_newtons: 0
+max_speed_m_s: 0
+workspace_m: [0, 0, 0]
+forbidden_zones: []
+unknown_device_permission_level: 3

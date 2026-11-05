@@ -154,6 +154,26 @@ Nested suite, from `jarvis`: `..\.venv\Scripts\python.exe -m pytest -q`
 36 passed, 3 subtests passed in 3.36s
 ```
 
+### MOCK emergency-stop safety step (2026-11-05)
+
+Focused command: `.venv\Scripts\python.exe -m pytest -q test_hardware_safety.py test_capability_policy.py test_desktop_actions.py`
+
+```text
+14 passed, 14 subtests passed in 3.17s
+```
+
+Root suite: `.venv\Scripts\python.exe -m pytest -q --ignore=jarvis`
+
+```text
+135 passed, 38 subtests passed in 25.23s
+```
+
+Nested suite, from `jarvis`: `..\.venv\Scripts\python.exe -m pytest -q`
+
+```text
+36 passed, 3 subtests passed in 3.52s
+```
+
 ## Verifier run 2026-11-05T07:31:14.393387+00:00
 
 Command: `python.exe verify_all.py`
