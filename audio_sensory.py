@@ -20,6 +20,8 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
+from safety.mock_boundary import block_real_device_access
+
 ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "audio_lessons"
 MANIFEST = DATA_DIR / "manifest.jsonl"
@@ -184,6 +186,8 @@ def save_labeled_clip(
 
 
 def collect_lessons(count: int, seconds: float) -> None:
+    if block_real_device_access("microphone lesson collection"):
+        return
     try:
         import sounddevice as sd
     except ImportError as exc:
@@ -393,6 +397,8 @@ def transcribe_file(checkpoint: Path, audio_path: Path) -> str:
 
 
 def listen(checkpoint: Path, seconds: float) -> None:
+    if block_real_device_access("live microphone listening"):
+        return
     import sounddevice as sd
     if not checkpoint.exists():
         raise FileNotFoundError(f"train a from-scratch speech model first: {checkpoint}")

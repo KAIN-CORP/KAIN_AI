@@ -26,6 +26,7 @@ from contextlib import nullcontext
 from core import AutonomousBrain
 from dotenv import load_dotenv
 from training_lock import CheckpointBusyError, CheckpointLock
+from safety.mock_boundary import block_real_device_access
 
 ROOT = Path(__file__).resolve().parent
 load_dotenv(ROOT / ".env")
@@ -114,6 +115,8 @@ def restore_stable_checkpoint(checkpoint: Path) -> tuple[Path, Path | None]:
 
 
 def run_camera_check() -> None:
+    if block_real_device_access("camera preview"):
+        return
     try:
         import cv2
     except ImportError:
@@ -145,6 +148,8 @@ def run_camera_check() -> None:
 
 
 def run_audio_checks() -> None:
+    if block_real_device_access("microphone and speaker checks"):
+        return
     try:
         import numpy as np
         import sounddevice as sd
@@ -692,6 +697,8 @@ def run_voice(
     teach_corrections: bool = False,
 ) -> None:
     """Push-to-talk using KAIN's learned audio model when available, else Whisper."""
+    if block_real_device_access("live voice mode"):
+        return
     try:
         import numpy as np
         import sounddevice as sd
@@ -852,6 +859,8 @@ def run_vision_assessment(
     brain_checkpoint: Path = DEFAULT_CHECKPOINT,
 ) -> None:
     """Evaluate vision and optionally route its observation into language generation."""
+    if use_camera and block_real_device_access("live camera vision"):
+        return
     from vision_sensory import (COLORS, SHAPES, choose_device, load_labeled_images,
                                 load_model, predict_image, save_labeled_image,
                                 teach_labeled_image)

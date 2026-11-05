@@ -14,6 +14,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from capability_policy import Capability, CapabilityPolicy
+from safety.mock_boundary import block_real_device_access
 
 ROOT = Path(__file__).resolve().parent
 HIGH_IMPACT = re.compile(
@@ -114,6 +115,8 @@ def click_in_approved_window(allowed_title: str, results_path: Path) -> bool:
     identifies one control, supplies its coordinates, and confirms the exact
     click. The foreground title and window bounds are checked again at action time.
     """
+    if block_real_device_access("desktop clicking"):
+        return False
     if not allowed_title.strip():
         raise ValueError("an approved window title is required")
     CapabilityPolicy().require(Capability.DESKTOP_CLICK, per_action_consent=True)
@@ -228,6 +231,8 @@ def click_in_approved_window(allowed_title: str, results_path: Path) -> bool:
 
 def draft_to_window(brain, task: str, allowed_title: str, results_path: Path) -> bool:
     """Ask KAIN for a draft, then inspect and paste only after scoped approval."""
+    if block_real_device_access("desktop window interaction"):
+        return False
     if not task.strip() or not allowed_title.strip():
         raise ValueError("task and allowed window title are required")
     CapabilityPolicy().require(Capability.DESKTOP_DRAFT, per_action_consent=True)

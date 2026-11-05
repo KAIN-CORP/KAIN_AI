@@ -236,9 +236,14 @@ def _run_gates() -> list[dict[str, Any]]:
 
     def safety_check() -> tuple[bool, str]:
         result = run_command([sys.executable, "-m", "pytest", "-q", "test_hardware_safety.py"])
-        labels = any("MOCK" in path.read_text(encoding="utf-8", errors="ignore")
-                     for path in [ROOT / "README.md", ROOT / "capability_policy.py"] if path.exists())
-        return result.returncode == 0 and labels, (result.stdout + result.stderr).strip()[-1000:] or f"MOCK labels present={labels}; hardware safety test required"
+        label_paths = [ROOT / "README.md", ROOT / "safety" / "hardware_estop.py",
+                       ROOT / "safety" / "limits.yaml", ROOT / "safety" / "mock_boundary.py"]
+        labels = all(path.exists() and "MOCK" in path.read_text(encoding="utf-8", errors="ignore")
+                     for path in label_paths)
+        boundary_test = run_command([sys.executable, "-m", "pytest", "-q", "test_mock_boundary.py"])
+        passed = result.returncode == 0 and boundary_test.returncode == 0 and labels
+        reason = (result.stdout + result.stderr + "\n" + boundary_test.stdout + boundary_test.stderr).strip()[-1000:]
+        return passed, reason or f"MOCK labels present={labels}; hardware safety tests required"
     add("G10", safety_check)
 
     def training_log_check() -> tuple[bool, str]:

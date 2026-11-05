@@ -174,6 +174,26 @@ Nested suite, from `jarvis`: `..\.venv\Scripts\python.exe -m pytest -q`
 36 passed, 3 subtests passed in 3.52s
 ```
 
+### MOCK-only peripheral boundary step (2026-11-05)
+
+Focused checks: `.venv\Scripts\python.exe -m pytest -q test_mock_boundary.py test_hardware_safety.py test_desktop_actions.py test_audio_sensory.py test_vision_sensory.py`
+
+```text
+35 passed, 17 subtests passed in 3.53s
+```
+
+Full root suite: `.venv\Scripts\python.exe -m pytest -q --ignore=jarvis`
+
+```text
+137 passed, 38 subtests passed in 28.22s
+```
+
+Nested suite, from `jarvis`: `..\.venv\Scripts\python.exe -m pytest -q`
+
+```text
+36 passed, 3 subtests passed in 3.36s
+```
+
 ## Verifier run 2026-11-05T07:31:14.393387+00:00
 
 Command: `python.exe verify_all.py`

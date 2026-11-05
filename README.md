@@ -2,6 +2,14 @@
 
 Pure PyTorch. No LLM APIs, no agent frameworks.
 
+## Safety status
+
+**MOCK-only peripheral mode:** camera, microphone, speaker, desktop click, and
+desktop paste entry points stop before opening hardware or changing a window.
+They print `[MOCK]` and return without a side effect. The emergency-stop code is
+a simulation only, not a physical emergency-stop circuit. Do not connect KAIN
+to physical actuators. See `safety/limits.yaml` and `safety/hardware_estop.py`.
+
 ## Install and verify
 
 Create the `venv` environment, install `requirements.txt`, then run the existing
@@ -249,68 +257,12 @@ about that example only, not generalization. It prints
 the checkpoint's training-token presentations and optimizer-step counts. A small
 from-scratch checkpoint is not a conversational model; poor or incoherent replies
 are expected until it has learned much more representative language and is tested
-on held-out, human-rated tasks. Devices mode asks before opening the camera,
-recording a short microphone sample, or playing a speaker tone. It checks hardware
-only. The separate visual branch
-recognizes basic shape/color labels, and the optional audio branch predicts
-characters from locally labeled speech; neither shares latent features with the
-text Brain. The Python libraries are listed in
-`requirements.txt`; Windows privacy settings and connected hardware still
-control whether a device can be opened. Desktop mode checks the foreground
-window title against the approved title, asks permission to OCR only that
-window, shows KAIN's draft for approval, then asks separately before pasting it
-into the already-focused input. Before paste, it explicitly asks to read the
-clipboard briefly, replace it with the draft, paste, and restore its former
-contents. It never switches windows. For one parent-selected click, use `--mode desktop-click`:
-KAIN OCRs the approved window and prints numbered word boxes with their
-window-relative centers. The parent names the control and can select an OCR
-word such as `#3`, or enter explicit `x,y` coordinates for an icon-only target.
-It waits for the parent to refocus the app, rechecks
-the foreground window and bounds, and compares OCR text before acting. It then
-requires confirmation before clicking. Submission-like actions are detected
-from both the parent-written action and the OCR target label, so a target named
-`Delete` triggers even when the action text is merely “click this.” Risky clicks
-require typing an exact phrase containing both the action and target. This is
-one human-directed click, not autonomous screen understanding or a generated
-macro. It requires `pyautogui`, `pygetwindow`, and `pytesseract` from
-`requirements.txt`.
-
-Voice mode uses push-to-talk turns, passes recognized words into the text Brain,
-and reads the reply through Windows text-to-speech. If no learned audio checkpoint
-exists, it asks before loading local Whisper weights and before using the
-microphone. Whisper is a pretrained fallback, not speech ability learned by KAIN;
-the first fallback run may download the `tiny` model weights.
-
-With `--teach-corrections`, a human-corrected microphone transcript can be saved
-as a local speech lesson. After at least five saved clips across two distinct
-phrases, voice mode asks separately before training the CTC recognizer in-session.
-It switches the next voice turn to that from-scratch model only if held-out
-character error improves; otherwise it keeps the existing speech checkpoint.
-
-## Teach KAIN speech from recorded audio
-
-For a from-scratch audio path, collect short clips while typing the exact words
-spoken, train a CTC character recognizer, then use its checkpoint in voice mode:
-
-    venv/Scripts/python audio_sensory.py collect --count 30 --seconds 4
-    venv/Scripts/python audio_sensory.py train --epochs 30
-    venv/Scripts/python audio_sensory.py listen
-    venv/Scripts/python live_assessment.py --mode voice
-
-Collection asks before opening the microphone and stores WAV files and typed
-transcripts locally in `audio_lessons/`. It rejects silent/non-finite clips,
-audio outside 0.5–8 seconds, and transcripts that cannot fit the model's CTC
-time steps. Training keeps repeated copies of an
-exact transcript on one side of the train/validation split, and requires at
-least two distinct normalized phrases so validation includes unseen text.
-Training prints held-out character error rate before and after fitting; it only
-replaces the speech checkpoint when that score strictly improves and is finite.
-Otherwise, the previous checkpoint is kept. A small held-out set can still give
-noisy estimates, so use varied phrases and speakers and judge performance with
-separate live assessments too. When `phase0_audio.pt` exists, voice mode uses this
-from-scratch recognizer and sends its transcription to the text Brain; otherwise
-it offers the pretrained Whisper adapter. This small model needs varied,
-accurately labeled examples and is not expected to match general-purpose ASR.
+on held-out, human-rated tasks. Older modules contain real camera, microphone,
+speaker, and desktop implementations, but their public live-I/O entry points are
+blocked by the MOCK boundary. They print `[MOCK]` and return before importing
+device libraries. Offline image and audio-file processing is separate from live
+hardware. Real-device paths must remain disabled until a separately reviewed
+safety design exists.
 
 ## Train from local files
 
