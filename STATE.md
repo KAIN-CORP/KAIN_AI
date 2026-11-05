@@ -2,7 +2,7 @@
 
 ## Current phase and step
 
-Phase A: CPU environment and pinned base dependencies completed in root `.venv`. Phase B: exact model/optimizer/scheduler/RNG resume is implemented and tested; 20 uninterrupted steps match 10 steps + checkpoint + 10 resumed steps. Document-level manifest and streaming leakage tests are now in place. Latest full root suite: 127 passed, 38 subtests; nested legacy suite: 36 passed, 3 subtests. Remaining part of B1: file-stream cursor in checkpoints. Next: 50 MB tokenizer speed test and code-execution limits. The canonical project root is `D:\KAIN CORP\KAIN_AI`; KAIN_AI and Jarvis are the same project.
+Phase A: CPU environment and pinned base dependencies completed in root `.venv`. Phase B: exact model/optimizer/scheduler/RNG resume is implemented and tested; 20 uninterrupted steps match 10 steps + checkpoint + 10 resumed steps. Manifest split and text streaming checks pass; memmap storage is not implemented. The tokenizer now has round-trip and 50 MiB throughput tests. Latest full root suite: 129 passed, 38 subtests; nested legacy suite: 36 passed, 3 subtests. Next: verify code execution remains safely disabled or bounded, then safety and tutor loop. The canonical project root is `D:\KAIN CORP\KAIN_AI`; KAIN_AI and Jarvis are the same project.
 
 ## Completed
 
@@ -19,11 +19,12 @@ Phase A: CPU environment and pinned base dependencies completed in root `.venv`.
 - Added a real random-init CPU overfit script and a parameter-count regression test. At 120 steps, observed loss decreased from 2.811540 to 0.001558 (ratio 0.000554) in 0.273 seconds on a 26,496-parameter model. Updated the five named preset size labels to match formula-based 32k-vocabulary counts.
 - Upgraded checkpoint payloads to version 4 and added exact Python, NumPy, CPU/accelerator Torch, shuffle-generator, and replay-sampler RNG states. Added a real deterministic 20-step versus 10+resume+10 equivalence test.
 - Added data-pipeline tests that build and load a real three-split manifest, ensure train/validation/test paths do not overlap, and stream multi-chunk UTF-8 text without reordering or including held-out files.
+- Added tokenizer round-trip tests for Unicode, empty text, and whitespace plus a real streamed 50 MiB throughput measurement (2 passed; 15.24 seconds).
 - Fixed the verifier's first-run report `NameError` and a false positive on an empty API-key setting; both fixes were followed by passing root and nested suites.
 
 ## Next step
 
-Build `verify_all.py` at the repository root before changing model or tutor code. Then add exact tests and artifacts for each gate, keeping the root project as the active KAIN_AI implementation.
+Inspect the root code-execution surface and either keep it disabled by default or enforce/test its resource limits. Then add MOCK-only safety evidence and proceed to the tutor loop.
 
 ## Open problems and attempts
 

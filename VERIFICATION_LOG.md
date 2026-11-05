@@ -113,6 +113,27 @@ ERROR: file or directory not found: test_hardware_safety.py
 36 passed, 3 subtests passed in 3.38s
 ```
 
+### Tokenizer scale-test step (2026-11-05)
+
+Command: `.venv\Scripts\python.exe -m pytest -q test_tokenizer_scale.py`
+
+```text
+..                                                                       [100%]
+2 passed in 15.24s
+```
+
+Command: `.venv\Scripts\python.exe -m pytest -q --ignore=jarvis`
+
+```text
+129 passed, 38 subtests passed in 25.09s
+```
+
+Command from `jarvis`: `..\.venv\Scripts\python.exe -m pytest -q`
+
+```text
+36 passed, 3 subtests passed in 3.40s
+```
+
 ## Verifier run 2026-11-05T07:31:14.393387+00:00
 
 Command: `python.exe verify_all.py`
