@@ -2,7 +2,7 @@
 
 ## Current phase and step
 
-Phase A: environment and baseline records completed. Phase B step 1: `verify_all.py` now runs all 22 gates and writes real JSON/log output. First completed run: 3 PASS (PyTorch, both test suites, secret scan), 19 FAIL (missing work/evidence or unpinned environment). Next: pin dependencies and add the measured CPU overfit proof. The canonical project root is `D:\KAIN CORP\KAIN_AI`; KAIN_AI and Jarvis are the same project.
+Phase A: CPU environment and pinned base dependencies completed in root `.venv`. Phase B: verifier is active. Latest dependency change passed both suites; next add the measured CPU overfit proof and parameter-count gate. The canonical project root is `D:\KAIN CORP\KAIN_AI`; KAIN_AI and Jarvis are the same project.
 
 ## Completed
 
@@ -15,6 +15,7 @@ Phase A: environment and baseline records completed. Phase B step 1: `verify_all
 - Created baseline Git commit `94f03af6` (`baseline`). Environments, caches, and checkpoint weights remain on disk and are excluded from Git.
 - Added root state, decision, verification, and human-action records. Both test suites passed again after these documentation changes.
 - Added the first root `verify_all.py` implementation and two parser tests. Root baseline is 119 tests; current root suite is 121 tests, with no skipped tests in the recorded run.
+- Pinned all core dependencies in `requirements.txt`, separated optional hardware/speech/browser packages into `requirements-extras.txt`, and declared the previously missing `aiohttp` dependency.
 - Fixed the verifier's first-run report `NameError` and a false positive on an empty API-key setting; both fixes were followed by passing root and nested suites.
 
 ## Next step
@@ -29,6 +30,7 @@ Build `verify_all.py` at the repository root before changing model or tutor code
 | Package host unavailable in default sandbox | 1 | Retried with approved network access; install completed inside root `.venv`. |
 | `pytest` collection mixes root and nested scaffold imports | 1 | Root suite passes when run from the root with `--ignore=jarvis`; nested suite passes from its own directory. Keep active work and records in the root. |
 | Root requirements omit `aiohttp`, used by `tutor_app.py` | 1 | Installed in `.venv`; must add it to the pinned project requirements. |
+| Dependency versions were unpinned and optional packages were in the base install | 1 | Corrected in root requirements; pip reports no broken requirements. |
 | Verifier report writer initially referenced a local variable outside its scope | 1 | Fixed by storing captured test output in module state; fixed verifier run completed all 22 gates. |
 | Secret scanner treated an empty quoted API-key setting as a secret | 1 | Fixed; current scan passes and suppresses any candidate value. |
 | Model training proof, exact resume, full data/tutor gates | 0 | Open; verifier reports each missing gate as FAIL. |

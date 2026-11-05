@@ -1,0 +1,14 @@
+# Optional microphone, vision, browser, desktop-control, and rich CLI features.
+ddgs==9.16.1
+rich==15.0.0
+opencv-python==5.0.0.93
+sounddevice==0.5.6
+playwright==1.64.1
+pytesseract==0.3.13
+openai-whisper==20250625
+pyttsx3==2.99
+pyautogui==0.9.54
+pygetwindow==0.0.9
+pyperclip==1.11.0
+pypdf==6.21.4
+tkinterdnd2==0.7.0
