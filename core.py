@@ -15,6 +15,7 @@ import dataclasses
 import logging
 import math
 import os
+import random
 import threading
 import time
 from collections import deque
@@ -22,6 +23,7 @@ from dataclasses import asdict, dataclass, field
 from typing import Any, Callable, Deque, Dict, Iterable, Iterator, List, Optional, Sequence, Tuple, Union
 
 import torch
+import numpy as np
 
 from examiner import evaluate_language_model
 from memory import (
@@ -39,7 +41,7 @@ from tokenizer import BOS_ID, EOS_ID, PAD_ID, DynamicTokenizer
 
 logger = logging.getLogger("brain")
 
-CHECKPOINT_VERSION = 3
+CHECKPOINT_VERSION = 4
 
 
 @dataclass
@@ -528,6 +530,7 @@ class AutonomousBrain:
                 "history": [asdict(m) for m in self.history],
                 "tokens_seen": self.tokens_seen,
                 "seed": self._seed,
+                "rng_state": self._capture_rng_state(),
             }
             directory = os.path.dirname(os.path.abspath(path))
             os.makedirs(directory, exist_ok=True)
@@ -540,7 +543,7 @@ class AutonomousBrain:
         """Restore everything written by ``save_checkpoint`` (in place)."""
         payload = torch.load(path, map_location="cpu", weights_only=True)
         checkpoint_version = int(payload.get("format_version", 0))
-        if checkpoint_version not in (1, 2, CHECKPOINT_VERSION):
+        if checkpoint_version not in (1, 2, 3, CHECKPOINT_VERSION):
             raise ValueError(f"unsupported checkpoint format: {payload.get('format_version')!r}")
 
         with self._lock:
@@ -592,8 +595,53 @@ class AutonomousBrain:
             self.history = deque((StepMetrics(**m) for m in payload["history"]), maxlen=train_cfg.history_limit)
             self.tokens_seen = int(payload["tokens_seen"])
             self._seed = int(payload["seed"])
-            self._shuffle_gen.manual_seed(self._seed + self.global_step)
+            rng_state = payload.get("rng_state")
+            if isinstance(rng_state, dict):
+                self._restore_rng_state(rng_state)
+            else:
+                # Older checkpoints did not retain all random streams.
+                self._shuffle_gen.manual_seed(self._seed + self.global_step)
             logger.info("checkpoint loaded from %s (step %d)", path, self.global_step)
+
+    def _capture_rng_state(self) -> Dict[str, Any]:
+        """Save all random streams used by the student and its data sampling."""
+        numpy_state = np.random.get_state()
+        cuda_states = torch.cuda.get_rng_state_all() if torch.cuda.is_available() else []
+        xpu = getattr(torch, "xpu", None)
+        xpu_states = xpu.get_rng_state_all() if xpu is not None and xpu.is_available() else []
+        return {
+            "python": random.getstate(),
+            "numpy": {
+                "algorithm": str(numpy_state[0]),
+                "keys": numpy_state[1].astype(np.uint32).tolist(),
+                "position": int(numpy_state[2]),
+                "has_gauss": int(numpy_state[3]),
+                "cached_gaussian": float(numpy_state[4]),
+            },
+            "torch_cpu": torch.get_rng_state(),
+            "torch_cuda": cuda_states,
+            "torch_xpu": xpu_states,
+            "shuffle_generator": self._shuffle_gen.get_state(),
+        }
+
+    def _restore_rng_state(self, state: Dict[str, Any]) -> None:
+        """Restore random streams after checkpoint construction is complete."""
+        self._shuffle_gen.set_state(state["shuffle_generator"])
+        torch.set_rng_state(state["torch_cpu"].cpu())
+        random.setstate(state["python"])
+        numpy_state = state["numpy"]
+        np.random.set_state((
+            str(numpy_state["algorithm"]),
+            np.asarray(numpy_state["keys"], dtype=np.uint32),
+            int(numpy_state["position"]),
+            int(numpy_state["has_gauss"]),
+            float(numpy_state["cached_gaussian"]),
+        ))
+        if torch.cuda.is_available() and state.get("torch_cuda"):
+            torch.cuda.set_rng_state_all(state["torch_cuda"])
+        xpu = getattr(torch, "xpu", None)
+        if xpu is not None and xpu.is_available() and state.get("torch_xpu"):
+            xpu.set_rng_state_all(state["torch_xpu"])
 
     @classmethod
     def from_preset(

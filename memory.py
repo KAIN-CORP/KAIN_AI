@@ -262,6 +262,7 @@ class ReplayBuffer:
                 "flat": flat,
                 "lengths": lengths,
                 "domains": list(self._domains),
+                "rng_state": self._rng.getstate(),
             }
 
     def load_state_dict(self, state: Dict[str, Any]) -> None:
@@ -269,7 +270,12 @@ class ReplayBuffer:
             self.capacity = int(state["capacity"])
             self.n_seen = int(state["n_seen"])
             self._seed = int(state["seed"])
-            self._rng = random.Random(self._seed + self.n_seen)
+            self._rng = random.Random()
+            if "rng_state" in state:
+                self._rng.setstate(state["rng_state"])
+            else:
+                # Older checkpoints only stored the seed and number of offers.
+                self._rng.seed(self._seed + self.n_seen)
             lengths = [int(x) for x in state["lengths"].tolist()]
             pieces = torch.split(state["flat"], lengths) if lengths else ()
             self._windows = [p.clone() for p in pieces]

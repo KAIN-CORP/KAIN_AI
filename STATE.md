@@ -2,7 +2,7 @@
 
 ## Current phase and step
 
-Phase A: CPU environment and pinned base dependencies completed in root `.venv`. Phase B: CPU overfit proof and preset-size checks are implemented. Latest verifier run: 5/22 PASS (Python environment, PyTorch, full suites, measured overfit, parameter counts, and secret scan); next implement exact resume and strengthen data pipeline tests. The canonical project root is `D:\KAIN CORP\KAIN_AI`; KAIN_AI and Jarvis are the same project.
+Phase A: CPU environment and pinned base dependencies completed in root `.venv`. Phase B: exact model/optimizer/scheduler/RNG resume is implemented and tested; 20 uninterrupted steps match 10 steps + checkpoint + 10 resumed steps. Latest verifier run: 6/22 PASS (PyTorch, both suites, overfit, exact resume, parameter counts, secret scan). Remaining part of B1: record file-stream cursor in checkpoints. Next: data pipeline and tokenizer-scale checks. The canonical project root is `D:\KAIN CORP\KAIN_AI`; KAIN_AI and Jarvis are the same project.
 
 ## Completed
 
@@ -17,6 +17,7 @@ Phase A: CPU environment and pinned base dependencies completed in root `.venv`.
 - Added the first root `verify_all.py` implementation and two parser tests. Root baseline is 119 tests; current root suite is 121 tests, with no skipped tests in the recorded run.
 - Pinned all core dependencies in `requirements.txt`, separated optional hardware/speech/browser packages into `requirements-extras.txt`, and declared the previously missing `aiohttp` dependency.
 - Added a real random-init CPU overfit script and a parameter-count regression test. At 120 steps, observed loss decreased from 2.811540 to 0.001558 (ratio 0.000554) in 0.273 seconds on a 26,496-parameter model. Updated the five named preset size labels to match formula-based 32k-vocabulary counts.
+- Upgraded checkpoint payloads to version 4 and added exact Python, NumPy, CPU/accelerator Torch, shuffle-generator, and replay-sampler RNG states. Added a real deterministic 20-step versus 10+resume+10 equivalence test.
 - Fixed the verifier's first-run report `NameError` and a false positive on an empty API-key setting; both fixes were followed by passing root and nested suites.
 
 ## Next step
@@ -35,6 +36,7 @@ Build `verify_all.py` at the repository root before changing model or tutor code
 | Verifier report writer initially referenced a local variable outside its scope | 1 | Fixed by storing captured test output in module state; fixed verifier run completed all 22 gates. |
 | Secret scanner treated an empty quoted API-key setting as a secret | 1 | Fixed; current scan passes and suppresses any candidate value. |
 | Verifier invoked the overfit script by file path, so its project import failed | 1 | Fixed to run the module; actual measured CPU proof now passes G04. |
+| Checkpoints did not save all RNG states for exact resume | 1 | Fixed for Python, NumPy, CPU/CUDA/XPU Torch, shuffle generator, and replay sampling; exact-step test passes. File-stream cursor persistence remains open. |
 | Model training proof, exact resume, full data/tutor gates | 0 | Open; verifier reports each missing gate as FAIL. |
 | Full month-scale training/evaluation not yet demonstrated | 0 | Open. |
 | Tutor loop with fresh quizzes, two-pass mastery, and final 100-question exam | 0 | Open. |
