@@ -134,6 +134,26 @@ Command from `jarvis`: `..\.venv\Scripts\python.exe -m pytest -q`
 36 passed, 3 subtests passed in 3.40s
 ```
 
+### Fail-closed arbitrary-code step (2026-11-05)
+
+Focused command: `.venv\Scripts\python.exe -m pytest -q test_code_execution_limits.py test_coding_assessment.py`
+
+```text
+8 passed, 7 subtests passed in 2.63s
+```
+
+Root suite: `.venv\Scripts\python.exe -m pytest -q --ignore=jarvis`
+
+```text
+132 passed, 38 subtests passed in 25.16s
+```
+
+Nested suite, from `jarvis`: `..\.venv\Scripts\python.exe -m pytest -q`
+
+```text
+36 passed, 3 subtests passed in 3.36s
+```
+
 ## Verifier run 2026-11-05T07:31:14.393387+00:00
 
 Command: `python.exe verify_all.py`
