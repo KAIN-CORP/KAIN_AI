@@ -45,6 +45,12 @@
 - **Reason:** Requiring the verifier to read its own final output before it has written that output creates a circular check. A follow-up verifier run validates the saved clone evidence, while the captured child result must have every substantive gate pass except the measured G16 mastery failure.
 - **Rejected alternative:** Require the clone verifier's audit file to say it exited 0. That incorrectly makes an honestly reported G16 NOT_MET run impossible to audit.
 
+## Optional search dependency in test suite
+
+- **Decision:** Let the web-source-filter test install its fake `DDGS` attribute with `unittest.mock.patch(create=True)`.
+- **Reason:** `ddgs` is deliberately an optional extra, while the test exercises the source allowlist using a fake provider. The fresh-clone run failed only because the test tried to patch an import that is absent when optional extras are omitted. With the test double installed, its original safe/unsafe URL assertions still run unchanged.
+- **Rejected alternative:** Make the optional web-search package a mandatory install just to satisfy a fake-provider unit test.
+
 ## Tutor state location
 
 - **Decision:** Store new teacher-loop resume state at `data/tutor/loop_state.json`.

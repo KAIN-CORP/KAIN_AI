@@ -151,7 +151,9 @@ class TutorAppProgressTests(unittest.TestCase):
                      "body": "An alphabet is a standardized set of letters used to write one or more languages."},
                 ]
 
-        with patch("tutor_app.HAS_DDGS", True), patch("tutor_app.DDGS", return_value=FakeSearch()):
+        # `ddgs` is an optional extra. The test uses a fake provider, so it
+        # should remain runnable when that optional package is not installed.
+        with patch("tutor_app.HAS_DDGS", True), patch("tutor_app.DDGS", return_value=FakeSearch(), create=True):
             text, items = fetch_web_facts("alphabet")
         self.assertEqual(len(items), 1)
         self.assertIn("wikipedia.org", items[0]["source"])

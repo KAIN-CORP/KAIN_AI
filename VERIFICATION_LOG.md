@@ -767,3 +767,23 @@ Command from the retained legacy scaffold folder: `..\.venv\Scripts\python.exe -
 ```
 
 Both commands exited 0. No test was skipped. The nested folder was already present; no new Jarvis subfolder was created.
+
+## Fresh-clone issue found during audit
+
+The fresh clone's first full root suite run reported `1 failed, 148 passed, 38 subtests passed`. The failing test was `test_web_learning_rejects_unapproved_sources`: it attempted to patch `tutor_app.DDGS`, which does not exist when the explicitly optional `ddgs` extra is absent. The test uses a fake provider, so the fixture now creates the fake attribute with `create=True`; all safety assertions remain unchanged. This fixes test setup rather than removing or reducing a check. A complete suite rerun is required before continuing the audit.
+
+## Regression after the clean-clone test-fixture correction
+
+Command: `.\.venv\Scripts\python.exe -m pytest -q --ignore=jarvis`
+
+```text
+149 passed, 38 subtests passed in 73.47s (0:01:13)
+```
+
+Command from `jarvis`: `..\.venv\Scripts\python.exe -m pytest -q`
+
+```text
+36 passed, 3 subtests passed in 10.48s
+```
+
+Both exit codes were 0. The full optional-dependency-independent fake-provider test passed; no tests were skipped.
