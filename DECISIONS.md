@@ -24,3 +24,9 @@
 - **Decision:** Ignore virtual environments, Python caches, secrets, training data, and generated model weights in Git while keeping the local files on disk.
 - **Reason:** They are environment-specific, potentially large, or private; they are reproducible or should remain local.
 - **Rejected alternative:** Commit the 36,000+ file virtual environment and local checkpoints.
+
+## Data pipeline validation
+
+- **Decision:** Validate the root project's existing explicit whole-file manifest and streaming reader rather than introducing a second binary token-data pipeline alongside the dynamic-tokenizer trainer.
+- **Reason:** `train.py` already consumes only manifest train files, and `core.feed_files` streams them in bounded chunks. Tests now verify split disjointness and streamed-text ordering.
+- **Rejected alternative:** Add `train.bin`/`val.bin` files that the active trainer would not consume. This would create redundant data paths without strengthening the actual training run.

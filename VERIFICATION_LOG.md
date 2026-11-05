@@ -29,6 +29,8 @@ Commands and results observed in this workspace. No credentials or API keys are 
 - Exact resume test `.venv\Scripts\python.exe -m pytest -vv test_resume_equivalence.py` -> `1 passed in 4.93s`; it compares all 20 observed step losses in one run against 10 steps, save/load, and 10 resumed steps.
 - After checkpoint/RNG changes, root suite -> `125 passed, 38 subtests passed in 13.86s`; nested suite -> `36 passed, 3 subtests passed in 3.44s`, no skips.
 - Latest verifier run after exact resume -> G05 PASS; G03 measured `125 passed` root and `36 passed` nested with zero skips. Total 6 PASS and 16 FAIL; G01 remains FAIL pending a real fresh-clone install.
+- First focused run of `test_data_pipeline.py` -> 1 failed, 1 passed because the new test compared Windows path strings with `Path` objects. The test was corrected to compare resolved `Path` values; rerun -> `2 passed in 2.63s`.
+- After the data-pipeline tests, root suite -> `127 passed, 38 subtests passed in 17.06s`; separate nested suite -> `36 passed, 3 subtests passed in 3.55s`.
 - An isolated root test required normal local Windows loopback because the sandbox blocked Python's asyncio self-pipe; elevated isolated rerun passed in 2.79s.
 - Baseline commit: `94f03af6` (`baseline`).
 
@@ -434,4 +436,49 @@ ERROR: file or directory not found: test_hardware_safety.py
 --- nested scaffold tests ---
 ....................................                                  [100%]
 36 passed, 3 subtests passed in 3.46s
+```
+
+## Verifier run 2026-11-05T07:51:21.524438+00:00
+
+Command: `python.exe verify_all.py`
+
+- G01 FAIL: Python 3.11.9; in root .venv=True; pip check exit=0; unpinned requirements=False; fresh-clone requirements install recorded=False
+- G02 PASS: PyTorch 2.15.0+cpu; CPU tensor operation succeeded
+- G03 PASS: root={'passed': 127, 'subtests': 38, 'skipped': 0, 'failed': 0, 'errors': 0}, nested={'passed': 36, 'subtests': 3, 'skipped': 0, 'failed': 0, 'errors': 0}, baseline=119; exit codes root=0, nested=0
+- G04 PASS: {"elapsed_seconds": 0.28728309999951307, "final_loss": 0.00155819917563349, "initial_loss": 2.811540365219116, "loss_ratio": 0.0005542154738056029, "parameter_count": 26496, "steps": 120}
+- G05 PASS: .                                                                        [100%]
+1 passed in 2.93s
+- G06 PASS: ..                                                                       [100%]
+2 passed in 1.57s
+- G07 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_tokenizer_scale.py
+- G08 PASS: ..                                                                       [100%]
+2 passed in 1.50s
+- G09 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_code_execution_limits.py
+- G10 FAIL: no tests ran in 0.00s
+ERROR: file or directory not found: test_hardware_safety.py
+- G11 FAIL: no real reports/train_log.csv exists
+- G12 FAIL: missing or empty real training artifacts: ['loss.png', 'samples.md']
+- G13 FAIL: automated tutor loop tests and log-derived progress chart are not complete
+- G14 FAIL: no tutor interruption/resume test exists
+- G15 FAIL: EVAL_REPORT.md with per-topic and overall exam results is missing
+- G16 FAIL: tutor_report.md with measured mastery status is missing
+- G17 FAIL: DATA_SOURCES.md is missing
+- G18 FAIL: cloud\colab_train.ipynb is missing from the canonical project root
+- G19 PASS: no credential values found in tracked text; environment files are not tracked
+- G20 FAIL: TRAIN_GUIDE.md is missing
+- G21 FAIL: FRESH_CLONE_AUDIT.md is missing; independent clone/venv run has not been recorded
+- G22 FAIL: missing records: ['FINAL_REPORT.md']
+
+### Captured test command output
+
+```text
+................................................ [ 37%]
+...............................................................................                                                    [100%]
+127 passed, 38 subtests passed in 15.29s
+
+--- nested scaffold tests ---
+....................................                                  [100%]
+36 passed, 3 subtests passed in 3.39s
 ```
