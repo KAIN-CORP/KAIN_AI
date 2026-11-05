@@ -73,3 +73,59 @@ def test_loop_saves_round_state_and_resumes_after_a_pause(tmp_path) -> None:
     resumed = TutorLoop(student, MockTeacher(), tmp_path, [topic], quiz_size=3,
                         final_exam_size=100).run(resume=True)
     assert resumed["mastery"][topic.name]["status"] == "MASTERED"
+
+
+def test_later_training_replays_earlier_mastered_topic(tmp_path) -> None:
+    class ReviewTrackingStudent(LearnableMockStudent):
+        saw_review = False
+        def train(self, examples, steps):
+            self.saw_review |= any("color fact blue" in example.question for example in examples)
+            return super().train(examples, steps)
+
+    topics = [
+        Topic("color fact blue", "blue", lessons_per_round=8, max_rounds=3),
+        Topic("arithmetic fact two plus two", "4", lessons_per_round=8, max_rounds=3),
+    ]
+    student = ReviewTrackingStudent()
+    TutorLoop(student, MockTeacher(), tmp_path, topics, quiz_size=3,
+              final_exam_size=100).run()
+    assert student.saw_review
+
+
+def test_regression_check_sends_forgotten_topic_back_with_bounded_rounds(tmp_path) -> None:
+    class ForgettingStudent(LearnableMockStudent):
+        arithmetic_rounds = 0
+        def train(self, examples, steps):
+            # Simulate catastrophic forgetting by keeping only the last lesson answer.
+            answer = examples[-1].answer
+            if answer == "4":
+                self.arithmetic_rounds += 1
+                self.known = {"not-yet"} if self.arithmetic_rounds == 1 else {"4"}
+            else:
+                self.known = {answer}
+            return steps
+
+        def answer(self, question):
+            if self.impossible:
+                return "unknown"
+            if "color fact blue" in question:
+                return "blue" if "blue" in self.known else "unknown"
+            if "arithmetic fact two plus two" in question:
+                return "4" if "4" in self.known else "unknown"
+            return "unknown"
+
+    topics = [
+        Topic("color fact blue", "blue", lessons_per_round=8, max_rounds=3),
+        Topic("arithmetic fact two plus two", "4", lessons_per_round=8, max_rounds=3),
+    ]
+    report = TutorLoop(ForgettingStudent(), MockTeacher(), tmp_path, topics,
+                       quiz_size=3, final_exam_size=100).run()
+    with (tmp_path / "tutor_log.csv").open(encoding="utf-8", newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    assert any(row["topic"] == "regression:color fact blue" for row in rows)
+    assert report["mastery"]["color fact blue"]["status"] == "NOT_MASTERED"
+    assert report["final_exam"]["questions"] >= 100
+    state = json.loads((tmp_path / "data" / "tutor" / "loop_state.json").read_text(encoding="utf-8"))
+    assert all(value <= topic.max_rounds for topic, value in
+               ((next(t for t in topics if t.name == name), used)
+                for name, used in state["rounds_used"].items()))

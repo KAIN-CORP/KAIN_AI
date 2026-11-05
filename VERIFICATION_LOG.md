@@ -700,3 +700,70 @@ Command: `python.exe verify_all.py`
 ....................................                                  [100%]
 36 passed, 3 subtests passed in 3.38s
 ```
+
+## Verifier run 2026-11-05T08:41:10.310855+00:00
+
+Command: `python.exe verify_all.py`
+
+- G01 FAIL: Python 3.11.9; in root .venv=True; pip check exit=0; unpinned requirements=False; fresh-clone requirements install recorded=False
+- G02 PASS: PyTorch 2.15.0+cpu; CPU tensor operation succeeded
+- G03 PASS: root={'passed': 146, 'subtests': 38, 'skipped': 0, 'failed': 0, 'errors': 0}, nested={'passed': 36, 'subtests': 3, 'skipped': 0, 'failed': 0, 'errors': 0}, baseline=119; exit codes root=0, nested=0
+- G04 PASS: {"elapsed_seconds": 0.9530110000014247, "final_loss": 0.00155819917563349, "initial_loss": 2.811540365219116, "loss_ratio": 0.0005542154738056029, "parameter_count": 26496, "steps": 120}
+- G05 PASS: .                                                                        [100%]
+1 passed in 9.78s
+- G06 PASS: ...                                                                      [100%]
+3 passed in 5.23s
+- G07 PASS: ..                                                                       [100%]
+2 passed in 35.77s
+- G08 PASS: ..                                                                       [100%]
+2 passed in 4.88s
+- G09 PASS: ...                                                                      [100%]
+3 passed in 5.08s
+- G10 PASS: ...                                                                      [100%]
+3 passed in 4.96s
+
+..                                                                       [100%]
+2 passed in 5.08s
+- G11 PASS: latest run 20261105T083114357695Z: train loss 6.004657->1.297904; validation loss 6.000447->1.724988
+- G12 PASS: loss plot, samples, and checkpoint are non-empty
+- G13 PASS: .....                                                                    [100%]
+5 passed in 5.42s
+- G14 PASS: .                                                                        [100%]
+1 passed, 4 deselected in 5.12s
+- G15 PASS: 100+ held-out questions and documented overlap check
+- G16 FAIL: tutor_report.md with measured mastery status is missing
+- G17 PASS: dataset source, license, and provenance fields are required
+- G18 FAIL: cloud\colab_train.ipynb is missing from the canonical project root
+- G19 PASS: no credential values found in tracked text; environment files are not tracked
+- G20 FAIL: TRAIN_GUIDE.md is missing
+- G21 FAIL: FRESH_CLONE_AUDIT.md is missing; independent clone/venv run has not been recorded
+- G22 FAIL: missing records: ['FINAL_REPORT.md']
+
+### Captured test command output
+
+```text
+................................................ [ 32%]
+........................................................................ [ 82%]
+..........................                                 [100%]
+146 passed, 38 subtests passed in 77.16s (0:01:17)
+
+--- nested scaffold tests ---
+....................................                                  [100%]
+36 passed, 3 subtests passed in 10.67s
+```
+
+## Final root-suite run after verifier and recovery-record changes
+
+Command: `.\.venv\Scripts\python.exe -m pytest -q --ignore=jarvis`
+
+```text
+149 passed, 38 subtests passed in 74.33s (0:01:14)
+```
+
+Command from the retained legacy scaffold folder: `..\.venv\Scripts\python.exe -m pytest -q`
+
+```text
+36 passed, 3 subtests passed in 10.51s
+```
+
+Both commands exited 0. No test was skipped. The nested folder was already present; no new Jarvis subfolder was created.

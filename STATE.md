@@ -2,7 +2,7 @@
 
 ## Current phase and step
 
-Phase A: CPU-only Python 3.11/PyTorch 2.15 environment works. Dataset manifests require per-file license and provenance. A deterministic CC0 demo corpus has train 7,134 bytes, validation 1,826, test 1,827. Real CPU training completed 10 passes / 49 optimizer steps on an 861,824-parameter random-init Transformer: train loss 6.004657→1.297904; validation 6.000447→1.724988; 8,211.65 tokens/s; 20 fixed-seed samples and non-empty checkpoint/chart/log saved. Actual tutor run exhausted 8 rounds per topic and scored 0/100 on the held-out exam; both topics remain NOT_MASTERED, overlap 0 (G16 NOT_MET after max rounds). Latest full suites: root 146 passed, 38 subtests; nested 36 passed, 3 subtests. Next: resume-equivalence for training-file cursor/memmap gap or proceed to notebooks and beginner guides. Canonical root is `D:\KAIN CORP\KAIN_AI`.
+Current work is in the canonical repository root `D:\KAIN CORP\KAIN_AI` (KAIN_AI is Jarvis; no new nested Jarvis project is being created). The current project has Python 3.11.9 and CPU PyTorch 2.15.0. A deterministic CC0 corpus has train 7,134 bytes, validation 1,826, test 1,827. The recorded real training run completed 49 optimizer steps on an 861,824-parameter random-init Transformer: train loss 6.004657→1.297904; validation loss 6.000447→1.724988; 8,211.65 tokens/sec. The latest real tutor attempt scored 50/100 (color 0/50, arithmetic 50/50), exhausted eight rounds per topic, and had zero held-out overlap; mastery remains NOT_MET. Latest full suite output: root 149 passed / 38 subtests; retained nested scaffold 36 passed / 3 subtests; no skips. Current step: finish the fresh-clone audit, run the final verifier, and replace the in-progress final report with measured gate results. Open gaps include no training-file cursor resume, no token memmap pipeline, and no measured mastery. No cloud account or hosted-teacher service has been used.
 
 ## Completed
 
@@ -32,7 +32,7 @@ Phase A: CPU-only Python 3.11/PyTorch 2.15 environment works. Dataset manifests 
 
 ## Next step
 
-Disable or isolate existing real camera, microphone, and desktop controls to satisfy the MOCK-only rule. Then implement the mock tutor loop. Still required: memmap data prep or documented unresolved status, file-stream position resume, and remaining evidence gates.
+Finish verifier self-reference repair, run the fresh-clone setup/training/tutor/audit, execute final verification, update final documentation, and commit the completed evidence. Keep mastery NOT_MET if it remains below the unchanged threshold.
 
 ## Open problems and attempts
 
@@ -48,7 +48,8 @@ Disable or isolate existing real camera, microphone, and desktop controls to sat
 | Verifier invoked the overfit script by file path, so its project import failed | 1 | Fixed to run the module; actual measured CPU proof now passes G04. |
 | Checkpoints did not save all RNG states for exact resume | 1 | Fixed for Python, NumPy, CPU/CUDA/XPU Torch, shuffle generator, and replay sampling; exact-step test passes. File-stream cursor persistence remains open. |
 | New data test compared Windows string paths to `Path` objects | 1 | Fixed the test to normalize resolved `Path` values; product code and test requirements were unchanged. |
-| Model training proof, exact resume, full data/tutor gates | 0 | Open; verifier reports each missing gate as FAIL. |
-| Full month-scale training/evaluation not yet demonstrated | 0 | Open. |
-| Tutor loop with fresh quizzes, two-pass mastery, and final 100-question exam | 0 | Open. |
-| Fresh-clone audit and human cloud account actions | 0 | Open; see `HUMAN_TODO.md`. |
+| Tutor mastery at unchanged 90% threshold | 3 | Three real model attempts; latest is 50/100 overall, color 0/50, arithmetic 50/50. Correctly remains NOT_MET after round limits. |
+| NumPy memmap train/validation pipeline | 1 | Existing trainer streams manifest-pinned text files; memmap remains unresolved. |
+| Training-file cursor resume | 1 | Checkpoints restore optimizer, scheduler, step, and RNG states; an interrupted pass restarts at the next pass boundary. Mid-file cursor remains unresolved. |
+| Fresh-clone audit | 1 | In progress; see current step and `HUMAN_TODO.md`. |
+

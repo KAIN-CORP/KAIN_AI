@@ -1,17 +1,18 @@
 topic,round,quiz_score,weak_areas,training_steps,checkpoint_path
-color fact blue,1,0.000000,color fact blue,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-color fact blue,2,0.000000,color fact blue,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-color fact blue,3,0.000000,color fact blue,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-color fact blue,4,0.000000,color fact blue,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-color fact blue,5,0.000000,color fact blue,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-color fact blue,6,0.000000,color fact blue,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-color fact blue,7,0.000000,color fact blue,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-color fact blue,8,0.000000,color fact blue,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-arithmetic fact two plus two,1,0.000000,arithmetic fact two plus two,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-arithmetic fact two plus two,2,0.000000,arithmetic fact two plus two,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-arithmetic fact two plus two,3,0.000000,arithmetic fact two plus two,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-arithmetic fact two plus two,4,0.000000,arithmetic fact two plus two,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-arithmetic fact two plus two,5,0.000000,arithmetic fact two plus two,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-arithmetic fact two plus two,6,0.000000,arithmetic fact two plus two,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-arithmetic fact two plus two,7,0.000000,arithmetic fact two plus two,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
-arithmetic fact two plus two,8,0.000000,arithmetic fact two plus two,1,D:\KAIN CORP\KAIN_AI\checkpoints\tutor_student.pt
+color fact blue,1,0.000000,color fact blue,9,reports\tutor_attempt3\checkpoints\tutor_student.pt
+color fact blue,2,0.000000,color fact blue,16,reports\tutor_attempt3\checkpoints\tutor_student.pt
+color fact blue,3,0.000000,color fact blue,16,reports\tutor_attempt3\checkpoints\tutor_student.pt
+color fact blue,4,0.000000,color fact blue,16,reports\tutor_attempt3\checkpoints\tutor_student.pt
+color fact blue,5,0.000000,color fact blue,16,reports\tutor_attempt3\checkpoints\tutor_student.pt
+color fact blue,6,0.300000,color fact blue,16,reports\tutor_attempt3\checkpoints\tutor_student.pt
+color fact blue,7,1.000000,,16,reports\tutor_attempt3\checkpoints\tutor_student.pt
+color fact blue,8,1.000000,,16,reports\tutor_attempt3\checkpoints\tutor_student.pt
+arithmetic fact two plus two,1,0.000000,arithmetic fact two plus two,16,reports\tutor_attempt3\checkpoints\tutor_student.pt
+arithmetic fact two plus two,2,0.000000,arithmetic fact two plus two,16,reports\tutor_attempt3\checkpoints\tutor_student.pt
+arithmetic fact two plus two,3,0.000000,arithmetic fact two plus two,16,reports\tutor_attempt3\checkpoints\tutor_student.pt
+regression:color fact blue,3,0.000000,color fact blue,0,reports\tutor_attempt3\checkpoints\tutor_student.pt
+arithmetic fact two plus two,4,0.000000,arithmetic fact two plus two,16,reports\tutor_attempt3\checkpoints\tutor_student.pt
+arithmetic fact two plus two,5,0.000000,arithmetic fact two plus two,16,reports\tutor_attempt3\checkpoints\tutor_student.pt
+arithmetic fact two plus two,6,0.000000,arithmetic fact two plus two,16,reports\tutor_attempt3\checkpoints\tutor_student.pt
+arithmetic fact two plus two,7,0.100000,arithmetic fact two plus two,16,reports\tutor_attempt3\checkpoints\tutor_student.pt
+arithmetic fact two plus two,8,1.000000,,16,reports\tutor_attempt3\checkpoints\tutor_student.pt

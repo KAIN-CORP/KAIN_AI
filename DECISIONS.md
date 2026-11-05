@@ -39,6 +39,12 @@
 - **Rejected alternative:** Leave real I/O available behind prompts. Human confirmation alone does not satisfy MOCK-only mode or provide an emergency stop.
 - **Limit:** `MockEmergencyStop` is a software simulation and cannot stop physical hardware.
 
+## Fresh-clone verification gate
+
+- **Decision:** G21 reads machine-readable evidence captured from an independent clone, including setup exit codes and the clone verifier's gate results. It permits the clone run's G21 result to be stale in that captured snapshot because the verifier writes its result only after all gates finish.
+- **Reason:** Requiring the verifier to read its own final output before it has written that output creates a circular check. A follow-up verifier run validates the saved clone evidence, while the captured child result must have every substantive gate pass except the measured G16 mastery failure.
+- **Rejected alternative:** Require the clone verifier's audit file to say it exited 0. That incorrectly makes an honestly reported G16 NOT_MET run impossible to audit.
+
 ## Tutor state location
 
 - **Decision:** Store new teacher-loop resume state at `data/tutor/loop_state.json`.
