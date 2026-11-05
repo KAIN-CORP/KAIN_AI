@@ -787,3 +787,54 @@ Command from `jarvis`: `..\.venv\Scripts\python.exe -m pytest -q`
 ```
 
 Both exit codes were 0. The full optional-dependency-independent fake-provider test passed; no tests were skipped.
+
+## Verifier run 2026-11-05T09:44:48.384752+00:00
+
+Command: `python.exe verify_all.py`
+
+- G01 PASS: Python 3.11.9; in root .venv=True; pip check exit=0; unpinned requirements=False; fresh-clone requirements install recorded=True
+- G02 PASS: PyTorch 2.15.0+cpu; CPU tensor operation succeeded
+- G03 PASS: root={'passed': 149, 'subtests': 38, 'skipped': 0, 'failed': 0, 'errors': 0}, nested={'passed': 36, 'subtests': 3, 'skipped': 0, 'failed': 0, 'errors': 0}, baseline=119; exit codes root=0, nested=0
+- G04 PASS: {"elapsed_seconds": 0.3237829999998212, "final_loss": 0.00155819917563349, "initial_loss": 2.811540365219116, "loss_ratio": 0.0005542154738056029, "parameter_count": 26496, "steps": 120}
+- G05 PASS: .                                                                        [100%]
+1 passed in 5.33s
+- G06 PASS: ...                                                                      [100%]
+3 passed in 2.78s
+- G07 PASS: ..                                                                       [100%]
+2 passed in 15.26s
+- G08 PASS: ..                                                                       [100%]
+2 passed in 2.45s
+- G09 PASS: ...                                                                      [100%]
+3 passed in 2.72s
+- G10 PASS: ...                                                                      [100%]
+3 passed in 2.55s
+
+..                                                                       [100%]
+2 passed in 2.78s
+- G11 PASS: latest run 20261105T085821579985Z: train loss 6.004657->5.730613; validation loss 6.000447->5.458208
+- G12 PASS: loss plot, samples, and checkpoint are non-empty
+- G13 PASS: .......                                                                  [100%]
+7 passed in 3.11s
+- G14 PASS: .                                                                        [100%]
+1 passed, 6 deselected in 3.10s
+- G15 PASS: 100+ held-out questions and documented overlap check
+- G16 FAIL: real tutor report records at least one topic below its unchanged threshold
+- G17 PASS: dataset source, license, and provenance fields are required
+- G18 PASS: both canonical cloud notebooks parse and have only the documented REPO_URL placeholder
+- G19 PASS: no credential values found in tracked text; environment files are not tracked
+- G20 PASS: found 10 numbered guide sections; 10 are required
+- G21 PASS: fresh-clone setup exits install/guide/tests=0/0/0; fresh verifier passes=21, fails=1, G16 is the only non-meta gate failure=True
+- G22 PASS: all required records exist
+
+### Captured test command output
+
+```text
+................................................ [ 32%]
+........................................................................ [ 80%]
+.............................                              [100%]
+149 passed, 38 subtests passed in 33.45s
+
+--- nested scaffold tests ---
+....................................                                  [100%]
+36 passed, 3 subtests passed in 5.80s
+```
