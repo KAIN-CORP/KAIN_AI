@@ -1,0 +1,4 @@
+body: humanoid_skeleton
+mode: simulation
+actuators: [left_arm, right_arm, left_leg, right_leg]
+sensors: [joint_position, balance]

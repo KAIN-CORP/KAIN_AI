@@ -1,0 +1,11 @@
+{
+  "device": "tv",
+  "connector": "wifi_http",
+  "permission_level": 2,
+  "category": "ordinary",
+  "actions": {
+    "set_volume": {"parameters": {"volume": [0, 30]}},
+    "power": {"parameters": {"enabled": [0, 1]}}
+  },
+  "limits": {"rate_per_minute": 10}
+}

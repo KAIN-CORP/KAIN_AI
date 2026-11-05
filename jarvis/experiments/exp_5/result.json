@@ -1,0 +1,16 @@
+{
+  "id": 5,
+  "round": 1,
+  "change": "lr 0.0003 -> 0.00015",
+  "reason": "Test a learning rate half as large because the loss trend needs a controlled comparison.",
+  "before": {
+    "diagnosis": "Recent training errors need review before another run.",
+    "train_rows": 0
+  },
+  "after": {
+    "status": "mock_only",
+    "reason": "Dry-run uses the mock teacher and never changes a training setting."
+  },
+  "decision": "deferred",
+  "time": 1793860887.5777183
+}

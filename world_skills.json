@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "description": "Editable topic catalogue for KAIN's ongoing open-world learning stage. Add categories and topics as needed.",
+  "domains": [
+    {
+      "name": "Languages and communication",
+      "topics": ["learning another language", "translation and interpreting basics", "clear writing and editing", "public speaking", "conversation and listening", "creative writing and storytelling", "reading literature and poetry"]
+    },
+    {
+      "name": "Mathematics and formal reasoning",
+      "topics": ["arithmetic and number sense", "algebra", "geometry and trigonometry", "calculus", "statistics and probability", "logic and proof", "discrete mathematics", "linear algebra", "optimization"]
+    },
+    {
+      "name": "Natural and earth sciences",
+      "topics": ["biology and ecology", "human biology", "chemistry", "physics", "astronomy and space science", "geology and earth science", "weather and climate", "ocean science", "scientific methods and experiments"]
+    },
+    {
+      "name": "Medical and health sciences",
+      "topics": ["anatomy and physiology", "public health", "nutrition", "medical terminology", "epidemiology basics", "first aid education", "pharmacology concepts for students", "healthcare systems", "medical research literacy"]
+    },
+    {
+      "name": "Computers, laptops, and mobile devices",
+      "topics": ["using a Windows laptop", "using a Linux computer", "using an Android phone", "using an iPhone", "files folders and backups", "keyboard mouse touchpad and touchscreen", "installing and updating software safely", "accessibility settings", "email and messaging apps", "word processing spreadsheets and presentations", "web browsing and search", "connecting Wi-Fi and Bluetooth", "device privacy and security", "troubleshooting common device problems", "responsible use of computer control tools"]
+    },
+    {
+      "name": "Programming and computer science",
+      "topics": ["Python programming", "JavaScript and web development", "HTML and CSS", "mobile app development", "algorithms and data structures", "databases and SQL", "operating systems", "networking basics", "cybersecurity fundamentals", "software testing and debugging", "version control with Git", "artificial intelligence and machine learning", "computer graphics programming", "automation and scripting"]
+    },
+    {
+      "name": "Cybersecurity and authorized ethical hacking",
+      "topics": ["ethical hacking principles and permission boundaries", "penetration testing only on systems owned or explicitly authorized", "web security testing in PortSwigger Web Security Academy labs", "OWASP Web Security Testing Guide methodology", "OWASP Juice Shop intentionally vulnerable local training lab", "capture the flag challenges in authorized sandboxes", "secure coding and common web vulnerabilities", "network defense and traffic analysis", "threat modeling and risk assessment", "password security and multi-factor authentication", "security log analysis and incident response", "vulnerability reporting and responsible disclosure", "digital forensics using provided training images", "malware identification and defensive analysis in an isolated lab"]
+    },
+    {
+      "name": "Engineering and technology",
+      "topics": ["mechanical engineering", "electrical and electronics engineering", "civil and structural engineering", "chemical engineering", "aerospace engineering", "robotics and control systems", "renewable energy systems", "manufacturing and materials", "product design and prototyping", "sensors and embedded systems"]
+    },
+    {
+      "name": "Arts, design, and media creation",
+      "topics": ["drawing and illustration", "painting and color theory", "graphic design", "3D modeling and rendering", "animation and motion graphics", "photography and image editing", "video editing and filmmaking", "music theory and composition", "sound recording and audio editing", "fashion and textile design", "architecture and interior design", "crafts and sculpture"]
+    },
+    {
+      "name": "Trades, making, and repair",
+      "topics": ["woodworking and furniture making", "basic sewing and clothing repair", "plumbing principles", "electrical safety and household circuits", "construction methods", "welding and metalworking concepts", "automotive maintenance", "bicycle repair", "appliance troubleshooting", "tool identification and safe use"]
+    },
+    {
+      "name": "Home, food, and outdoor skills",
+      "topics": ["food preparation and cooking", "baking", "food hygiene and kitchen safety", "household cleaning and organization", "gardening and plant care", "food growing and agriculture", "basic home maintenance", "camping and outdoor safety", "sewing and care of clothes", "time management and daily planning"]
+    },
+    {
+      "name": "Business, money, and work",
+      "topics": ["personal budgeting and saving", "economics basics", "accounting and bookkeeping", "entrepreneurship", "project management", "marketing and communication", "teamwork and leadership", "career planning and interview skills", "customer service", "ethical business practice"]
+    },
+    {
+      "name": "Society and the humanities",
+      "topics": ["world history", "geography and map reading", "civics and government", "law and legal systems for general education", "philosophy and ethics", "psychology", "sociology and culture", "religions and comparative traditions", "education and teaching", "research and information literacy"]
+    },
+    {
+      "name": "Movement, sports, and personal development",
+      "topics": ["exercise and physical fitness", "sports rules and tactics", "dance and movement", "first aid awareness", "communication and conflict resolution", "critical thinking and decision making", "study skills and memory strategies", "self-care and emotional literacy"]
+    },
+    {
+      "name": "Creating and executing projects",
+      "topics": ["turning an idea into a written plan", "making a drawing or digital design", "creating and rendering a 3D scene", "building a simple website", "planning and testing a small program", "designing a simple experiment", "building a prototype safely", "documenting and presenting project results", "using permitted computer tools to complete a task", "combining art science and engineering in a project"]
+    },
+    {
+      "name": "Everyday independence and personal organization",
+      "topics": ["reading clocks calendars and schedules", "planning a day and prioritizing tasks", "setting goals and tracking progress", "organizing papers files and belongings", "making appointments and keeping records", "using maps and public transit", "shopping and comparing products", "understanding labels instructions and signs", "basic consumer rights and avoiding scams", "communication etiquette in person and online"]
+    },
+    {
+      "name": "Communication, literacy, and information skills",
+      "topics": ["alphabetic and nonalphabetic writing systems", "reading instructions and reference material", "note taking and summarizing", "asking clear questions", "explaining ideas to different audiences", "interviewing and active listening", "fact checking and source evaluation", "media and advertising literacy", "visual communication and diagram reading", "accessible and plain language communication"]
+    },
+    {
+      "name": "Languages and cultural knowledge",
+      "topics": ["beginner language learning methods", "pronunciation and phonetics", "grammar and vocabulary building", "conversation practice across languages", "translation ethics and context", "sign languages and Deaf culture", "language families and linguistics", "cross-cultural communication", "regional customs and respectful interaction"]
+    },
+    {
+      "name": "Money, consumer, and administrative skills",
+      "topics": ["banking and account safety", "understanding bills receipts and invoices", "interest debt and credit concepts", "tax concepts and record keeping for learning", "insurance concepts and comparing coverage", "renting and understanding a lease for general education", "forms applications and official correspondence", "negotiation and resolving customer service issues", "recognizing financial fraud and phishing"]
+    },
+    {
+      "name": "Caregiving and community support",
+      "topics": ["age-appropriate child development education", "supporting older adults respectfully", "accessible communication and disability inclusion", "care routines and safe handwashing", "community volunteering and mutual aid", "recognizing emergencies and contacting local services", "basic first aid education from reputable sources", "boundaries consent and safeguarding principles"]
+    },
+    {
+      "name": "Food, nutrition, and hospitality",
+      "topics": ["knife skills and safe kitchen setup", "boiling steaming roasting and frying methods", "meal planning and food budgeting", "cooking staple foods and simple meals", "recipe scaling and ingredient substitutions", "baking methods and measurement", "food storage and preventing cross contamination", "dietary needs and allergen awareness", "serving food and hospitality etiquette", "regional cuisines and food history"]
+    },
+    {
+      "name": "Agriculture, animals, and environment",
+      "topics": ["soil care and composting", "growing vegetables herbs and fruit", "plant identification and seasonal care", "water conservation and irrigation basics", "animal behavior and humane care education", "pet care and veterinary visit preparation", "ecosystems and biodiversity observation", "recycling repair and waste reduction", "environmental monitoring and conservation"]
+    },
+    {
+      "name": "Transportation and mobility",
+      "topics": ["pedestrian and bicycle safety", "bicycle maintenance and repair", "public transportation planning", "road signs and traffic safety education", "vehicle maintenance concepts and owner manuals", "navigation and route planning", "cargo handling and safe lifting basics", "accessibility in travel and mobility"]
+    },
+    {
+      "name": "Construction, utilities, and household systems",
+      "topics": ["reading simple construction plans", "measuring marking and estimating materials", "safe use of common hand tools", "home energy efficiency basics", "water plumbing system concepts", "electrical hazard recognition and when to call a professional", "heating cooling and ventilation basics", "building maintenance and inspection checklists", "worksite safety and protective equipment"]
+    },
+    {
+      "name": "Manufacturing, logistics, and quality",
+      "topics": ["production planning and workflow", "measurement and tolerances", "quality inspection and documentation", "inventory and warehouse organization", "packaging and shipping concepts", "supply chain fundamentals", "lean process improvement basics", "materials identification and recycling"]
+    },
+    {
+      "name": "Professional and workplace skills",
+      "topics": ["writing a resume and portfolio", "job search and interview practice", "workplace communication and collaboration", "meeting planning and documentation", "project estimation and delivery", "time and task management at work", "mentoring and giving constructive feedback", "professional ethics and confidentiality", "small business operations and customer discovery"]
+    },
+    {
+      "name": "Law, citizenship, and public services",
+      "topics": ["how laws and courts work in general", "digital rights privacy and consent", "civic participation and local government", "using public libraries and public services", "emergency preparedness and public alerts", "human rights and accessibility principles", "understanding contracts as general education", "legal research literacy and finding official sources"]
+    },
+    {
+      "name": "Research, teaching, and learning methods",
+      "topics": ["designing a fair test or experiment", "keeping a lab notebook", "reading charts tables and research papers", "citation and avoiding plagiarism", "teaching a beginner with examples", "practice retrieval and spaced review", "building a portfolio of demonstrated skills", "peer review and revising work", "using simulations and models responsibly"]
+    },
+    {
+      "name": "Performing arts, craft, and recreation",
+      "topics": ["acting and improvisation", "public performance and stagecraft", "singing and vocal care", "playing musical instruments", "dance technique and choreography", "knitting crochet and textile crafts", "paper crafts and bookbinding", "board games and strategy", "creative hobbies and collection care"]
+    },
+    {
+      "name": "Digital creation and modern tools",
+      "topics": ["using a smartphone camera and organizing photos", "video calls and online meeting tools", "cloud storage and backup practices", "digital accessibility and assistive technology", "creating documents spreadsheets and slides", "audio video and image editing workflows", "3D printing concepts and safe preparation", "using AI tools critically and checking outputs", "privacy settings and account recovery"]
+    },
+    {
+      "name": "Safety, resilience, and emergency readiness",
+      "topics": ["home fire prevention and escape planning", "weather hazard preparedness", "water and outdoor safety", "basic risk assessment and hazard reporting", "personal cybersecurity and account recovery", "de-escalation and seeking help", "safe storage and handling of household products", "recognizing when a task needs a trained professional"]
+    }
+  ]
+}

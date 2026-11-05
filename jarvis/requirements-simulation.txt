@@ -1,0 +1,2 @@
+# Optional full two-phase cube solver.
+kociemba>=1.2.1,<2.0

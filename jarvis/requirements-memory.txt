@@ -1,0 +1,2 @@
+# Optional semantic vector memory. SQLite lexical search is built in.
+chromadb>=0.5,<2.0

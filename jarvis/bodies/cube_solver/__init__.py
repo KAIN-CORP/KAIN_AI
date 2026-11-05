@@ -1,0 +1,2 @@
+"""Cube solver simulation package."""
+

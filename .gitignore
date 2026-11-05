@@ -1,0 +1,25 @@
+# Python environments and caches
+.venv/
+venv/
+**/.venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+**/.pytest_cache/
+*.py[cod]
+
+# Local secrets and generated training assets
+.env
+**/.env
+data/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+loss.png
+mastery_progress.png
+tutor_log.csv
+VERIFY_RESULT.json
+

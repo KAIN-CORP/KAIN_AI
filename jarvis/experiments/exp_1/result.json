@@ -1,0 +1,16 @@
+{
+  "id": 1,
+  "round": 1,
+  "change": "learning_rate x 0.5",
+  "reason": "Lower the learning rate if recent loss is stalled or spiky.",
+  "before": {
+    "diagnosis": "There are no training records yet, so a model trend cannot be diagnosed.",
+    "train_rows": 0
+  },
+  "after": {
+    "status": "mock_only",
+    "reason": "No training experiment runs until the training runtime is available."
+  },
+  "decision": "deferred",
+  "time": 1793370148.7097073
+}

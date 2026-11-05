@@ -1,0 +1,7 @@
+# Stage 1 keeps runtime dependencies in Python's standard library.
+# Later stages will add optional packages only when their features are built.
+PyYAML>=6.0,<7.0
+numpy>=1.26,<3.0
+torch>=2.4,<3.0
+pytest>=8,<9
+

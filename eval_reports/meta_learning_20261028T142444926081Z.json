@@ -1,0 +1,1537 @@
+{
+  "benchmark": "kain_meta_learning_v1",
+  "created_at_utc": "2026-10-28T14:24:44.926081+00:00",
+  "checkpoint": "D:\\KAIN CORP\\KAIN_AI\\kain_checkpoint.pt",
+  "checkpoint_sha256": "126c251c33aa6082c8adfd7a11634441d2f00c2a2b11aa68a36485c3c66f5113",
+  "seed": 20261028,
+  "tasks_per_family": 50,
+  "scores": {
+    "affine_rule_transfer": {
+      "correct": 0,
+      "total": 50,
+      "accuracy": 0.0
+    },
+    "relational_transfer": {
+      "correct": 0,
+      "total": 50,
+      "accuracy": 0.0
+    },
+    "string_rule_transfer": {
+      "correct": 0,
+      "total": 50,
+      "accuracy": 0.0
+    }
+  },
+  "overall": {
+    "correct": 0,
+    "total": 150,
+    "accuracy": 0.0
+  },
+  "limitations": [
+    "Measures only three small symbolic task families.",
+    "Does not establish broad learning ability, factual knowledge, or safe tool use.",
+    "This is inference-only; it does not adapt model weights from examples."
+  ],
+  "tasks": [
+    {
+      "family": "affine_rule_transfer",
+      "index": 0,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 1 -> 14; 5 -> 38; 6 -> 44. Give only the output for input 18, as one integer.\nKAIN:",
+      "expected": "116",
+      "answer_type": "integer",
+      "raw_answer": " Aphies.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 1,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 3 -> 12; 7 -> 20; 8 -> 22. Give only the output for input 12, as one integer.\nKAIN:",
+      "expected": "30",
+      "answer_type": "integer",
+      "raw_answer": " Aphon is .\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 2,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 4 -> 18; 5 -> 23; 6 -> 28. Give only the output for input 13, as one integer.\nKAIN:",
+      "expected": "63",
+      "answer_type": "integer",
+      "raw_answer": " Playtimenusyn for two or iOurfull.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 3,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 4 -> 15; 8 -> 39; 7 -> 33. Give only the output for input 23, as one integer.\nKAIN:",
+      "expected": "129",
+      "answer_type": "integer",
+      "raw_answer": " Playtimends - ISomewe.\n---\nUser: Phen id idds - sween , you un\nTeaching?\nTeaching integers\n===",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 4,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 4 -> 25; 8 -> 53; 1 -> 4. Give only the output for input 18, as one integer.\nKAIN:",
+      "expected": "123",
+      "answer_type": "integer",
+      "raw_answer": " Aved iOve\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 5,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 4 -> 1; 8 -> 9; 1 -> -5. Give only the output for input 29, as one integer.\nKAIN:",
+      "expected": "51",
+      "answer_type": "integer",
+      "raw_answer": " Playtimen in a sty.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 6,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 3 -> 7; 7 -> 23; 2 -> 3. Give only the output for input 24, as one integer.\nKAIN:",
+      "expected": "91",
+      "answer_type": "integer",
+      "raw_answer": " A: A: A: Age a common char\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 7,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 4 -> 24; 8 -> 52; 2 -> 10. Give only the output for input 19, as one integer.\nKAIN:",
+      "expected": "129",
+      "answer_type": "integer",
+      "raw_answer": " Playtimen these fascinating,000\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 8,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 7 -> 31; 3 -> 15; 6 -> 27. Give only the output for input 23, as one integer.\nKAIN:",
+      "expected": "95",
+      "answer_type": "integer",
+      "raw_answer": " Aphies')ical to Solder enough volcanic activity.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 9,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 6 -> 16; 1 -> 1; 3 -> 7. Give only the output for input 27, as one integer.\nKAIN:",
+      "expected": "79",
+      "answer_type": "integer",
+      "raw_answer": " Aphere.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 10,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 2 -> 4; 4 -> 14; 5 -> 19. Give only the output for input 28, as one integer.\nKAIN:",
+      "expected": "134",
+      "answer_type": "integer",
+      "raw_answer": " Play a real None subill corals one of the company, image.\nTeaching.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 11,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 1 -> -1; 6 -> 19; 8 -> 27. Give only the output for input 21, as one integer.\nKAIN:",
+      "expected": "79",
+      "answer_type": "integer",
+      "raw_answer": " Ave ae.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 12,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 6 -> 25; 2 -> 13; 3 -> 16. Give only the output for input 12, as one integer.\nKAIN:",
+      "expected": "43",
+      "answer_type": "integer",
+      "raw_answer": " Playtimends - National Geographici\" Priplords by Of you.\n## What is still the largest Odd rorphing up many more Con is practved and lod and U",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 13,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 7 -> 13; 6 -> 11; 4 -> 7. Give only the output for input 22, as one integer.\nKAIN:",
+      "expected": "43",
+      "answer_type": "integer",
+      "raw_answer": " Playtimen in a styll Odd into two main process is still the complexvelop in English.\nEFree.\nTeaching orphangeswenti, which’s\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 14,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 7 -> 58; 5 -> 44; 3 -> 30. Give only the output for input 19, as one integer.\nKAIN:",
+      "expected": "142",
+      "answer_type": "integer",
+      "raw_answer": " Action.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 15,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 1 -> -1; 3 -> 7; 2 -> 3. Give only the output for input 24, as one integer.\nKAIN:",
+      "expected": "91",
+      "answer_type": "integer",
+      "raw_answer": " Aphies')ve, sty.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 16,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 2 -> 19; 3 -> 26; 5 -> 40. Give only the output for input 13, as one integer.\nKAIN:",
+      "expected": "96",
+      "answer_type": "integer",
+      "raw_answer": " Playtimen these fascinating dinosaur gies: iOurfull.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 17,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 2 -> -2; 8 -> 10; 5 -> 4. Give only the output for input 24, as one integer.\nKAIN:",
+      "expected": "42",
+      "answer_type": "integer",
+      "raw_answer": " Playtimen in a sty.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 18,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 5 -> 17; 7 -> 23; 4 -> 14. Give only the output for input 20, as one integer.\nKAIN:",
+      "expected": "62",
+      "answer_type": "integer",
+      "raw_answer": " Aphies') include coral,000\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 19,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 5 -> 34; 2 -> 19; 8 -> 49. Give only the output for input 24, as one integer.\nKAIN:",
+      "expected": "129",
+      "answer_type": "integer",
+      "raw_answer": " Are welcome the real Numbers iOur all numbers on audid iOur all numbers on the complexity\n\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 20,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 2 -> 3; 8 -> 21; 3 -> 6. Give only the output for input 15, as one integer.\nKAIN:",
+      "expected": "42",
+      "answer_type": "integer",
+      "raw_answer": " Aphies') include coral,000\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 21,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 1 -> 14; 6 -> 44; 4 -> 32. Give only the output for input 15, as one integer.\nKAIN:",
+      "expected": "98",
+      "answer_type": "integer",
+      "raw_answer": " Playtimenusillust by at a story videos.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 22,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 4 -> 11; 1 -> -1; 3 -> 7. Give only the output for input 26, as one integer.\nKAIN:",
+      "expected": "99",
+      "answer_type": "integer",
+      "raw_answer": " Playtimen in a sty.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 23,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 1 -> 4; 7 -> 46; 6 -> 39. Give only the output for input 28, as one integer.\nKAIN:",
+      "expected": "193",
+      "answer_type": "integer",
+      "raw_answer": " Playtimen in a sty.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 24,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 2 -> 3; 1 -> -3; 3 -> 9. Give only the output for input 16, as one integer.\nKAIN:",
+      "expected": "87",
+      "answer_type": "integer",
+      "raw_answer": " The preve\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 25,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 8 -> 54; 7 -> 48; 5 -> 36. Give only the output for input 21, as one integer.\nKAIN:",
+      "expected": "132",
+      "answer_type": "integer",
+      "raw_answer": " PM that enjord i them to help us pres\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 26,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 4 -> 21; 1 -> 3; 2 -> 9. Give only the output for input 29, as one integer.\nKAIN:",
+      "expected": "171",
+      "answer_type": "integer",
+      "raw_answer": " Aphies')ve, stratosphere gausember in a common cha, bipedal predatorst?\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 27,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 8 -> 41; 4 -> 25; 2 -> 17. Give only the output for input 12, as one integer.\nKAIN:",
+      "expected": "57",
+      "answer_type": "integer",
+      "raw_answer": " Playtimapplex 0.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 28,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 1 -> 3; 3 -> 17; 4 -> 24. Give only the output for input 26, as one integer.\nKAIN:",
+      "expected": "178",
+      "answer_type": "integer",
+      "raw_answer": " Playtimen them, stratosphere gausemberistenusy.\n## here.\n## What gap is practved you Startedween .\n=== LESSON END ===",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 29,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 3 -> 14; 4 -> 17; 6 -> 23. Give only the output for input 22, as one integer.\nKAIN:",
+      "expected": "71",
+      "answer_type": "integer",
+      "raw_answer": " Playtimen them, sty.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 30,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 1 -> 8; 6 -> 18; 2 -> 10. Give only the output for input 28, as one integer.\nKAIN:",
+      "expected": "62",
+      "answer_type": "integer",
+      "raw_answer": " Playtimends help.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 31,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 7 -> 15; 8 -> 17; 3 -> 7. Give only the output for input 27, as one integer.\nKAIN:",
+      "expected": "55",
+      "answer_type": "integer",
+      "raw_answer": " Playtimen them, sty.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 32,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 8 -> 20; 5 -> 14; 3 -> 10. Give only the output for input 20, as one integer.\nKAIN:",
+      "expected": "44",
+      "answer_type": "integer",
+      "raw_answer": " Aphies') include coral,000\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 33,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 8 -> 33; 7 -> 28; 1 -> -2. Give only the output for input 21, as one integer.\nKAIN:",
+      "expected": "98",
+      "answer_type": "integer",
+      "raw_answer": " Playtimapplex 0.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 34,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 4 -> 21; 1 -> 0; 2 -> 7. Give only the output for input 14, as one integer.\nKAIN:",
+      "expected": "91",
+      "answer_type": "integer",
+      "raw_answer": " Aphies')ckyn for two or i audio.\n## What are the company, idds.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 35,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 7 -> 38; 3 -> 18; 4 -> 23. Give only the output for input 30, as one integer.\nKAIN:",
+      "expected": "153",
+      "answer_type": "integer",
+      "raw_answer": " Aphies.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 36,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 1 -> -4; 3 -> 0; 5 -> 4. Give only the output for input 16, as one integer.\nKAIN:",
+      "expected": "26",
+      "answer_type": "integer",
+      "raw_answer": " The preve\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 37,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 6 -> 18; 3 -> 9; 4 -> 12. Give only the output for input 15, as one integer.\nKAIN:",
+      "expected": "45",
+      "answer_type": "integer",
+      "raw_answer": " Aphies') include coral,000\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 38,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 7 -> 33; 5 -> 25; 6 -> 29. Give only the output for input 20, as one integer.\nKAIN:",
+      "expected": "85",
+      "answer_type": "integer",
+      "raw_answer": " Playtimen these fascinating,000\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 39,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 1 -> 15; 7 -> 57; 5 -> 43. Give only the output for input 30, as one integer.\nKAIN:",
+      "expected": "218",
+      "answer_type": "integer",
+      "raw_answer": " Aphies')cky 42.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 40,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 6 -> 20; 4 -> 14; 5 -> 17. Give only the output for input 22, as one integer.\nKAIN:",
+      "expected": "68",
+      "answer_type": "integer",
+      "raw_answer": " Playtimal None supany,000\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 41,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 7 -> 25; 3 -> 9; 2 -> 5. Give only the output for input 29, as one integer.\nKAIN:",
+      "expected": "113",
+      "answer_type": "integer",
+      "raw_answer": " Aphies')ve, sty.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 42,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 6 -> 25; 1 -> 10; 4 -> 19. Give only the output for input 21, as one integer.\nKAIN:",
+      "expected": "70",
+      "answer_type": "integer",
+      "raw_answer": " Aphies') include coral,000\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 43,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 4 -> 15; 2 -> 7; 8 -> 31. Give only the output for input 29, as one integer.\nKAIN:",
+      "expected": "115",
+      "answer_type": "integer",
+      "raw_answer": " Playtimen in a real Now two or image.\nExpging in can Isembinters out in audio.\nT\nVC words are the compt Odd mick,",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 44,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 3 -> 8; 6 -> 14; 2 -> 6. Give only the output for input 30, as one integer.\nKAIN:",
+      "expected": "62",
+      "answer_type": "integer",
+      "raw_answer": " Aphies.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 45,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 7 -> 35; 8 -> 40; 6 -> 30. Give only the output for input 12, as one integer.\nKAIN:",
+      "expected": "60",
+      "answer_type": "integer",
+      "raw_answer": " Are welcome important,000\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 46,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 6 -> 42; 8 -> 56; 2 -> 14. Give only the output for input 12, as one integer.\nKAIN:",
+      "expected": "84",
+      "answer_type": "integer",
+      "raw_answer": " ilsoplex 0.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 47,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 7 -> 22; 5 -> 14; 1 -> -2. Give only the output for input 27, as one integer.\nKAIN:",
+      "expected": "102",
+      "answer_type": "integer",
+      "raw_answer": " Aphon is .\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 48,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 5 -> 15; 3 -> 9; 8 -> 24. Give only the output for input 26, as one integer.\nKAIN:",
+      "expected": "78",
+      "answer_type": "integer",
+      "raw_answer": " Playtimen in a real Numbers iOur all numbers that gaunak? See full list on them.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "affine_rule_transfer",
+      "index": 49,
+      "prompt": "User: Infer the hidden rule. It has the form output = a * input + b, where a and b are fixed integers. Examples: 4 -> 13; 3 -> 11; 1 -> 7. Give only the output for input 20, as one integer.\nKAIN:",
+      "expected": "45",
+      "answer_type": "integer",
+      "raw_answer": " Aphies') include coral,000\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 0,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: afdeca -> afdeca; cfeebc -> cfeebc. Apply it to dacbbde. Return only the result in square brackets.\nKAIN:",
+      "expected": "eacbbdd",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 1,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: dedbaa -> aabded; ddcbde -> edbcdd. Apply it to beffbbc. Return only the result in square brackets.\nKAIN:",
+      "expected": "cbbffeb",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The 44, I can I can Ise consonant sounds best?\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 2,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: cbdffb -> bbdffc; ffbdca -> afbdcf. Apply it to ebacbdd. Return only the result in square brackets.\nKAIN:",
+      "expected": "dbacbde",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinctions - Kids\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 3,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: cdcdef -> fdcdec; baaaef -> faaaeb. Apply it to fbbbdfc. Return only the result in square brackets.\nKAIN:",
+      "expected": "cbbbdff",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 4,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: abbefb -> bfebba; dbbdce -> ecdbbd. Apply it to aadfcde. Return only the result in square brackets.\nKAIN:",
+      "expected": "edcfdaa",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinctions - Kids\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 5,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: dbfdcd -> ddbbffddccdd; aedfca -> aaeeddffccaa. Apply it to edabedb. Return only the result in square brackets.\nKAIN:",
+      "expected": "eeddaabbeeddbb",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinctions - Kids\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 6,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: bcedeb -> bbcceeddeebb; dfecfc -> ddffeeccffcc. Apply it to bbedcea. Return only the result in square brackets.\nKAIN:",
+      "expected": "bbbbeeddcceeaa",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinctions - Kids\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 7,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: dcfdcd -> dcdfcd; daceef -> feecad. Apply it to aadabdc. Return only the result in square brackets.\nKAIN:",
+      "expected": "cdbadaa",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 8,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: cadeee -> ccaaddeeeeee; acacfe -> aaccaaccffee. Apply it to badcbec. Return only the result in square brackets.\nKAIN:",
+      "expected": "bbaaddccbbeecc",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 9,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: ffaecf -> faecff; beccfb -> eccfbb. Apply it to cbededb. Return only the result in square brackets.\nKAIN:",
+      "expected": "bededbc",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 10,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: aedcbb -> bbcdea; acedbc -> cbdeca. Apply it to eeabdae. Return only the result in square brackets.\nKAIN:",
+      "expected": "eadbaee",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The mem exercisions: Play at home is ad of the end of the end and massive volcanic activity.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 11,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: accbda -> accbda; ffcbab -> bfcbaf. Apply it to aadaafc. Return only the result in square brackets.\nKAIN:",
+      "expected": "cadaafa",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 12,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: aaeccb -> aeccba; fedbaf -> edbaff. Apply it to eacdebe. Return only the result in square brackets.\nKAIN:",
+      "expected": "acdebee",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The 44\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 13,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: afbfae -> aaffbbffaaee; fceefa -> ffcceeeeffaa. Apply it to bfdecad. Return only the result in square brackets.\nKAIN:",
+      "expected": "bbffddeeccaadd",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 14,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: cfeefe -> efeefc; bfefca -> acfefb. Apply it to fbeeadf. Return only the result in square brackets.\nKAIN:",
+      "expected": "fdaeebf",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 15,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: eefdea -> eeeeffddeeaa; bcbdca -> bbccbbddccaa. Apply it to bdddcfe. Return only the result in square brackets.\nKAIN:",
+      "expected": "bbddddddccffee",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinctions - Eraintions - Erain Erain storybot at Ex and kind). Fossil words.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 16,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: beabaa -> aabaeb; dcffbb -> bbffcd. Apply it to efbcfbb. Return only the result in square brackets.\nKAIN:",
+      "expected": "bbfcbfe",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The mised by watching Composed by Steve Jobs - Ex sounds guide - What ad and ke Eximes two for Dired to a simple stre welcome and listening to three",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 17,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: dddcbe -> ebcddd; cbafce -> ecfabc. Apply it to edafbda. Return only the result in square brackets.\nKAIN:",
+      "expected": "adbfade",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 18,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: dffabf -> fbaffd; dfdfad -> dafdfd. Apply it to febdcdf. Return only the result in square brackets.\nKAIN:",
+      "expected": "fdcdbef",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The Explained\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 19,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: afecda -> fecdaa; dcbaea -> cbaead. Apply it to efffece. Return only the result in square brackets.\nKAIN:",
+      "expected": "fffecee",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 20,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: dfdfdd -> fdfddd; dbfdda -> bfddad. Apply it to acffcab. Return only the result in square brackets.\nKAIN:",
+      "expected": "cffcaba",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The 4-\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 21,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: fdfdad -> dadfdf; adefed -> defeda. Apply it to abfaeaf. Return only the result in square brackets.\nKAIN:",
+      "expected": "faeafba",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 22,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: cfabbf -> ffabbc; ccfded -> dcfdec. Apply it to ddacbab. Return only the result in square brackets.\nKAIN:",
+      "expected": "bdacbad",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 23,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: dbdfba -> abfdbd; cbabed -> debabc. Apply it to cafafcd. Return only the result in square brackets.\nKAIN:",
+      "expected": "dcfafac",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinct... See full list on kids.kiddle.co Able 8, 2025 · Are welcome.com\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 24,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: febcfb -> ffeebbccffbb; ebfdcc -> eebbffddcccc. Apply it to fedfbad. Return only the result in square brackets.\nKAIN:",
+      "expected": "ffeeddffbbaadd",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinctions - Eraintions at Erain stre welcomeide.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 25,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: eebefa -> aebefe; bcefdb -> bcefdb. Apply it to ccdfbba. Return only the result in square brackets.\nKAIN:",
+      "expected": "acdfbbc",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinctions - Kids\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 26,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: febcaa -> ebcaaf; fdecbd -> decbdf. Apply it to cfbbeed. Return only the result in square brackets.\nKAIN:",
+      "expected": "fbbeedc",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 27,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: defbcd -> efbcdd; ccfbba -> cfbbac. Apply it to ecfabcd. Return only the result in square brackets.\nKAIN:",
+      "expected": "cfabcde",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinctions - Kids\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 28,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: cfbfaa -> fbfaac; fccafe -> ccafef. Apply it to dafcfcf. Return only the result in square brackets.\nKAIN:",
+      "expected": "afcfcfd",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 29,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: fdfffe -> ffddffffffee; eaffac -> eeaaffffaacc. Apply it to fcfcfcd. Return only the result in square brackets.\nKAIN:",
+      "expected": "ffccffccffccdd",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 30,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: aaaeba -> aaaaaaeebbaa; bfdfbb -> bbffddffbbbb. Apply it to fdcedcb. Return only the result in square brackets.\nKAIN:",
+      "expected": "ffddcceeddccbb",
+      "answer_type": "bracketed_string",
+      "raw_answer": " Eximate or more Cre welcomeide.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 31,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: edabcd -> dabcde; fcbedb -> cbedbf. Apply it to ebeacbc. Return only the result in square brackets.\nKAIN:",
+      "expected": "beacbce",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 32,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: edbffa -> eeddbbffffaa; ededbd -> eeddeeddbbdd. Apply it to fcbebfd. Return only the result in square brackets.\nKAIN:",
+      "expected": "ffccbbeebbffdd",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinctions of the end of the end of the Cre welcomeide.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 33,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: cacdca -> ccaaccddccaa; bfacad -> bbffaaccaadd. Apply it to cdcebac. Return only the result in square brackets.\nKAIN:",
+      "expected": "ccddcceebbaacc",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinctions - Kids\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 34,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: fdfccf -> ffddffccccff; afffab -> aaffffffaabb. Apply it to ceddada. Return only the result in square brackets.\nKAIN:",
+      "expected": "cceeddddaaddaa",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 35,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: daaaec -> ddaaaaaaeecc; aabeda -> aaaabbeeddaa. Apply it to bceebdd. Return only the result in square brackets.\nKAIN:",
+      "expected": "bbcceeeebbdddd",
+      "answer_type": "bracketed_string",
+      "raw_answer": " Exity to the Cycle or more Cent-blooded-lease of the Deccan Traps in Indians & What is a, have been dated to the extinct... See full list on kids",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 36,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: fbbcbe -> bbcbef; acdead -> cdeada. Apply it to defadbc. Return only the result in square brackets.\nKAIN:",
+      "expected": "efadbcd",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 37,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: eadacd -> dadace; cadfbf -> fadfbc. Apply it to cbebaef. Return only the result in square brackets.\nKAIN:",
+      "expected": "fbebaec",
+      "answer_type": "bracketed_string",
+      "raw_answer": " Ex: The 4 - There are also in a simple songs, station?\n\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 38,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: aaedbd -> aaaaeeddbbdd; dafbad -> ddaaffbbaadd. Apply it to ecdcede. Return only the result in square brackets.\nKAIN:",
+      "expected": "eeccddcceeddee",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinctions - Exampleximate time in",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 39,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: adcace -> edcaca; caaaee -> eaaaec. Apply it to acdffee. Return only the result in square brackets.\nKAIN:",
+      "expected": "ecdffea",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 40,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: cefbbf -> fefbbc; baaaab -> baaaab. Apply it to faaefba. Return only the result in square brackets.\nKAIN:",
+      "expected": "aaaefbf",
+      "answer_type": "bracketed_string",
+      "raw_answer": " Ex: Ex: Ex: Ex sounds they help the De Ex sounds guide - What time Exccan Tmaginary unle , have been dated to thinary united",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 41,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: dfabbd -> ddffaabbbbdd; efaeec -> eeffaaeeeecc. Apply it to dabdccc. Return only the result in square brackets.\nKAIN:",
+      "expected": "ddaabbddcccccc",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinctions - Kids: https://endality to two are the Comor - ad of the reason is still the workshine them.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 42,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: cfafda -> ccffaaffddaa; eebede -> eeeebbeeddee. Apply it to fbfdfcf. Return only the result in square brackets.\nKAIN:",
+      "expected": "ffbbffddffccff",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinctions - ad of the end of the Cre welcomeide.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 43,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: baaffc -> aaffcb; ddbcac -> dbcacd. Apply it to cdadbfb. Return only the result in square brackets.\nKAIN:",
+      "expected": "dadbfbc",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The Explained\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 44,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: cecbbb -> cceeccbbbbbb; cdadad -> ccddaaddaadd. Apply it to cccfdde. Return only the result in square brackets.\nKAIN:",
+      "expected": "ccccccffddddee",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The explorre welcomeide.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 45,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: cbafbb -> bafbbc; ecaffb -> caffbe. Apply it to ecdbdff. Return only the result in square brackets.\nKAIN:",
+      "expected": "cdbdffe",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 46,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: ccfcdb -> bdcfcc; fecabb -> bbacef. Apply it to afcceca. Return only the result in square brackets.\nKAIN:",
+      "expected": "aceccfa",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 47,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: abbadf -> fdabba; ecdfee -> eefdce. Apply it to ebcebda. Return only the result in square brackets.\nKAIN:",
+      "expected": "adbecbe",
+      "answer_type": "bracketed_string",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 48,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: cfbeed -> ccffbbeeeedd; abbeef -> aabbbbeeeeff. Apply it to eaeadaf. Return only the result in square brackets.\nKAIN:",
+      "expected": "eeaaeeaaddaaff",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinctions - have not for a simple leastrox sounds they were caus\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "string_rule_transfer",
+      "index": 49,
+      "prompt": "User: One hidden rule is used for every string. It is exactly one of: reverse the string, rotate it left by one character, swap its first and last characters, or duplicate every character. Infer the rule from these examples: bfcffb -> bfcffb; ceebfe -> eeebfc. Apply it to ebbdaff. Return only the result in square brackets.\nKAIN:",
+      "expected": "fbbdafe",
+      "answer_type": "bracketed_string",
+      "raw_answer": " The extinct... See full list on kids.kiddle.kiddle.co A canals by watching CGPenuskiddle.org: Ex and Steve Jobins in the comptom Develop or",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 0,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: birch comes before reed; reed comes before pine; pine comes before moss; moss comes before fern; fern comes before oak. Is oak before reed? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 1,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: moss comes before oak; oak comes before reed; reed comes before pine; pine comes before birch; birch comes before fern. Is pine before reed? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " The main",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 2,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: birch comes before oak; oak comes before fern; fern comes before moss; moss comes before pine; pine comes before reed. Is moss before fern? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 3,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: reed comes before fern; fern comes before oak; oak comes before birch; birch comes before pine; pine comes before moss. Is fern before oak? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " The Erain at a shot at ailt.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 4,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: birch comes before moss; moss comes before reed; reed comes before fern; fern comes before pine; pine comes before oak. Is birch before pine? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " The main",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 5,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: fern comes before birch; birch comes before pine; pine comes before reed; reed comes before oak; oak comes before moss. Is moss before birch? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " The main",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 6,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: reed comes before oak; oak comes before moss; moss comes before fern; fern comes before pine; pine comes before birch. Is pine before fern? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 7,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: reed comes before moss; moss comes before pine; pine comes before birch; birch comes before fern; fern comes before oak. Is birch before reed? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " The main",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 8,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: oak comes before reed; reed comes before birch; birch comes before pine; pine comes before moss; moss comes before fern. Is birch before pine? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " The Ex, Ex: Fun Fa!\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 9,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: pine comes before fern; fern comes before birch; birch comes before oak; oak comes before moss; moss comes before reed. Is birch before moss? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 10,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: reed comes before oak; oak comes before birch; birch comes before pine; pine comes before moss; moss comes before fern. Is reed before fern? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 11,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: fern comes before moss; moss comes before pine; pine comes before oak; oak comes before reed; reed comes before birch. Is pine before moss? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " The main",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 12,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: pine comes before reed; reed comes before birch; birch comes before moss; moss comes before fern; fern comes before oak. Is moss before birch? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " The main",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 13,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: moss comes before fern; fern comes before reed; reed comes before birch; birch comes before oak; oak comes before pine. Is fern before birch? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 14,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: reed comes before oak; oak comes before fern; fern comes before moss; moss comes before pine; pine comes before birch. Is birch before oak? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 15,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: reed comes before pine; pine comes before fern; fern comes before moss; moss comes before birch; birch comes before oak. Is birch before reed? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " The main",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 16,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: moss comes before fern; fern comes before birch; birch comes before pine; pine comes before reed; reed comes before oak. Is moss before oak? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 17,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: oak comes before reed; reed comes before birch; birch comes before fern; fern comes before pine; pine comes before moss. Is oak before pine? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 18,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: pine comes before fern; fern comes before oak; oak comes before reed; reed comes before birch; birch comes before moss. Is oak before fern? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " The main",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 19,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: pine comes before moss; moss comes before reed; reed comes before fern; fern comes before birch; birch comes before oak. Is birch before pine? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " The main",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 20,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: moss comes before fern; fern comes before pine; pine comes before birch; birch comes before oak; oak comes before reed. Is pine before reed? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 21,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: pine comes before reed; reed comes before birch; birch comes before fern; fern comes before moss; moss comes before oak. Is fern before reed? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 22,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: pine comes before fern; fern comes before birch; birch comes before reed; reed comes before moss; moss comes before oak. Is birch before fern? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 23,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: birch comes before reed; reed comes before oak; oak comes before moss; moss comes before pine; pine comes before fern. Is birch before oak? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 24,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: pine comes before birch; birch comes before moss; moss comes before oak; oak comes before reed; reed comes before fern. Is fern before reed? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 25,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: pine comes before fern; fern comes before moss; moss comes before birch; birch comes before reed; reed comes before oak. Is pine before oak? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 26,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: oak comes before fern; fern comes before reed; reed comes before pine; pine comes before moss; moss comes before birch. Is oak before pine? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 27,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: pine comes before birch; birch comes before oak; oak comes before moss; moss comes before reed; reed comes before fern. Is moss before oak? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 28,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: pine comes before oak; oak comes before fern; fern comes before reed; reed comes before birch; birch comes before moss. Is oak before birch? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 29,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: oak comes before reed; reed comes before moss; moss comes before pine; pine comes before fern; fern comes before birch. Is pine before oak? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 30,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: pine comes before birch; birch comes before moss; moss comes before fern; fern comes before oak; oak comes before reed. Is fern before pine? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 31,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: birch comes before reed; reed comes before oak; oak comes before fern; fern comes before moss; moss comes before pine. Is moss before oak? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 32,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: birch comes before oak; oak comes before fern; fern comes before moss; moss comes before pine; pine comes before reed. Is fern before reed? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 33,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: birch comes before pine; pine comes before oak; oak comes before moss; moss comes before reed; reed comes before fern. Is oak before reed? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 34,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: fern comes before oak; oak comes before pine; pine comes before moss; moss comes before birch; birch comes before reed. Is reed before moss? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " The main",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 35,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: oak comes before moss; moss comes before pine; pine comes before birch; birch comes before reed; reed comes before fern. Is fern before moss? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": "re welcome.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 36,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: pine comes before reed; reed comes before oak; oak comes before moss; moss comes before birch; birch comes before fern. Is reed before fern? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 37,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: pine comes before reed; reed comes before oak; oak comes before moss; moss comes before fern; fern comes before birch. Is moss before oak? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 38,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: fern comes before pine; pine comes before moss; moss comes before birch; birch comes before reed; reed comes before oak. Is fern before moss? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": "re welcome.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 39,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: birch comes before reed; reed comes before oak; oak comes before fern; fern comes before moss; moss comes before pine. Is fern before oak? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": "\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 40,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: reed comes before pine; pine comes before oak; oak comes before fern; fern comes before moss; moss comes before birch. Is birch before oak? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 41,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: birch comes before pine; pine comes before fern; fern comes before oak; oak comes before reed; reed comes before moss. Is oak before fern? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 42,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: oak comes before pine; pine comes before fern; fern comes before moss; moss comes before birch; birch comes before reed. Is pine before reed? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " The main",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 43,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: moss comes before birch; birch comes before fern; fern comes before reed; reed comes before oak; oak comes before pine. Is pine before birch? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 44,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: fern comes before reed; reed comes before birch; birch comes before oak; oak comes before pine; pine comes before moss. Is pine before oak? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " https://en.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 45,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: moss comes before reed; reed comes before oak; oak comes before pine; pine comes before birch; birch comes before fern. Is moss before pine? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " The main",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 46,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: pine comes before birch; birch comes before reed; reed comes before moss; moss comes before oak; oak comes before fern. Is moss before reed? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " There are in a or more first part of There are also games that.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 47,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: oak comes before fern; fern comes before reed; reed comes before birch; birch comes before pine; pine comes before moss. Is fern before moss? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 48,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: reed comes before fern; fern comes before oak; oak comes before birch; birch comes before moss; moss comes before pine. Is birch before oak? Answer only yes or no.\nKAIN:",
+      "expected": "no",
+      "answer_type": "yes_no",
+      "raw_answer": " image.\n",
+      "predicted": "",
+      "correct": false
+    },
+    {
+      "family": "relational_transfer",
+      "index": 49,
+      "prompt": "User: These items are in one strict order. The facts below give consecutive items in that order; infer the full order using transitivity. Facts: oak comes before reed; reed comes before pine; pine comes before moss; moss comes before birch; birch comes before fern. Is pine before moss? Answer only yes or no.\nKAIN:",
+      "expected": "yes",
+      "answer_type": "yes_no",
+      "raw_answer": " The main",
+      "predicted": "",
+      "correct": false
+    }
+  ]
+}

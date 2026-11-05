@@ -1,0 +1,10 @@
+mode: mock
+ram_gb: 32
+operating_system: Windows 11
+paths:
+  data: data
+  checkpoints: checkpoints
+  reports: reports
+reasoning_backend: student
+device_preference: [cuda, xpu, cpu]
+
