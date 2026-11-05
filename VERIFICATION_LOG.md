@@ -246,6 +246,27 @@ Nested suite after the fix, from `jarvis`: `..\.venv\Scripts\python.exe -m pytes
 36 passed, 3 subtests passed in 11.00s
 ```
 
+### Licensed corpus and manifest metadata step (2026-11-05)
+
+Focused tests: `.venv\Scripts\python.exe -m pytest -q test_dataset_manifest.py test_data_pipeline.py`
+
+```text
+11 passed in 5.00s
+```
+
+Corpus generation and integrity verification:
+
+```text
+Created CC0 corpus files: train=7134 bytes, validation=1826 bytes, test=1827 bytes
+Manifest: D:\KAIN CORP\KAIN_AI\data\demo_corpus\manifest.json
+Manifest verified: D:\KAIN CORP\KAIN_AI\data\demo_corpus\manifest.json
+train: 1 file(s)
+validation: 1 file(s)
+test: 1 file(s)
+```
+
+Full root suite: `145 passed, 38 subtests passed in 51.34s`; nested suite: `36 passed, 3 subtests passed in 8.85s`.
+
 ## Verifier run 2026-11-05T07:31:14.393387+00:00
 
 Command: `python.exe verify_all.py`

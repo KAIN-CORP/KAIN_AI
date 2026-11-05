@@ -5,6 +5,7 @@ import tempfile
 
 from dataset_manifest import build_manifest, load_manifest
 from streaming import expand_paths, iter_file_segments
+from training.build_demo_corpus import LICENSE, PROVENANCE, build_demo_corpus
 
 
 def test_manifest_streams_only_training_documents_and_keeps_splits_disjoint() -> None:
@@ -20,7 +21,8 @@ def test_manifest_streams_only_training_documents_and_keeps_splits_disjoint() ->
         sealed_test.write_text("SEALED_TEST_ONLY " * 80, encoding="utf-8")
 
         manifest = build_manifest(
-            [train_a, train_b], [validation], [sealed_test], root / "manifest.json", seed=41
+            [train_a, train_b], [validation], [sealed_test], root / "manifest.json", seed=41,
+            license_id="CC0-1.0", provenance="self-generated pipeline fixture",
         )
         loaded = load_manifest(manifest)
         train_paths = set(loaded.train)
@@ -54,3 +56,17 @@ def test_file_streaming_reassembles_large_utf8_text_in_order() -> None:
     assert segments[0][1] is True
     assert segments[-1][2] is True
     assert "".join(segment for segment, _, _ in segments) == sample
+
+
+def test_project_demo_corpus_records_license_and_provenance(tmp_path) -> None:
+    train, validation, sealed_test, manifest_path = build_demo_corpus(tmp_path / "cc0")
+    loaded = load_manifest(manifest_path)
+    assert loaded.train == (train.resolve(),)
+    assert loaded.validation == (validation.resolve(),)
+    assert loaded.test == (sealed_test.resolve(),)
+    import json
+    payload = json.loads(manifest_path.read_text(encoding="utf-8"))
+    for split_records in payload["splits"].values():
+        for record in split_records:
+            assert record["license"] == LICENSE
+            assert record["provenance"] == PROVENANCE

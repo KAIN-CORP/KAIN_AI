@@ -93,6 +93,8 @@ def build_manifest(
     test_files: Sequence[str | Path],
     output_path: str | Path = DEFAULT_MANIFEST,
     seed: int | None = None,
+    license_id: str | None = None,
+    provenance: str | None = None,
 ) -> Path:
     """Validate explicit split assignments and atomically save a pinned manifest.
 
@@ -101,6 +103,10 @@ def build_manifest(
     """
     if seed is not None and (not isinstance(seed, int) or isinstance(seed, bool)):
         raise TypeError("seed must be an integer")
+    if not isinstance(license_id, str) or not license_id.strip():
+        raise ValueError("a non-empty dataset license identifier is required")
+    if not isinstance(provenance, str) or not provenance.strip():
+        raise ValueError("a non-empty dataset provenance description is required")
     supplied = {
         "train": train_files,
         "validation": validation_files,
@@ -140,6 +146,8 @@ def build_manifest(
                 "sha256": raw_hash,
                 "normalized_sha256": content_hash,
                 "size_bytes": byte_size,
+                "license": license_id.strip(),
+                "provenance": provenance.strip(),
             })
 
     manifest = {
@@ -205,6 +213,10 @@ def load_manifest(manifest_path: str | Path = DEFAULT_MANIFEST) -> ManifestFiles
             path = (raw_path if raw_path.is_absolute() else manifest.parent / raw_path).resolve()
             if not path.is_file():
                 raise FileNotFoundError(f"manifest source is missing: {path}")
+            if not isinstance(record.get("license"), str) or not record["license"].strip():
+                raise ValueError(f"manifest source is missing license metadata: {path}")
+            if not isinstance(record.get("provenance"), str) or not record["provenance"].strip():
+                raise ValueError(f"manifest source is missing provenance metadata: {path}")
             path_key = os.path.normcase(str(path))
             if path_key in seen_paths:
                 raise ValueError(
@@ -246,13 +258,18 @@ def main() -> int:
     build.add_argument("--output", type=Path, default=DEFAULT_MANIFEST)
     build.add_argument("--seed", type=int, default=None,
                        help="optional provenance seed used by an upstream split (does not reshuffle files)")
+    build.add_argument("--license", dest="license_id", required=True,
+                       help="license identifier covering every file in these splits")
+    build.add_argument("--provenance", required=True,
+                       help="where the files came from and how they were created")
     verify = subparsers.add_parser("verify", help="verify paths, hashes, and split separation")
     verify.add_argument("--manifest", type=Path, default=DEFAULT_MANIFEST)
     args = parser.parse_args()
 
     try:
         if args.command == "build":
-            path = build_manifest(args.train, args.validation, args.test, args.output, args.seed)
+            path = build_manifest(args.train, args.validation, args.test, args.output, args.seed,
+                                  args.license_id, args.provenance)
             print(f"Manifest saved: {path}")
         else:
             loaded = load_manifest(args.manifest)

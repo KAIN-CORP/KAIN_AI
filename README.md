@@ -266,15 +266,16 @@ safety design exists.
 
 ## Train from local files
 
-Training now refuses to start without a valid, hash-pinned `manifest.json`.
-Choose explicit local UTF-8 files for all three splits. The repository has
-starter training files and one validation file, but no fresh sealed test file;
-do not reuse a test file that has already guided model or hyperparameter
-choices. Create or choose a genuinely untouched test file first, then build and
-verify the manifest:
+Training now refuses to start without a valid, hash-pinned `manifest.json` with
+license and provenance recorded for each source. To create the project-authored
+CC0 demo corpus and manifest, run:
 
-    venv/Scripts/python dataset_manifest.py build --train starter_books/01_alphabet_and_words.txt starter_books/02_children_stories.txt starter_books/03_beginner_dialogues.txt starter_books/04_comprehensive_dialogues.txt --validation validation/05_heldout_dialogues.txt --test NEW_UNSEEN_TEST.txt --output manifest.json
-    venv/Scripts/python dataset_manifest.py verify --manifest manifest.json
+    .venv/Scripts/python -m training.build_demo_corpus
+    .venv/Scripts/python dataset_manifest.py verify --manifest data/demo_corpus/manifest.json
+
+See `DATA_SOURCES.md` before using other files. The existing `starter_books/`
+files are not used by the verified run because this audit did not establish their
+original licenses or provenance.
 
 Replace `NEW_UNSEEN_TEST.txt` with the path to that test file. The builder
 records file hashes and refuses missing splits, changed sources, and exact
