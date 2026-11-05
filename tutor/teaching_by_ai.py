@@ -202,7 +202,7 @@ class TutorLoop:
         self.data_dir = root / "data" / "tutor"
         self.reports_dir = root / "reports"
         self.log_path = root / "tutor_log.csv"
-        self.state_path = root / "tutor_state.json"
+        self.state_path = self.data_dir / "loop_state.json"
         self.student_path = root / "checkpoints" / "tutor_student.pt"
 
     def _save_state(self, state: dict[str, Any]) -> None:
@@ -336,8 +336,11 @@ def main() -> int:
     student: Student = LearnableMockStudent() if args.mock_student else BrainStudent(args.root / "checkpoints" / "tutor_student.pt")
     loop = TutorLoop(student, MockTeacher(), args.root, load_curriculum())
     result = loop.run(resume=args.resume, rounds_limit=args.rounds)
+    final_exam = result.get("final_exam")
+    if final_exam is not None:
+        final_exam = {key: final_exam[key] for key in ("correct", "questions", "score", "per_topic")}
     print(json.dumps({"status": result.get("status", "COMPLETE"),
-                      "mastery": result.get("mastery", {}), "final_exam": result.get("final_exam")}, indent=2))
+                      "mastery": result.get("mastery", {}), "final_exam": final_exam}, indent=2))
     return 0
 
 

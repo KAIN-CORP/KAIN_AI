@@ -214,6 +214,38 @@ Nested suite, from `jarvis`: `..\.venv\Scripts\python.exe -m pytest -q`
 36 passed, 3 subtests passed in 10.70s
 ```
 
+### Real random-init Transformer tutor run (2026-11-05)
+
+Command: `.venv\Scripts\python.exe -m tutor.teaching_by_ai --mode teach`
+
+```text
+status: COMPLETE
+color fact blue: NOT_MASTERED; best quiz score 0.0 after 8 rounds
+arithmetic fact two plus two: NOT_MASTERED; best quiz score 0.0 after 8 rounds
+held-out exam: 0/100 (0.0%); 50 questions per topic
+train/quiz/final-exam hash overlap: 0
+```
+
+The run created the actual `tutor_log.csv`, `mastery_progress.png`, `reports/tutor_report.md`, and `EVAL_REPORT.md`. No mastery claim is made; the model exhausted the allowed rounds and missed the exam.
+
+Resume-state regression fix and focused tests: `.venv\Scripts\python.exe -m pytest -q test_tutor_loop.py test_hardware_safety.py`
+
+```text
+8 passed in 6.06s
+```
+
+Full root suite after the fix: `.venv\Scripts\python.exe -m pytest -q --ignore=jarvis`
+
+```text
+142 passed, 38 subtests passed in 75.12s
+```
+
+Nested suite after the fix, from `jarvis`: `..\.venv\Scripts\python.exe -m pytest -q`
+
+```text
+36 passed, 3 subtests passed in 11.00s
+```
+
 ## Verifier run 2026-11-05T07:31:14.393387+00:00
 
 Command: `python.exe verify_all.py`

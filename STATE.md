@@ -2,7 +2,7 @@
 
 ## Current phase and step
 
-Phase A: CPU environment and pinned base dependencies completed in root `.venv`. Latest verifier before tutor work: 10 PASS, 12 FAIL (2026-11-05). Added an offline mock teacher, a real `BrainStudent` adapter, fresh coded quizzes, two-consecutive-pass mastery, bounded rounds, persisted pause/resume state, hash checks, 100+ held-out exam, CSV progress log, and chart generation. The loop tests use an explicitly labeled non-model student and do not claim Transformer mastery. Full root suite now: 142 passed, 38 subtests; nested: 36 passed, 3 subtests. Next: run the loop on the actual random-init Transformer and record real scores, then assemble a licensed corpus and train-log artifacts. Memmap data and file-stream cursor resume remain open. Canonical root: `D:\KAIN CORP\KAIN_AI`.
+Phase A: CPU environment and pinned base dependencies completed in root `.venv`. Actual CPU tutor run completed all 8 rounds per topic: both topics NOT_MASTERED (best quiz 0.0); final held-out exam 0/100, overlap count 0. That is the real result and G16 remains NOT_MET after the configured limit. The report and chart are under `reports/`, `EVAL_REPORT.md`, and `tutor_log.csv`. A state-name collision with the existing Tutor App file was found and fixed; that tracked app file was restored byte-for-byte from the current committed state, and the new loop now stores state under ignored `data/tutor/loop_state.json`. Latest root suite after this fix: 142 passed, 38 subtests; nested: 36 passed, 3 subtests. Next: add license/provenance to dataset records and create/run the small reproducible corpus. Memmap and stream-position resume remain open. Canonical root: `D:\KAIN CORP\KAIN_AI`.
 
 ## Completed
 
@@ -25,6 +25,7 @@ Phase A: CPU environment and pinned base dependencies completed in root `.venv`.
 - Placed live camera, microphone, speaker, desktop-click, and desktop-paste calls behind a central MOCK boundary. Added tests proving these entry points return before prompting, importing device packages, or writing click/paste results. Corrected README claims and expanded G10 verification to cover both the stop and boundary tests. Full root: 137 passed, 38 subtests; nested: 36 passed, 3 subtests.
 - Ran the current 22-gate verifier: 10 PASS / 12 FAIL. It re-ran both complete suites and captured the detailed real results in `VERIFICATION_LOG.md`.
 - Implemented the bounded tutor loop and tests for learnable/impossible mock students, fresh question hashes, code-only scoring, and pause/resume. The student adapter also trains/queries the actual from-scratch `AutonomousBrain`; no model mastery result has yet been claimed. Root suite: 142 passed, 38 subtests; nested: 36 passed, 3 subtests.
+- Ran the real CPU Transformer through the configured tutor curriculum. It exhausted 8 rounds/topic and measured 0/100 on the final 100-question held-out exam; both topics stayed NOT_MASTERED. Hash overlap was zero. Restored the pre-existing tracked Tutor App `tutor_state.json` after discovering the first implementation used that path, moved new resume state to `data/tutor/loop_state.json`, and reran both full suites successfully.
 - Fixed the verifier's first-run report `NameError` and a false positive on an empty API-key setting; both fixes were followed by passing root and nested suites.
 
 ## Next step

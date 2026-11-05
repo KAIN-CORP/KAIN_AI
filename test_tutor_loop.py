@@ -68,7 +68,7 @@ def test_loop_saves_round_state_and_resumes_after_a_pause(tmp_path) -> None:
     first = TutorLoop(student, MockTeacher(), tmp_path, [topic], quiz_size=3,
                       final_exam_size=100).run(rounds_limit=1)
     assert first["status"] == "PAUSED"
-    state = json.loads((tmp_path / "tutor_state.json").read_text(encoding="utf-8"))
+    state = json.loads((tmp_path / "data" / "tutor" / "loop_state.json").read_text(encoding="utf-8"))
     assert state["round"] == 1
     resumed = TutorLoop(student, MockTeacher(), tmp_path, [topic], quiz_size=3,
                         final_exam_size=100).run(resume=True)

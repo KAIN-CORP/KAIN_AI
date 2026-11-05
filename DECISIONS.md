@@ -38,3 +38,9 @@
 - **Reason:** The project rules require peripherals and device features to stay MOCK-only; the existing live implementations did not meet that requirement.
 - **Rejected alternative:** Leave real I/O available behind prompts. Human confirmation alone does not satisfy MOCK-only mode or provide an emergency stop.
 - **Limit:** `MockEmergencyStop` is a software simulation and cannot stop physical hardware.
+
+## Tutor state location
+
+- **Decision:** Store new teacher-loop resume state at `data/tutor/loop_state.json`.
+- **Reason:** Root `tutor_state.json` is an existing, tracked Tutor App state file. The first real run collided with it; the file was restored from the committed version and the new loop now uses a separate ignored data path.
+- **Rejected alternative:** Reuse the generic root state filename, which would overwrite the older app's state.
