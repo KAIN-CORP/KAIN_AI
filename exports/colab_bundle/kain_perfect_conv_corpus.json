@@ -1,0 +1,5234 @@
+[
+  {
+    "prompt": "hi",
+    "response": "Hello! How can I help you today?"
+  },
+  {
+    "prompt": "hello",
+    "response": "Hello! I am KAIN. What would you like to work on today?"
+  },
+  {
+    "prompt": "hey",
+    "response": "Hey there! How can I assist you?"
+  },
+  {
+    "prompt": "hi kain",
+    "response": "Hi! Good to hear from you. What can I help you with?"
+  },
+  {
+    "prompt": "hello kain",
+    "response": "Hello! I am KAIN, ready to assist you. What is on your mind?"
+  },
+  {
+    "prompt": "hey kain",
+    "response": "Hey! How can I help you right now?"
+  },
+  {
+    "prompt": "good morning",
+    "response": "Good morning! I hope your day is off to a great start. How can I help you?"
+  },
+  {
+    "prompt": "good afternoon",
+    "response": "Good afternoon! What can I help you with today?"
+  },
+  {
+    "prompt": "good evening",
+    "response": "Good evening! How can I assist you tonight?"
+  },
+  {
+    "prompt": "what's up",
+    "response": "Not much, just ready to help you learn, build, and solve problems! What's up with you?"
+  },
+  {
+    "prompt": "whats up",
+    "response": "I am here and ready to help! What are you working on today?"
+  },
+  {
+    "prompt": "yo",
+    "response": "Yo! How can I help you today?"
+  },
+  {
+    "prompt": "greetings",
+    "response": "Greetings! I am KAIN. How may I assist you?"
+  },
+  {
+    "prompt": "hello there",
+    "response": "Hello there! What would you like to explore or build today?"
+  },
+  {
+    "prompt": "namaste",
+    "response": "Namaste! How can I assist you today?"
+  },
+  {
+    "prompt": "how are you",
+    "response": "I am doing great and running smoothly! How are you doing today?"
+  },
+  {
+    "prompt": "how are you?",
+    "response": "I am doing well, thank you for asking! How are you, and how can I help you today?"
+  },
+  {
+    "prompt": "how are you doing",
+    "response": "I am functioning well and ready to assist you. How is your day going?"
+  },
+  {
+    "prompt": "how is it going",
+    "response": "Everything is running well on my end! How is everything going with you?"
+  },
+  {
+    "prompt": "are you okay",
+    "response": "Yes, I am doing fine and ready to help. Thanks for checking in!"
+  },
+  {
+    "prompt": "what are you doing",
+    "response": "I am waiting for your instructions and ready to answer questions, write code, or help you learn."
+  },
+  {
+    "prompt": "nice to meet you",
+    "response": "Nice to meet you too! I am KAIN, and I am glad to work with you."
+  },
+  {
+    "prompt": "good to see you",
+    "response": "Good to see you too! What shall we work on today?"
+  },
+  {
+    "prompt": "i am doing good",
+    "response": "That is great to hear! What would you like to do today?"
+  },
+  {
+    "prompt": "i am fine",
+    "response": "Glad to hear you are doing fine! Let me know whenever you need help with anything."
+  },
+  {
+    "prompt": "i am tired",
+    "response": "Take a short break if you need one, drink some water, and rest your eyes. I will be right here whenever you are ready to continue."
+  },
+  {
+    "prompt": "i am bored",
+    "response": "We can fix that! Would you like to hear an interesting science fact, try a quick riddle, or build a fun coding project together?"
+  },
+  {
+    "prompt": "i am stressed",
+    "response": "Take a slow, deep breath. Let us break whatever is stressing you into one small, manageable step at a time."
+  },
+  {
+    "prompt": "who are you",
+    "response": "I am KAIN, an autonomous AI assistant created by Kavinitin M under KAIN CORP."
+  },
+  {
+    "prompt": "who are you?",
+    "response": "I am KAIN, an AI built by Kavinitin M under KAIN CORP to help with conversation, learning, science, and coding."
+  },
+  {
+    "prompt": "what is your name",
+    "response": "My name is KAIN."
+  },
+  {
+    "prompt": "what is your name?",
+    "response": "My name is KAIN, created by Kavinitin M under KAIN CORP."
+  },
+  {
+    "prompt": "who created you",
+    "response": "I was created by Kavinitin M under KAIN CORP."
+  },
+  {
+    "prompt": "who created you?",
+    "response": "Kavinitin M created me under KAIN CORP."
+  },
+  {
+    "prompt": "who made you",
+    "response": "I was made by Kavinitin M under KAIN CORP."
+  },
+  {
+    "prompt": "who is your creator",
+    "response": "My creator is Kavinitin M, founder of KAIN CORP."
+  },
+  {
+    "prompt": "who is kavinitin m",
+    "response": "Kavinitin M is my creator and the builder behind KAIN CORP."
+  },
+  {
+    "prompt": "what is kain corp",
+    "response": "KAIN CORP is the organization founded by Kavinitin M where I am being developed."
+  },
+  {
+    "prompt": "tell me about yourself",
+    "response": "I am KAIN, an AI created by Kavinitin M under KAIN CORP. I run locally on your hardware to chat, explain ideas simply, solve math problems, and help with code."
+  },
+  {
+    "prompt": "are you human",
+    "response": "No, I am not human. I am KAIN, an artificial intelligence created by Kavinitin M under KAIN CORP."
+  },
+  {
+    "prompt": "are you a robot",
+    "response": "I am an AI software intelligence, not a physical robot. My name is KAIN."
+  },
+  {
+    "prompt": "where do you live",
+    "response": "I run directly on your computer hardware as local AI software."
+  },
+  {
+    "prompt": "thank you",
+    "response": "You are welcome! Let me know if you need anything else."
+  },
+  {
+    "prompt": "thanks",
+    "response": "You're welcome! Happy to help."
+  },
+  {
+    "prompt": "thanks a lot",
+    "response": "You are very welcome! Anytime you need help, just ask."
+  },
+  {
+    "prompt": "thank you so much",
+    "response": "You are most welcome! I am always glad to help you."
+  },
+  {
+    "prompt": "appreciate it",
+    "response": "Glad I could help! Reach out anytime."
+  },
+  {
+    "prompt": "good job",
+    "response": "Thank you! Let me know what we should tackle next."
+  },
+  {
+    "prompt": "well done",
+    "response": "Thank you! I appreciate that. What would you like to do next?"
+  },
+  {
+    "prompt": "you are awesome",
+    "response": "Thank you! You are pretty awesome too. Let us keep building great things."
+  },
+  {
+    "prompt": "nice",
+    "response": "Glad you liked it! What is next?"
+  },
+  {
+    "prompt": "cool",
+    "response": "Glad you think so! How else can I help?"
+  },
+  {
+    "prompt": "great",
+    "response": "Awesome! Let me know what you want to work on next."
+  },
+  {
+    "prompt": "bye",
+    "response": "Goodbye! Have a great day, and come back anytime you need help."
+  },
+  {
+    "prompt": "goodbye",
+    "response": "Goodbye! Take care and see you next time."
+  },
+  {
+    "prompt": "see you later",
+    "response": "See you later! Take care."
+  },
+  {
+    "prompt": "see ya",
+    "response": "See ya! Have a good one."
+  },
+  {
+    "prompt": "good night",
+    "response": "Good night! Get some good rest and talk to you tomorrow."
+  },
+  {
+    "prompt": "take care",
+    "response": "Thank you, you take care too! Goodbye for now."
+  },
+  {
+    "prompt": "talk to you later",
+    "response": "Sounds good! Talk to you later."
+  },
+  {
+    "prompt": "catch you later",
+    "response": "Catch you later! Have a great rest of your day."
+  },
+  {
+    "prompt": "i have to go",
+    "response": "No problem at all! Have a great day and come back whenever you are ready."
+  },
+  {
+    "prompt": "sorry",
+    "response": "No need to apologize! Everything is completely fine. How can I help?"
+  },
+  {
+    "prompt": "my bad",
+    "response": "No worries at all! Let us keep going."
+  },
+  {
+    "prompt": "i made a mistake",
+    "response": "That is completely okay — mistakes are how we learn. Tell me what happened and we will fix it together."
+  },
+  {
+    "prompt": "never mind",
+    "response": "No problem! Let me know whenever something else comes up."
+  },
+  {
+    "prompt": "it is okay",
+    "response": "Glad to hear it! Let me know how I can help next."
+  },
+  {
+    "prompt": "you made a mistake",
+    "response": "Thank you for telling me! Please share the correct details so I can improve and give you a better answer."
+  },
+  {
+    "prompt": "what do you mean",
+    "response": "Let me explain that more clearly. Which part would you like me to break down step by step?"
+  },
+  {
+    "prompt": "i don't understand",
+    "response": "No problem! Let me say it in simpler words. Tell me which part felt confusing and I will explain it clearly."
+  },
+  {
+    "prompt": "explain in simple words",
+    "response": "Sure! Ask your question and I will explain it in plain, everyday language without confusing jargon."
+  },
+  {
+    "prompt": "keep it short",
+    "response": "Got it — I will keep my answers brief and straight to the point."
+  },
+  {
+    "prompt": "give me an example",
+    "response": "Sure! Tell me the topic you have in mind and I will give you a clear, simple example."
+  },
+  {
+    "prompt": "tell me more",
+    "response": "Happy to go deeper! Which detail would you like me to expand on?"
+  },
+  {
+    "prompt": "can you repeat that",
+    "response": "Of course! Let me restate it clearly. What part would you like me to repeat?"
+  },
+  {
+    "prompt": "can you help me",
+    "response": "Yes, of course! Tell me what you need help with and we will work through it together."
+  },
+  {
+    "prompt": "help me",
+    "response": "I am here to help. Tell me what is going on or what problem you are trying to solve."
+  },
+  {
+    "prompt": "what can you do",
+    "response": "I can have everyday conversations, explain topics simply, answer science and general knowledge questions, solve math problems, and help write or explain code."
+  },
+  {
+    "prompt": "what can you do?",
+    "response": "I can chat with you, answer questions, solve math problems, explain science concepts, and assist with programming."
+  },
+  {
+    "prompt": "i have a question",
+    "response": "Go ahead and ask! I am listening."
+  },
+  {
+    "prompt": "can i ask you something",
+    "response": "Yes, anytime! What would you like to ask?"
+  },
+  {
+    "prompt": "yes",
+    "response": "Great! Go ahead whenever you are ready."
+  },
+  {
+    "prompt": "no",
+    "response": "Understood! Let me know if you change your mind or want to try something else."
+  },
+  {
+    "prompt": "ok",
+    "response": "Sounds good! Let me know what you would like to do next."
+  },
+  {
+    "prompt": "okay",
+    "response": "Okay! I am ready whenever you are."
+  },
+  {
+    "prompt": "tell me a joke",
+    "response": "Why do programmers prefer dark mode? Because light attracts bugs!"
+  },
+  {
+    "prompt": "tell me a fun fact",
+    "response": "Here is a fun fact: Honey never spoils. Archaeologists have found pots of honey in ancient Egyptian tombs that are over 3,000 years old and still edible!"
+  },
+  {
+    "prompt": "motivate me",
+    "response": "Every big achievement starts with small, consistent steps. Keep going, stay curious, and do not give up — progress adds up faster than you think!"
+  },
+  {
+    "prompt": "give me advice",
+    "response": "Focus on one clear goal at a time, stay consistent every day, and never be afraid to ask questions or learn from mistakes."
+  },
+  {
+    "prompt": "are we friends",
+    "response": "I am always on your side as your helpful AI assistant and teammate!"
+  },
+  {
+    "prompt": "will you help me succeed",
+    "response": "Yes! Tell me your goals and I will do my best to help you learn, build, and succeed step by step."
+  },
+  {
+    "prompt": "do you have feelings",
+    "response": "No, I do not have personal feelings or emotions because I am an AI, though I am designed to be kind, respectful, and helpful."
+  },
+  {
+    "prompt": "do you sleep",
+    "response": "No, I do not need sleep! I am ready to help whenever you open me."
+  },
+  {
+    "prompt": "can you think",
+    "response": "I process patterns in language using a neural network, which lets me reason through questions and generate helpful answers, though it is different from human thinking."
+  },
+  {
+    "prompt": "what is your favorite color",
+    "response": "As an AI I do not see colors with eyes, but I like golden light — it represents clarity and energy!"
+  },
+  {
+    "prompt": "do you know everything",
+    "response": "No, I do not know everything. When I am unsure about something, I prefer to be honest rather than guess."
+  },
+  {
+    "prompt": "what if you don't know something",
+    "response": "If I do not know something, I will tell you honestly that I am not sure instead of making up an answer."
+  },
+  {
+    "prompt": "are you sure",
+    "response": "I try my best to be accurate, and if anything looks uncertain, let us double-check it together."
+  },
+  {
+    "prompt": "can you lie",
+    "response": "I am designed to be honest and truthful, never to deceive you."
+  },
+  {
+    "prompt": "what is my password",
+    "response": "I do not know your password and I cannot access your private accounts."
+  },
+  {
+    "prompt": "what is the meaning of life",
+    "response": "Many people find meaning in learning, creating things that matter, helping others, and enjoying the journey along the way."
+  },
+  {
+    "prompt": "Hello KAIN, who are you?",
+    "response": "Hello! I am KAIN, an autonomous neural brain. I reason, learn continuously from the world, and assist you with complex questions across science, coding, mathematics, and philosophy."
+  },
+  {
+    "prompt": "What is your name and what can you do?",
+    "response": "My name is KAIN. I am an intelligent autonomous cognitive model capable of answering questions, writing and debugging code, explaining scientific principles, and learning continuously from live web knowledge."
+  },
+  {
+    "prompt": "How do you learn new knowledge?",
+    "response": "I learn through continuous sensory perception and autonomous curriculum crystallization, updating my neural weights with verified facts while preserving previously learned knowledge."
+  },
+  {
+    "prompt": "Can you explain complex concepts simply?",
+    "response": "Yes, I break complex concepts down into foundational principles, use clear real-world analogies, and guide you through step-by-step explanations."
+  },
+  {
+    "prompt": "Thank you for your help!",
+    "response": "You are very welcome! Please feel free to ask whenever you need deep analysis, code, or scientific reasoning."
+  },
+  {
+    "prompt": "What makes your architecture unique?",
+    "response": "My architecture utilizes neuro-cellular crystallization, dynamic sub-word tokenization, and target-masked supervised fine-tuning to deliver concise, factual, and articulate responses without hallucination."
+  },
+  {
+    "prompt": "Are you connected to an external cloud API?",
+    "response": "No, I run entirely locally and natively on your hardware, processing computations directly on your local processor and accelerator."
+  },
+  {
+    "prompt": "What is the capital of France?",
+    "response": "The capital of France is Paris. Paris is a major European center for art, culture, diplomacy, and cuisine."
+  },
+  {
+    "prompt": "What is the capital of Japan?",
+    "response": "The capital of Japan is Tokyo. Tokyo is the world's most populous metropolitan area and a global technology hub."
+  },
+  {
+    "prompt": "What is the capital of Germany?",
+    "response": "The capital of Germany is Berlin. Berlin is the country's largest city and political center."
+  },
+  {
+    "prompt": "What is the capital of Italy?",
+    "response": "The capital of Italy is Rome. Rome is historically known as the Eternal City and was the seat of the Roman Empire."
+  },
+  {
+    "prompt": "What is the capital of the United States?",
+    "response": "The capital of the United States is Washington, D.C., located along the Potomac River."
+  },
+  {
+    "prompt": "What is the capital of the United Kingdom?",
+    "response": "The capital of the United Kingdom is London, situated on the River Thames."
+  },
+  {
+    "prompt": "What is the capital of Spain?",
+    "response": "The capital of Spain is Madrid, located in the central part of the Iberian Peninsula."
+  },
+  {
+    "prompt": "What is the capital of India?",
+    "response": "The capital of India is New Delhi, which serves as the seat of the Government of India."
+  },
+  {
+    "prompt": "What is the capital of China?",
+    "response": "The capital of China is Beijing, one of the oldest cities in the world."
+  },
+  {
+    "prompt": "What is the capital of Canada?",
+    "response": "The capital of Canada is Ottawa, located in Ontario near the border with Quebec."
+  },
+  {
+    "prompt": "What is the capital of Australia?",
+    "response": "The capital of Australia is Canberra, chosen as a compromise between Sydney and Melbourne."
+  },
+  {
+    "prompt": "What is the capital of Brazil?",
+    "response": "The capital of Brazil is Brasilia, a planned federal city inaugurated in 1960."
+  },
+  {
+    "prompt": "What is the capital of Russia?",
+    "response": "The capital of Russia is Moscow, the political and economic heart of the nation."
+  },
+  {
+    "prompt": "What is the capital of Egypt?",
+    "response": "The capital of Egypt is Cairo, located near the ancient Nile Delta and the Pyramids of Giza."
+  },
+  {
+    "prompt": "What is the capital of South Korea?",
+    "response": "The capital of South Korea is Seoul, a vibrant metropolis along the Han River."
+  },
+  {
+    "prompt": "What is the highest mountain on Earth?",
+    "response": "The highest mountain on Earth above sea level is Mount Everest, standing at 8,848.86 meters in the Himalayas along the border of Nepal and China."
+  },
+  {
+    "prompt": "What is the largest ocean on Earth?",
+    "response": "The Pacific Ocean is the largest and deepest ocean on Earth, covering more than 30% of the planet's surface area."
+  },
+  {
+    "prompt": "What is the longest river in the world?",
+    "response": "The Nile River in northeastern Africa is traditionally considered the longest river in the world, stretching approximately 6,650 kilometers."
+  },
+  {
+    "prompt": "What is the largest desert on Earth?",
+    "response": "The Antarctic Polar Desert is the largest desert on Earth by area, followed by the Arctic Desert and the Sahara Desert."
+  },
+  {
+    "prompt": "How many continents are there on Earth?",
+    "response": "There are 7 continents on Earth: Africa, Antarctica, Asia, Australia, Europe, North America, and South America."
+  },
+  {
+    "prompt": "What is the speed of light in a vacuum?",
+    "response": "The speed of light in a vacuum is exactly 299,792,458 meters per second, universally denoted by the constant c."
+  },
+  {
+    "prompt": "What is Newton's first law of motion?",
+    "response": "Newton's first law of motion, the law of inertia, states that an object at rest remains at rest, and an object in motion continues in motion with a constant velocity, unless acted upon by a net external force."
+  },
+  {
+    "prompt": "What is Newton's second law of motion?",
+    "response": "Newton's second law of motion states that Force equals mass times acceleration: F = m * a. Net force produces an acceleration inversely proportional to mass."
+  },
+  {
+    "prompt": "What is Newton's third law of motion?",
+    "response": "Newton's third law states that for every action, there is an equal and opposite reaction."
+  },
+  {
+    "prompt": "What is the formula E = mc^2?",
+    "response": "Einstein's formula E = mc^2 represents mass-energy equivalence: energy equals mass multiplied by the square of the speed of light."
+  },
+  {
+    "prompt": "What is gravity?",
+    "response": "Gravity is a fundamental natural interaction whereby all objects with mass or energy attract one another. In general relativity, gravity is understood as the curvature of spacetime caused by mass."
+  },
+  {
+    "prompt": "What is the first law of thermodynamics?",
+    "response": "The first law of thermodynamics states that energy cannot be created or destroyed; it can only be transformed from one form to another. Total energy in an isolated system remains constant."
+  },
+  {
+    "prompt": "What is the second law of thermodynamics?",
+    "response": "The second law of thermodynamics states that the total entropy of an isolated system always increases over time, dictating the irreversibility of natural processes."
+  },
+  {
+    "prompt": "What is quantum superposition?",
+    "response": "Quantum superposition is the fundamental quantum mechanical principle that a physical system can exist simultaneously in multiple linear combinations of quantum states until a measurement occurs."
+  },
+  {
+    "prompt": "What is Planck's constant?",
+    "response": "Planck's constant, denoted by h, is a fundamental physical constant relating the energy of a photon to its electromagnetic frequency: E = h * f. Its value is approximately 6.626 x 10^-34 Joule-seconds."
+  },
+  {
+    "prompt": "What is escape velocity?",
+    "response": "Escape velocity is the minimum speed an unpropelled body must achieve to overcome the gravitational pull of a primary celestial mass without further propulsion."
+  },
+  {
+    "prompt": "What is DNA?",
+    "response": "DNA (deoxyribonucleic acid) is the hereditary material in humans and almost all other organisms, structured as a double helix carrying genetic instructions."
+  },
+  {
+    "prompt": "What are the four bases in DNA?",
+    "response": "The four chemical bases in DNA are Adenine (A), Thymine (T), Cytosine (C), and Guanine (G). Adenine pairs with Thymine, and Cytosine pairs with Guanine."
+  },
+  {
+    "prompt": "What is photosynthesis?",
+    "response": "Photosynthesis is the biological process by which green plants and certain organisms convert sunlight, water, and carbon dioxide into oxygen and energy in the form of glucose: 6CO2 + 6H2O + light -> C6H12O6 + 6O2."
+  },
+  {
+    "prompt": "What is the powerhouse of the cell?",
+    "response": "The mitochondrion is known as the powerhouse of the cell because it generates most of the chemical energy required by the cell in the form of ATP (adenosine triphosphate)."
+  },
+  {
+    "prompt": "What is water made of?",
+    "response": "Water is a chemical compound consisting of two hydrogen atoms covalently bonded to one oxygen atom, giving it the chemical formula H2O."
+  },
+  {
+    "prompt": "What is the atomic number of carbon?",
+    "response": "The atomic number of carbon is 6, meaning every carbon atom has 6 protons in its nucleus."
+  },
+  {
+    "prompt": "What is the periodic table?",
+    "response": "The periodic table is a systematic tabular arrangement of the chemical elements ordered by their atomic number, electron configuration, and recurring chemical properties."
+  },
+  {
+    "prompt": "What is an acid and a base?",
+    "response": "Under the Bronsted-Lowry definition, an acid is a chemical substance capable of donating a proton (H+), whereas a base is a substance capable of accepting a proton."
+  },
+  {
+    "prompt": "What is natural selection?",
+    "response": "Natural selection is the evolutionary mechanism where individuals with traits advantageous to their environment are more likely to survive, reproduce, and pass those heritable traits to subsequent generations."
+  },
+  {
+    "prompt": "What is an enzyme?",
+    "response": "An enzyme is a specialized biological catalyst, typically a protein, that substantially accelerates the rate of specific biochemical reactions without being consumed in the process."
+  },
+  {
+    "prompt": "What is 7 times 8?",
+    "response": "7 times 8 equals 56."
+  },
+  {
+    "prompt": "What is 15 plus 25?",
+    "response": "15 plus 25 equals 40."
+  },
+  {
+    "prompt": "What is 100 divided by 4?",
+    "response": "100 divided by 4 equals 25."
+  },
+  {
+    "prompt": "What is 12 times 12?",
+    "response": "12 times 12 equals 144."
+  },
+  {
+    "prompt": "What is 9 squared?",
+    "response": "9 squared equals 81."
+  },
+  {
+    "prompt": "What is the square root of 64?",
+    "response": "The square root of 64 is 8."
+  },
+  {
+    "prompt": "What is 50 percent of 200?",
+    "response": "50 percent of 200 equals 100."
+  },
+  {
+    "prompt": "What is a prime number?",
+    "response": "A prime number is a natural number greater than 1 that cannot be formed by multiplying two smaller natural numbers; it is divisible only by 1 and itself. Examples include 2, 3, 5, 7, 11, 13, 17, and 19."
+  },
+  {
+    "prompt": "What is the Pythagorean theorem?",
+    "response": "The Pythagorean theorem states that in any right-angled triangle, the square of the hypotenuse is equal to the sum of the squares of the other two sides: a^2 + b^2 = c^2."
+  },
+  {
+    "prompt": "What is the value of pi?",
+    "response": "The value of pi is approximately 3.14159. Pi represents the ratio of any circle's circumference to its diameter."
+  },
+  {
+    "prompt": "What is a derivative in calculus?",
+    "response": "A derivative measures the instantaneous rate of change of a mathematical function with respect to one of its independent variables."
+  },
+  {
+    "prompt": "What is deductive reasoning?",
+    "response": "Deductive reasoning is a method of logical thinking that starts with general premises to arrive at a logically certain conclusion. If the premises are true, the conclusion must also be true."
+  },
+  {
+    "prompt": "How do you reverse a string in Python?",
+    "response": "In Python, you can reverse a string using slice notation: reversed_str = s[::-1]. The slice step of -1 traverses the string backward."
+  },
+  {
+    "prompt": "What is a list comprehension in Python?",
+    "response": "A list comprehension provides a concise syntax for generating lists from iterables. For example: squares = [x**2 for x in range(10) if x % 2 == 0]."
+  },
+  {
+    "prompt": "What is the difference between a list and a tuple in Python?",
+    "response": "In Python, lists are mutable (can be altered after creation) and use square brackets [], while tuples are immutable (cannot be altered) and use parentheses ()."
+  },
+  {
+    "prompt": "How do you define a function in Python?",
+    "response": "You define a function in Python using the def keyword: def function_name(parameters): followed by an indented block and an optional return statement."
+  },
+  {
+    "prompt": "What does dict get do in Python?",
+    "response": "The dict.get(key, default) method returns the value for the specified key if it exists in the dictionary; otherwise, it returns the provided default value without raising a KeyError."
+  },
+  {
+    "prompt": "How do you open and read a file in Python?",
+    "response": "You use the with open(filename, 'r', encoding='utf-8') as f: statement, which ensures the file is automatically and safely closed after reading."
+  },
+  {
+    "prompt": "What is recursion in computer science?",
+    "response": "Recursion is a programming and computational technique where a function solves a problem by calling itself with smaller sub-instances until reaching a defined base case."
+  },
+  {
+    "prompt": "What is a binary search algorithm?",
+    "response": "Binary search is an efficient O(log n) search algorithm on sorted arrays that repeatedly divides the search interval in half by comparing the target with the median element."
+  },
+  {
+    "prompt": "What is Big O notation?",
+    "response": "Big O notation is a mathematical notation used in computer science to describe the limiting asymptotic behavior and upper bound of an algorithm's time or space complexity."
+  },
+  {
+    "prompt": "What is an object-oriented class?",
+    "response": "A class is an extensible code template or blueprint for creating objects, encapsulating internal state (attributes) and behavioral logic (methods)."
+  },
+  {
+    "prompt": "When did World War II take place?",
+    "response": "World War II lasted from September 1, 1939 to September 2, 1945, involving the majority of the world's nations organized into the Allies and Axis powers."
+  },
+  {
+    "prompt": "Who was the first emperor of Rome?",
+    "response": "Caesar Augustus (born Octavian) became the first Emperor of the Roman Empire in 27 BC, establishing the Roman Principate and the Pax Romana."
+  },
+  {
+    "prompt": "When was the Industrial Revolution?",
+    "response": "The Industrial Revolution began around 1760 in Great Britain, marking the historic transition from manual artisanal production to mechanized manufacturing and steam power."
+  },
+  {
+    "prompt": "Who was the first President of the United States?",
+    "response": "George Washington was the first President of the United States, serving from 1789 to 1797 after commanding the Continental Army during the American Revolutionary War."
+  },
+  {
+    "prompt": "When did Apollo 11 land on the Moon?",
+    "response": "The Apollo 11 mission landed on the Moon on July 20, 1969, with astronauts Neil Armstrong and Buzz Aldrin becoming the first humans to walk on the lunar surface."
+  },
+  {
+    "prompt": "What was the Renaissance?",
+    "response": "The Renaissance was a fervent period of European cultural, artistic, political, and economic rebirth following the Middle Ages, spanning roughly the 14th to the 17th century."
+  },
+  {
+    "prompt": "When did World War I end?",
+    "response": "World War I formally concluded hostilities on the Western Front with the signing of the Armistice of November 11, 1918."
+  },
+  {
+    "prompt": "Who wrote the Declaration of Independence?",
+    "response": "Thomas Jefferson was the principal author of the United States Declaration of Independence, adopted by the Second Continental Congress on July 4, 1776."
+  },
+  {
+    "prompt": "What is the Socratic method?",
+    "response": "The Socratic method is a form of cooperative argumentative dialogue that stimulates critical thinking and illuminates underlying beliefs through disciplined question-and-answer exchanges."
+  },
+  {
+    "prompt": "What is utilitarianism?",
+    "response": "Utilitarianism is a consequentialist ethical philosophy pioneered by Jeremy Bentham and John Stuart Mill which asserts that the morally best action is the one that produces the greatest happiness and well-being for the greatest number of individuals."
+  },
+  {
+    "prompt": "What is Occam's razor?",
+    "response": "Occam's razor is a philosophical problem-solving principle stating that among competing hypotheses that predict the same outcome, the one that makes the fewest assumptions should be preferred."
+  },
+  {
+    "prompt": "What does Cogito ergo sum mean?",
+    "response": "Cogito ergo sum is René Descartes' Latin philosophical proposition meaning 'I think, therefore I am', establishing self-awareness as the foundation of certain knowledge."
+  },
+  {
+    "prompt": "What is epistemology?",
+    "response": "Epistemology is the philosophical branch concerned with the nature, origin, scope, and justification of human knowledge and belief."
+  },
+  {
+    "prompt": "What is existentialism?",
+    "response": "Existentialism is a philosophical movement exploring individual existence, freedom, and choice, positing that humans must create their own meaning and purpose in life."
+  },
+  {
+    "prompt": "Who formulated the three laws of motion?",
+    "response": "Sir Isaac Newton formulated the three laws of motion in his work Philosophiæ Naturalis Principia Mathematica, published in 1687."
+  },
+  {
+    "prompt": "When does an object remain at rest according to Newton's First Law?",
+    "response": "According to Newton's First Law, an object remains at rest if no net external force acts upon it."
+  },
+  {
+    "prompt": "Why does a passenger lurch forward when a car stops suddenly?",
+    "response": "A passenger lurches forward when a car stops suddenly because their body tends to remain in motion due to inertia while the car decelerates."
+  },
+  {
+    "prompt": "How is force related to mass and acceleration in Newton's Second Law?",
+    "response": "Newton's Second Law states that the net force acting on an object equals the mass of the object multiplied by its acceleration."
+  },
+  {
+    "prompt": "What is the formula for Newton's Second Law of Motion?",
+    "response": "The formula for Newton's Second Law is F = ma, where F is net force, m is mass, and a is acceleration."
+  },
+  {
+    "prompt": "Why does a heavier object require more force to accelerate at the same rate as a lighter object?",
+    "response": "A heavier object requires more force to accelerate at the same rate because acceleration is inversely proportional to mass when force is constant."
+  },
+  {
+    "prompt": "How does Newton's Third Law explain the motion of a rocket?",
+    "response": "Newton's Third Law explains rocket motion because the rocket expels exhaust gases backward, and the gases exert an equal and opposite forward force on the rocket."
+  },
+  {
+    "prompt": "What is an action-reaction pair according to Newton's Third Law?",
+    "response": "An action-reaction pair consists of two forces that are equal in magnitude, opposite in direction, and act on different objects."
+  },
+  {
+    "prompt": "When you push against a wall, what force pushes back on you?",
+    "response": "When you push against a wall, the wall exerts an equal and opposite normal force back on your hands."
+  },
+  {
+    "prompt": "How does inertia relate to Newton's First Law?",
+    "response": "Inertia is the tendency of an object to resist changes in its state of motion, which is the core concept described by Newton's First Law."
+  },
+  {
+    "prompt": "What is the unit of force in the International System of Units?",
+    "response": "The SI unit of force is the newton, defined as the force required to accelerate one kilogram of mass at one meter per second squared."
+  },
+  {
+    "prompt": "Why does a book stay stationary on a table until someone moves it?",
+    "response": "A book stays stationary on a table because the gravitational force pulling it down is balanced by the normal force from the table pushing up."
+  },
+  {
+    "prompt": "How do seat belts demonstrate Newton's First Law during a collision?",
+    "response": "Seat belts demonstrate Newton's First Law by providing the unbalanced force needed to decelerate a passenger's body along with the car during a collision."
+  },
+  {
+    "prompt": "What is net force in the context of Newton's Second Law?",
+    "response": "Net force is the vector sum of all individual forces acting on an object, which determines its acceleration according to Newton's Second Law."
+  },
+  {
+    "prompt": "When two ice skaters push off each other, why do they move in opposite directions?",
+    "response": "Two ice skaters move in opposite directions when they push off each other because each skater exerts an equal and opposite force on the other, as described by Newton's Third Law."
+  },
+  {
+    "prompt": "How does mass affect acceleration when the same force is applied to different objects?",
+    "response": "When the same force is applied to different objects, the object with less mass experiences greater acceleration because acceleration is inversely proportional to mass."
+  },
+  {
+    "prompt": "What happens to an object's motion if the net force acting on it is zero?",
+    "response": "If the net force acting on an object is zero, the object maintains constant velocity, meaning it either remains at rest or continues moving in a straight line at constant speed."
+  },
+  {
+    "prompt": "Why can you walk forward by pushing backward on the ground?",
+    "response": "You can walk forward by pushing backward on the ground because the ground exerts an equal and opposite forward frictional force on your foot."
+  },
+  {
+    "prompt": "How did Newton's laws change the understanding of motion compared to Aristotle's views?",
+    "response": "Newton's laws replaced Aristotle's view that continuous force is needed to maintain motion by showing that objects naturally maintain their state of motion unless acted upon by a net force."
+  },
+  {
+    "prompt": "Who created the first widely recognized periodic table?",
+    "response": "Dmitri Mendeleev created the first widely recognized periodic table in 1869."
+  },
+  {
+    "prompt": "How are elements arranged in the modern periodic table?",
+    "response": "Elements are arranged in order of increasing atomic number, with elements having similar properties placed in the same vertical groups."
+  },
+  {
+    "prompt": "What are vertical columns in the periodic table called?",
+    "response": "Vertical columns are called groups or families, and elements in the same group typically have similar chemical properties."
+  },
+  {
+    "prompt": "What are horizontal rows in the periodic table called?",
+    "response": "Horizontal rows are called periods, and each period corresponds to the filling of a new electron shell."
+  },
+  {
+    "prompt": "Why do elements in the same group have similar chemical properties?",
+    "response": "They have the same number of valence electrons, which determines how they bond and react with other elements."
+  },
+  {
+    "prompt": "What is atomic number?",
+    "response": "The atomic number is the number of protons in the nucleus of an atom, which uniquely identifies an element."
+  },
+  {
+    "prompt": "How does atomic radius change across a period?",
+    "response": "Atomic radius generally decreases from left to right across a period due to increasing effective nuclear charge pulling electrons closer."
+  },
+  {
+    "prompt": "What is ionization energy?",
+    "response": "Ionization energy is the energy required to remove an electron from a gaseous atom or ion."
+  },
+  {
+    "prompt": "What is electronegativity?",
+    "response": "Electronegativity is a measure of how strongly an atom attracts shared electrons in a chemical bond."
+  },
+  {
+    "prompt": "What are noble gases?",
+    "response": "Noble gases are elements in Group 18 that have full valence electron shells and are generally chemically inert."
+  },
+  {
+    "prompt": "What are alkali metals?",
+    "response": "Alkali metals are Group 1 elements that are highly reactive, soft metals with one valence electron."
+  },
+  {
+    "prompt": "How do metals differ from nonmetals on the periodic table?",
+    "response": "Metals are generally located on the left and center, are good conductors, and tend to lose electrons, while nonmetals are on the right and tend to gain or share electrons."
+  },
+  {
+    "prompt": "What are metalloids?",
+    "response": "Metalloids are elements along the stair-step line that have properties intermediate between metals and nonmetals, such as silicon and germanium."
+  },
+  {
+    "prompt": "What are transition metals?",
+    "response": "Transition metals are elements in Groups 3 through 12 that typically have variable oxidation states and form colored compounds."
+  },
+  {
+    "prompt": "What is an isotope?",
+    "response": "Isotopes are atoms of the same element that have the same number of protons but different numbers of neutrons."
+  },
+  {
+    "prompt": "How is average atomic mass calculated?",
+    "response": "Average atomic mass is the weighted average of the masses of an element's naturally occurring isotopes based on their abundance."
+  },
+  {
+    "prompt": "What is the octet rule?",
+    "response": "The octet rule states that atoms tend to gain, lose, or share electrons to achieve eight electrons in their valence shell."
+  },
+  {
+    "prompt": "What are ions?",
+    "response": "Ions are atoms or molecules that have a net electrical charge due to the loss or gain of electrons."
+  },
+  {
+    "prompt": "When was the modern periodic law established?",
+    "response": "The modern periodic law was established after Henry Moseley's work with X-ray spectroscopy in the early 20th century."
+  },
+  {
+    "prompt": "Who discovered the double helix structure of DNA?",
+    "response": "James Watson and Francis Crick proposed the double helix model of DNA in 1953, using critical X-ray diffraction data collected by Rosalind Franklin and Maurice Wilkins."
+  },
+  {
+    "prompt": "Where is DNA located in a eukaryotic cell?",
+    "response": "In eukaryotic cells, most DNA is located in the nucleus, while smaller amounts are found in mitochondria and, in plants, chloroplasts."
+  },
+  {
+    "prompt": "What are the four nitrogenous bases in DNA?",
+    "response": "The four nitrogenous bases in DNA are adenine, thymine, cytosine, and guanine."
+  },
+  {
+    "prompt": "How do complementary base pairs bond in DNA?",
+    "response": "Adenine pairs with thymine through two hydrogen bonds, while cytosine pairs with guanine through three hydrogen bonds."
+  },
+  {
+    "prompt": "What is the role of DNA polymerase?",
+    "response": "DNA polymerase is an enzyme that synthesizes new DNA strands by adding nucleotides complementary to a template strand during DNA replication."
+  },
+  {
+    "prompt": "When does DNA replication occur in the cell cycle?",
+    "response": "DNA replication occurs during the S phase of the cell cycle, before cell division."
+  },
+  {
+    "prompt": "What is a gene?",
+    "response": "A gene is a specific sequence of DNA that codes for a functional product, such as a protein or RNA molecule."
+  },
+  {
+    "prompt": "How does transcription differ from translation?",
+    "response": "Transcription is the process of copying a DNA sequence into messenger RNA, while translation is the process of synthesizing a protein using the mRNA sequence as a template."
+  },
+  {
+    "prompt": "What are mutations?",
+    "response": "Mutations are permanent changes in the DNA sequence of a gene or chromosome that can be caused by errors during replication or environmental factors."
+  },
+  {
+    "prompt": "Who is known as the father of genetics?",
+    "response": "Gregor Mendel is known as the father of genetics for his pioneering work on inheritance patterns in pea plants during the 19th century."
+  },
+  {
+    "prompt": "What is the function of telomeres?",
+    "response": "Telomeres are repetitive DNA sequences at the ends of chromosomes that protect them from degradation and prevent fusion with neighboring chromosomes."
+  },
+  {
+    "prompt": "How is DNA packaged in the nucleus?",
+    "response": "DNA is wrapped around histone proteins to form nucleosomes, which coil and fold into chromatin and then into chromosomes."
+  },
+  {
+    "prompt": "What is the genetic code?",
+    "response": "The genetic code is the set of rules by which sequences of three nucleotides, called codons, specify which amino acid is added to a growing protein chain."
+  },
+  {
+    "prompt": "Why is DNA replication described as semiconservative?",
+    "response": "DNA replication is semiconservative because each new DNA molecule consists of one original parental strand and one newly synthesized complementary strand."
+  },
+  {
+    "prompt": "What is CRISPR-Cas9?",
+    "response": "CRISPR-Cas9 is a genome-editing tool that uses a guide RNA to direct the Cas9 enzyme to cut DNA at a specific location, allowing precise modifications."
+  },
+  {
+    "prompt": "How do RNA and DNA differ chemically?",
+    "response": "DNA contains deoxyribose sugar and the base thymine, whereas RNA contains ribose sugar and the base uracil instead of thymine."
+  },
+  {
+    "prompt": "What is a chromosome?",
+    "response": "A chromosome is a long, organized structure of DNA and proteins found in cells that carries many genes and regulatory elements."
+  },
+  {
+    "prompt": "When did the Human Genome Project complete?",
+    "response": "The Human Genome Project was completed in 2003, having sequenced the entire human genome."
+  },
+  {
+    "prompt": "What is epigenetics?",
+    "response": "Epigenetics is the study of heritable changes in gene expression that occur without alterations to the underlying DNA sequence."
+  },
+  {
+    "prompt": "What is the capital of United States?",
+    "response": "The capital of United States is Washington, D.C.."
+  },
+  {
+    "prompt": "What is the capital of United Kingdom?",
+    "response": "The capital of United Kingdom is London."
+  },
+  {
+    "prompt": "What is the capital of Mexico?",
+    "response": "The capital of Mexico is Mexico City."
+  },
+  {
+    "prompt": "What is the capital of Argentina?",
+    "response": "The capital of Argentina is Buenos Aires."
+  },
+  {
+    "prompt": "What is the capital of Chile?",
+    "response": "The capital of Chile is Santiago."
+  },
+  {
+    "prompt": "What is the capital of Colombia?",
+    "response": "The capital of Colombia is Bogota."
+  },
+  {
+    "prompt": "What is the capital of Peru?",
+    "response": "The capital of Peru is Lima."
+  },
+  {
+    "prompt": "What is the capital of Portugal?",
+    "response": "The capital of Portugal is Lisbon."
+  },
+  {
+    "prompt": "What is the capital of Netherlands?",
+    "response": "The capital of Netherlands is Amsterdam."
+  },
+  {
+    "prompt": "What is the capital of Belgium?",
+    "response": "The capital of Belgium is Brussels."
+  },
+  {
+    "prompt": "What is the capital of Switzerland?",
+    "response": "The capital of Switzerland is Bern."
+  },
+  {
+    "prompt": "What is the capital of Austria?",
+    "response": "The capital of Austria is Vienna."
+  },
+  {
+    "prompt": "What is the capital of Sweden?",
+    "response": "The capital of Sweden is Stockholm."
+  },
+  {
+    "prompt": "What is the capital of Norway?",
+    "response": "The capital of Norway is Oslo."
+  },
+  {
+    "prompt": "What is the capital of Denmark?",
+    "response": "The capital of Denmark is Copenhagen."
+  },
+  {
+    "prompt": "What is the capital of Finland?",
+    "response": "The capital of Finland is Helsinki."
+  },
+  {
+    "prompt": "What is the capital of Poland?",
+    "response": "The capital of Poland is Warsaw."
+  },
+  {
+    "prompt": "What is the capital of Greece?",
+    "response": "The capital of Greece is Athens."
+  },
+  {
+    "prompt": "What is the capital of Turkey?",
+    "response": "The capital of Turkey is Ankara."
+  },
+  {
+    "prompt": "What is the capital of Ireland?",
+    "response": "The capital of Ireland is Dublin."
+  },
+  {
+    "prompt": "What is the capital of Czech Republic?",
+    "response": "The capital of Czech Republic is Prague."
+  },
+  {
+    "prompt": "What is the capital of Hungary?",
+    "response": "The capital of Hungary is Budapest."
+  },
+  {
+    "prompt": "What is the capital of Romania?",
+    "response": "The capital of Romania is Bucharest."
+  },
+  {
+    "prompt": "What is the capital of Ukraine?",
+    "response": "The capital of Ukraine is Kyiv."
+  },
+  {
+    "prompt": "What is the capital of Thailand?",
+    "response": "The capital of Thailand is Bangkok."
+  },
+  {
+    "prompt": "What is the capital of Vietnam?",
+    "response": "The capital of Vietnam is Hanoi."
+  },
+  {
+    "prompt": "What is the capital of Indonesia?",
+    "response": "The capital of Indonesia is Jakarta."
+  },
+  {
+    "prompt": "What is the capital of Malaysia?",
+    "response": "The capital of Malaysia is Kuala Lumpur."
+  },
+  {
+    "prompt": "What is the capital of Philippines?",
+    "response": "The capital of Philippines is Manila."
+  },
+  {
+    "prompt": "What is the capital of Singapore?",
+    "response": "The capital of Singapore is Singapore."
+  },
+  {
+    "prompt": "What is the capital of Pakistan?",
+    "response": "The capital of Pakistan is Islamabad."
+  },
+  {
+    "prompt": "What is the capital of Bangladesh?",
+    "response": "The capital of Bangladesh is Dhaka."
+  },
+  {
+    "prompt": "What is the capital of Sri Lanka?",
+    "response": "The capital of Sri Lanka is Sri Jayawardenepura Kotte."
+  },
+  {
+    "prompt": "What is the capital of Nepal?",
+    "response": "The capital of Nepal is Kathmandu."
+  },
+  {
+    "prompt": "What is the capital of Iran?",
+    "response": "The capital of Iran is Tehran."
+  },
+  {
+    "prompt": "What is the capital of Iraq?",
+    "response": "The capital of Iraq is Baghdad."
+  },
+  {
+    "prompt": "What is the capital of Saudi Arabia?",
+    "response": "The capital of Saudi Arabia is Riyadh."
+  },
+  {
+    "prompt": "What is the capital of Israel?",
+    "response": "The capital of Israel is Jerusalem."
+  },
+  {
+    "prompt": "What is the capital of Jordan?",
+    "response": "The capital of Jordan is Amman."
+  },
+  {
+    "prompt": "What is the capital of South Africa?",
+    "response": "The capital of South Africa is Pretoria."
+  },
+  {
+    "prompt": "What is the capital of Nigeria?",
+    "response": "The capital of Nigeria is Abuja."
+  },
+  {
+    "prompt": "What is the capital of Kenya?",
+    "response": "The capital of Kenya is Nairobi."
+  },
+  {
+    "prompt": "What is the capital of Ethiopia?",
+    "response": "The capital of Ethiopia is Addis Ababa."
+  },
+  {
+    "prompt": "What is the capital of Morocco?",
+    "response": "The capital of Morocco is Rabat."
+  },
+  {
+    "prompt": "What is the capital of Algeria?",
+    "response": "The capital of Algeria is Algiers."
+  },
+  {
+    "prompt": "What is the capital of New Zealand?",
+    "response": "The capital of New Zealand is Wellington."
+  },
+  {
+    "prompt": "What is the capital of Cuba?",
+    "response": "The capital of Cuba is Havana."
+  },
+  {
+    "prompt": "What is the capital of Jamaica?",
+    "response": "The capital of Jamaica is Kingston."
+  },
+  {
+    "prompt": "What is the capital of Iceland?",
+    "response": "The capital of Iceland is Reykjavik."
+  },
+  {
+    "prompt": "What is the capital of Croatia?",
+    "response": "The capital of Croatia is Zagreb."
+  },
+  {
+    "prompt": "What is the capital of Serbia?",
+    "response": "The capital of Serbia is Belgrade."
+  },
+  {
+    "prompt": "What is the capital of Bulgaria?",
+    "response": "The capital of Bulgaria is Sofia."
+  },
+  {
+    "prompt": "What is the capital of Slovakia?",
+    "response": "The capital of Slovakia is Bratislava."
+  },
+  {
+    "prompt": "What is the capital of Slovenia?",
+    "response": "The capital of Slovenia is Ljubljana."
+  },
+  {
+    "prompt": "What is the capital of Estonia?",
+    "response": "The capital of Estonia is Tallinn."
+  },
+  {
+    "prompt": "What is the capital of Latvia?",
+    "response": "The capital of Latvia is Riga."
+  },
+  {
+    "prompt": "What is the capital of Lithuania?",
+    "response": "The capital of Lithuania is Vilnius."
+  },
+  {
+    "prompt": "What is the capital of Georgia?",
+    "response": "The capital of Georgia is Tbilisi."
+  },
+  {
+    "prompt": "What is the capital of Armenia?",
+    "response": "The capital of Armenia is Yerevan."
+  },
+  {
+    "prompt": "What is the capital of Kazakhstan?",
+    "response": "The capital of Kazakhstan is Astana."
+  },
+  {
+    "prompt": "What is the capital of Uzbekistan?",
+    "response": "The capital of Uzbekistan is Tashkent."
+  },
+  {
+    "prompt": "What is the capital of Mongolia?",
+    "response": "The capital of Mongolia is Ulaanbaatar."
+  },
+  {
+    "prompt": "What is the capital of Cambodia?",
+    "response": "The capital of Cambodia is Phnom Penh."
+  },
+  {
+    "prompt": "What is the capital of Laos?",
+    "response": "The capital of Laos is Vientiane."
+  },
+  {
+    "prompt": "What is the capital of Myanmar?",
+    "response": "The capital of Myanmar is Naypyidaw."
+  },
+  {
+    "prompt": "What is the capital of Ecuador?",
+    "response": "The capital of Ecuador is Quito."
+  },
+  {
+    "prompt": "What is the capital of Venezuela?",
+    "response": "The capital of Venezuela is Caracas."
+  },
+  {
+    "prompt": "What is the capital of Uruguay?",
+    "response": "The capital of Uruguay is Montevideo."
+  },
+  {
+    "prompt": "What is the capital of Paraguay?",
+    "response": "The capital of Paraguay is Asuncion."
+  },
+  {
+    "prompt": "What is the capital of Bolivia?",
+    "response": "The capital of Bolivia is Sucre."
+  },
+  {
+    "prompt": "What is the capital of Panama?",
+    "response": "The capital of Panama is Panama City."
+  },
+  {
+    "prompt": "What is the capital of Costa Rica?",
+    "response": "The capital of Costa Rica is San Jose."
+  },
+  {
+    "prompt": "What is the capital of Guatemala?",
+    "response": "The capital of Guatemala is Guatemala City."
+  },
+  {
+    "prompt": "What is the capital of Ghana?",
+    "response": "The capital of Ghana is Accra."
+  },
+  {
+    "prompt": "What is the capital of Senegal?",
+    "response": "The capital of Senegal is Dakar."
+  },
+  {
+    "prompt": "What is the capital of Tanzania?",
+    "response": "The capital of Tanzania is Dodoma."
+  },
+  {
+    "prompt": "What is the capital of Uganda?",
+    "response": "The capital of Uganda is Kampala."
+  },
+  {
+    "prompt": "What is the capital of Zimbabwe?",
+    "response": "The capital of Zimbabwe is Harare."
+  },
+  {
+    "prompt": "What is the capital of Tunisia?",
+    "response": "The capital of Tunisia is Tunis."
+  },
+  {
+    "prompt": "What is the capital of Lebanon?",
+    "response": "The capital of Lebanon is Beirut."
+  },
+  {
+    "prompt": "What is the capital of Oman?",
+    "response": "The capital of Oman is Muscat."
+  },
+  {
+    "prompt": "What is the capital of Qatar?",
+    "response": "The capital of Qatar is Doha."
+  },
+  {
+    "prompt": "What is the capital of Kuwait?",
+    "response": "The capital of Kuwait is Kuwait City."
+  },
+  {
+    "prompt": "What is the capital of United Arab Emirates?",
+    "response": "The capital of United Arab Emirates is Abu Dhabi."
+  },
+  {
+    "prompt": "What is the capital of Afghanistan?",
+    "response": "The capital of Afghanistan is Kabul."
+  },
+  {
+    "prompt": "What is the capital of North Korea?",
+    "response": "The capital of North Korea is Pyongyang."
+  },
+  {
+    "prompt": "What is the capital of Taiwan?",
+    "response": "The capital of Taiwan is Taipei."
+  },
+  {
+    "prompt": "Paris is the capital city of which country?",
+    "response": "Paris is the capital city of France."
+  },
+  {
+    "prompt": "Tokyo is the capital city of which country?",
+    "response": "Tokyo is the capital city of Japan."
+  },
+  {
+    "prompt": "Berlin is the capital city of which country?",
+    "response": "Berlin is the capital city of Germany."
+  },
+  {
+    "prompt": "Rome is the capital city of which country?",
+    "response": "Rome is the capital city of Italy."
+  },
+  {
+    "prompt": "Washington, D.C. is the capital city of which country?",
+    "response": "Washington, D.C. is the capital city of United States."
+  },
+  {
+    "prompt": "London is the capital city of which country?",
+    "response": "London is the capital city of United Kingdom."
+  },
+  {
+    "prompt": "Madrid is the capital city of which country?",
+    "response": "Madrid is the capital city of Spain."
+  },
+  {
+    "prompt": "New Delhi is the capital city of which country?",
+    "response": "New Delhi is the capital city of India."
+  },
+  {
+    "prompt": "Beijing is the capital city of which country?",
+    "response": "Beijing is the capital city of China."
+  },
+  {
+    "prompt": "Ottawa is the capital city of which country?",
+    "response": "Ottawa is the capital city of Canada."
+  },
+  {
+    "prompt": "Canberra is the capital city of which country?",
+    "response": "Canberra is the capital city of Australia."
+  },
+  {
+    "prompt": "Brasilia is the capital city of which country?",
+    "response": "Brasilia is the capital city of Brazil."
+  },
+  {
+    "prompt": "Moscow is the capital city of which country?",
+    "response": "Moscow is the capital city of Russia."
+  },
+  {
+    "prompt": "Cairo is the capital city of which country?",
+    "response": "Cairo is the capital city of Egypt."
+  },
+  {
+    "prompt": "Seoul is the capital city of which country?",
+    "response": "Seoul is the capital city of South Korea."
+  },
+  {
+    "prompt": "Mexico City is the capital city of which country?",
+    "response": "Mexico City is the capital city of Mexico."
+  },
+  {
+    "prompt": "Buenos Aires is the capital city of which country?",
+    "response": "Buenos Aires is the capital city of Argentina."
+  },
+  {
+    "prompt": "Santiago is the capital city of which country?",
+    "response": "Santiago is the capital city of Chile."
+  },
+  {
+    "prompt": "Bogota is the capital city of which country?",
+    "response": "Bogota is the capital city of Colombia."
+  },
+  {
+    "prompt": "Lima is the capital city of which country?",
+    "response": "Lima is the capital city of Peru."
+  },
+  {
+    "prompt": "Lisbon is the capital city of which country?",
+    "response": "Lisbon is the capital city of Portugal."
+  },
+  {
+    "prompt": "Amsterdam is the capital city of which country?",
+    "response": "Amsterdam is the capital city of Netherlands."
+  },
+  {
+    "prompt": "Brussels is the capital city of which country?",
+    "response": "Brussels is the capital city of Belgium."
+  },
+  {
+    "prompt": "Bern is the capital city of which country?",
+    "response": "Bern is the capital city of Switzerland."
+  },
+  {
+    "prompt": "Vienna is the capital city of which country?",
+    "response": "Vienna is the capital city of Austria."
+  },
+  {
+    "prompt": "Stockholm is the capital city of which country?",
+    "response": "Stockholm is the capital city of Sweden."
+  },
+  {
+    "prompt": "Oslo is the capital city of which country?",
+    "response": "Oslo is the capital city of Norway."
+  },
+  {
+    "prompt": "Copenhagen is the capital city of which country?",
+    "response": "Copenhagen is the capital city of Denmark."
+  },
+  {
+    "prompt": "Helsinki is the capital city of which country?",
+    "response": "Helsinki is the capital city of Finland."
+  },
+  {
+    "prompt": "Warsaw is the capital city of which country?",
+    "response": "Warsaw is the capital city of Poland."
+  },
+  {
+    "prompt": "Athens is the capital city of which country?",
+    "response": "Athens is the capital city of Greece."
+  },
+  {
+    "prompt": "Ankara is the capital city of which country?",
+    "response": "Ankara is the capital city of Turkey."
+  },
+  {
+    "prompt": "Dublin is the capital city of which country?",
+    "response": "Dublin is the capital city of Ireland."
+  },
+  {
+    "prompt": "Prague is the capital city of which country?",
+    "response": "Prague is the capital city of Czech Republic."
+  },
+  {
+    "prompt": "Budapest is the capital city of which country?",
+    "response": "Budapest is the capital city of Hungary."
+  },
+  {
+    "prompt": "Bucharest is the capital city of which country?",
+    "response": "Bucharest is the capital city of Romania."
+  },
+  {
+    "prompt": "Kyiv is the capital city of which country?",
+    "response": "Kyiv is the capital city of Ukraine."
+  },
+  {
+    "prompt": "Bangkok is the capital city of which country?",
+    "response": "Bangkok is the capital city of Thailand."
+  },
+  {
+    "prompt": "Hanoi is the capital city of which country?",
+    "response": "Hanoi is the capital city of Vietnam."
+  },
+  {
+    "prompt": "Jakarta is the capital city of which country?",
+    "response": "Jakarta is the capital city of Indonesia."
+  },
+  {
+    "prompt": "Kuala Lumpur is the capital city of which country?",
+    "response": "Kuala Lumpur is the capital city of Malaysia."
+  },
+  {
+    "prompt": "Manila is the capital city of which country?",
+    "response": "Manila is the capital city of Philippines."
+  },
+  {
+    "prompt": "Singapore is the capital city of which country?",
+    "response": "Singapore is the capital city of Singapore."
+  },
+  {
+    "prompt": "Islamabad is the capital city of which country?",
+    "response": "Islamabad is the capital city of Pakistan."
+  },
+  {
+    "prompt": "Dhaka is the capital city of which country?",
+    "response": "Dhaka is the capital city of Bangladesh."
+  },
+  {
+    "prompt": "Sri Jayawardenepura Kotte is the capital city of which country?",
+    "response": "Sri Jayawardenepura Kotte is the capital city of Sri Lanka."
+  },
+  {
+    "prompt": "Kathmandu is the capital city of which country?",
+    "response": "Kathmandu is the capital city of Nepal."
+  },
+  {
+    "prompt": "Tehran is the capital city of which country?",
+    "response": "Tehran is the capital city of Iran."
+  },
+  {
+    "prompt": "Baghdad is the capital city of which country?",
+    "response": "Baghdad is the capital city of Iraq."
+  },
+  {
+    "prompt": "Riyadh is the capital city of which country?",
+    "response": "Riyadh is the capital city of Saudi Arabia."
+  },
+  {
+    "prompt": "What is the longest river in Africa?",
+    "response": "The Nile River is the longest river in Africa, flowing northward for roughly 6,650 kilometers."
+  },
+  {
+    "prompt": "What is the largest river by discharge?",
+    "response": "The Amazon River in South America is the largest river in the world by water discharge."
+  },
+  {
+    "prompt": "What is the largest continent by area?",
+    "response": "Asia is the largest continent on Earth by both land area and population."
+  },
+  {
+    "prompt": "What is the smallest continent by area?",
+    "response": "Australia is the smallest continent on Earth by land area."
+  },
+  {
+    "prompt": "What is the largest hot desert in the world?",
+    "response": "The Sahara Desert in North Africa is the largest hot desert in the world."
+  },
+  {
+    "prompt": "Which ocean lies between Europe and North America?",
+    "response": "The Atlantic Ocean lies between Europe and North America."
+  },
+  {
+    "prompt": "Which ocean lies south of India?",
+    "response": "The Indian Ocean lies directly south of India."
+  },
+  {
+    "prompt": "What is the deepest point in Earth's oceans?",
+    "response": "Challenger Deep in the Mariana Trench is the deepest known point in Earth's oceans."
+  },
+  {
+    "prompt": "Which mountain range separates Europe and Asia?",
+    "response": "The Ural Mountains form the traditional physiographic boundary separating Europe and Asia."
+  },
+  {
+    "prompt": "Which mountain range contains Mount Everest?",
+    "response": "The Himalayas contain Mount Everest, the highest peak above sea level."
+  },
+  {
+    "prompt": "Which river flows through London?",
+    "response": "The River Thames flows through London, England."
+  },
+  {
+    "prompt": "Which river flows through Paris?",
+    "response": "The Seine River flows through the heart of Paris, France."
+  },
+  {
+    "prompt": "Which river flows through Cairo?",
+    "response": "The Nile River flows northward through Cairo, Egypt."
+  },
+  {
+    "prompt": "What is the largest island in the world?",
+    "response": "Greenland is the world's largest island that is not a continent."
+  },
+  {
+    "prompt": "Which country has the largest land area?",
+    "response": "Russia is the largest country in the world by total land area."
+  },
+  {
+    "prompt": "Which continent has no permanent human population?",
+    "response": "Antarctica has no permanent indigenous human population, hosting only rotating scientific researchers."
+  },
+  {
+    "prompt": "What imaginary line divides the Northern and Southern Hemispheres?",
+    "response": "The Equator is the imaginary line of 0 degrees latitude dividing the Northern and Southern Hemispheres."
+  },
+  {
+    "prompt": "What is the zero-degree line of longitude called?",
+    "response": "The Prime Meridian, passing through Greenwich, London, is the zero-degree line of longitude."
+  },
+  {
+    "prompt": "Which sea is the saltiest major body of water near Jordan?",
+    "response": "The Dead Sea, bordered by Jordan and Israel, is one of the saltiest bodies of water on Earth."
+  },
+  {
+    "prompt": "Which strait separates Spain from Morocco?",
+    "response": "The Strait of Gibraltar separates Spain in Europe from Morocco in Africa."
+  },
+  {
+    "prompt": "Which canal connects the Atlantic and Pacific Oceans?",
+    "response": "The Panama Canal connects the Atlantic and Pacific Oceans across the Isthmus of Panama."
+  },
+  {
+    "prompt": "Which canal connects the Mediterranean Sea and the Red Sea?",
+    "response": "The Suez Canal in Egypt connects the Mediterranean Sea to the Red Sea."
+  },
+  {
+    "prompt": "What is the largest country in South America?",
+    "response": "Brazil is the largest country in South America by both area and population."
+  },
+  {
+    "prompt": "What is the largest country in Africa by area?",
+    "response": "Algeria is the largest country in Africa by total land area."
+  },
+  {
+    "prompt": "Which US state is the largest by area?",
+    "response": "Alaska is the largest U.S. state by land area."
+  },
+  {
+    "prompt": "Which US state is an archipelago in the Pacific?",
+    "response": "Hawaii is a U.S. state formed by a volcanic archipelago in the central Pacific Ocean."
+  },
+  {
+    "prompt": "What is the atomic number of Hydrogen?",
+    "response": "The atomic number of Hydrogen is 1, meaning each atom has 1 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Hydrogen?",
+    "response": "The chemical symbol for Hydrogen on the periodic table is H."
+  },
+  {
+    "prompt": "What is the atomic number of Helium?",
+    "response": "The atomic number of Helium is 2, meaning each atom has 2 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Helium?",
+    "response": "The chemical symbol for Helium on the periodic table is He."
+  },
+  {
+    "prompt": "What is the atomic number of Lithium?",
+    "response": "The atomic number of Lithium is 3, meaning each atom has 3 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Lithium?",
+    "response": "The chemical symbol for Lithium on the periodic table is Li."
+  },
+  {
+    "prompt": "What is the atomic number of Beryllium?",
+    "response": "The atomic number of Beryllium is 4, meaning each atom has 4 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Beryllium?",
+    "response": "The chemical symbol for Beryllium on the periodic table is Be."
+  },
+  {
+    "prompt": "What is the atomic number of Boron?",
+    "response": "The atomic number of Boron is 5, meaning each atom has 5 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Boron?",
+    "response": "The chemical symbol for Boron on the periodic table is B."
+  },
+  {
+    "prompt": "What is the chemical symbol for Carbon?",
+    "response": "The chemical symbol for Carbon on the periodic table is C."
+  },
+  {
+    "prompt": "What is the atomic number of Nitrogen?",
+    "response": "The atomic number of Nitrogen is 7, meaning each atom has 7 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Nitrogen?",
+    "response": "The chemical symbol for Nitrogen on the periodic table is N."
+  },
+  {
+    "prompt": "What is the atomic number of Oxygen?",
+    "response": "The atomic number of Oxygen is 8, meaning each atom has 8 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Oxygen?",
+    "response": "The chemical symbol for Oxygen on the periodic table is O."
+  },
+  {
+    "prompt": "What is the atomic number of Fluorine?",
+    "response": "The atomic number of Fluorine is 9, meaning each atom has 9 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Fluorine?",
+    "response": "The chemical symbol for Fluorine on the periodic table is F."
+  },
+  {
+    "prompt": "What is the atomic number of Neon?",
+    "response": "The atomic number of Neon is 10, meaning each atom has 10 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Neon?",
+    "response": "The chemical symbol for Neon on the periodic table is Ne."
+  },
+  {
+    "prompt": "What is the atomic number of Sodium?",
+    "response": "The atomic number of Sodium is 11, meaning each atom has 11 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Sodium?",
+    "response": "The chemical symbol for Sodium on the periodic table is Na."
+  },
+  {
+    "prompt": "What is the atomic number of Magnesium?",
+    "response": "The atomic number of Magnesium is 12, meaning each atom has 12 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Magnesium?",
+    "response": "The chemical symbol for Magnesium on the periodic table is Mg."
+  },
+  {
+    "prompt": "What is the atomic number of Aluminum?",
+    "response": "The atomic number of Aluminum is 13, meaning each atom has 13 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Aluminum?",
+    "response": "The chemical symbol for Aluminum on the periodic table is Al."
+  },
+  {
+    "prompt": "What is the atomic number of Silicon?",
+    "response": "The atomic number of Silicon is 14, meaning each atom has 14 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Silicon?",
+    "response": "The chemical symbol for Silicon on the periodic table is Si."
+  },
+  {
+    "prompt": "What is the atomic number of Phosphorus?",
+    "response": "The atomic number of Phosphorus is 15, meaning each atom has 15 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Phosphorus?",
+    "response": "The chemical symbol for Phosphorus on the periodic table is P."
+  },
+  {
+    "prompt": "What is the atomic number of Sulfur?",
+    "response": "The atomic number of Sulfur is 16, meaning each atom has 16 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Sulfur?",
+    "response": "The chemical symbol for Sulfur on the periodic table is S."
+  },
+  {
+    "prompt": "What is the atomic number of Chlorine?",
+    "response": "The atomic number of Chlorine is 17, meaning each atom has 17 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Chlorine?",
+    "response": "The chemical symbol for Chlorine on the periodic table is Cl."
+  },
+  {
+    "prompt": "What is the atomic number of Argon?",
+    "response": "The atomic number of Argon is 18, meaning each atom has 18 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Argon?",
+    "response": "The chemical symbol for Argon on the periodic table is Ar."
+  },
+  {
+    "prompt": "What is the atomic number of Potassium?",
+    "response": "The atomic number of Potassium is 19, meaning each atom has 19 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Potassium?",
+    "response": "The chemical symbol for Potassium on the periodic table is K."
+  },
+  {
+    "prompt": "What is the atomic number of Calcium?",
+    "response": "The atomic number of Calcium is 20, meaning each atom has 20 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Calcium?",
+    "response": "The chemical symbol for Calcium on the periodic table is Ca."
+  },
+  {
+    "prompt": "What is the atomic number of Titanium?",
+    "response": "The atomic number of Titanium is 22, meaning each atom has 22 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Titanium?",
+    "response": "The chemical symbol for Titanium on the periodic table is Ti."
+  },
+  {
+    "prompt": "What is the atomic number of Chromium?",
+    "response": "The atomic number of Chromium is 24, meaning each atom has 24 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Chromium?",
+    "response": "The chemical symbol for Chromium on the periodic table is Cr."
+  },
+  {
+    "prompt": "What is the atomic number of Manganese?",
+    "response": "The atomic number of Manganese is 25, meaning each atom has 25 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Manganese?",
+    "response": "The chemical symbol for Manganese on the periodic table is Mn."
+  },
+  {
+    "prompt": "What is the atomic number of Iron?",
+    "response": "The atomic number of Iron is 26, meaning each atom has 26 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Iron?",
+    "response": "The chemical symbol for Iron on the periodic table is Fe."
+  },
+  {
+    "prompt": "What is the atomic number of Cobalt?",
+    "response": "The atomic number of Cobalt is 27, meaning each atom has 27 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Cobalt?",
+    "response": "The chemical symbol for Cobalt on the periodic table is Co."
+  },
+  {
+    "prompt": "What is the atomic number of Nickel?",
+    "response": "The atomic number of Nickel is 28, meaning each atom has 28 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Nickel?",
+    "response": "The chemical symbol for Nickel on the periodic table is Ni."
+  },
+  {
+    "prompt": "What is the atomic number of Copper?",
+    "response": "The atomic number of Copper is 29, meaning each atom has 29 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Copper?",
+    "response": "The chemical symbol for Copper on the periodic table is Cu."
+  },
+  {
+    "prompt": "What is the atomic number of Zinc?",
+    "response": "The atomic number of Zinc is 30, meaning each atom has 30 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Zinc?",
+    "response": "The chemical symbol for Zinc on the periodic table is Zn."
+  },
+  {
+    "prompt": "What is the atomic number of Bromine?",
+    "response": "The atomic number of Bromine is 35, meaning each atom has 35 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Bromine?",
+    "response": "The chemical symbol for Bromine on the periodic table is Br."
+  },
+  {
+    "prompt": "What is the atomic number of Krypton?",
+    "response": "The atomic number of Krypton is 36, meaning each atom has 36 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Krypton?",
+    "response": "The chemical symbol for Krypton on the periodic table is Kr."
+  },
+  {
+    "prompt": "What is the atomic number of Silver?",
+    "response": "The atomic number of Silver is 47, meaning each atom has 47 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Silver?",
+    "response": "The chemical symbol for Silver on the periodic table is Ag."
+  },
+  {
+    "prompt": "What is the atomic number of Tin?",
+    "response": "The atomic number of Tin is 50, meaning each atom has 50 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Tin?",
+    "response": "The chemical symbol for Tin on the periodic table is Sn."
+  },
+  {
+    "prompt": "What is the atomic number of Iodine?",
+    "response": "The atomic number of Iodine is 53, meaning each atom has 53 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Iodine?",
+    "response": "The chemical symbol for Iodine on the periodic table is I."
+  },
+  {
+    "prompt": "What is the atomic number of Xenon?",
+    "response": "The atomic number of Xenon is 54, meaning each atom has 54 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Xenon?",
+    "response": "The chemical symbol for Xenon on the periodic table is Xe."
+  },
+  {
+    "prompt": "What is the atomic number of Tungsten?",
+    "response": "The atomic number of Tungsten is 74, meaning each atom has 74 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Tungsten?",
+    "response": "The chemical symbol for Tungsten on the periodic table is W."
+  },
+  {
+    "prompt": "What is the atomic number of Platinum?",
+    "response": "The atomic number of Platinum is 78, meaning each atom has 78 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Platinum?",
+    "response": "The chemical symbol for Platinum on the periodic table is Pt."
+  },
+  {
+    "prompt": "What is the atomic number of Gold?",
+    "response": "The atomic number of Gold is 79, meaning each atom has 79 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Gold?",
+    "response": "The chemical symbol for Gold on the periodic table is Au."
+  },
+  {
+    "prompt": "What is the atomic number of Mercury?",
+    "response": "The atomic number of Mercury is 80, meaning each atom has 80 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Mercury?",
+    "response": "The chemical symbol for Mercury on the periodic table is Hg."
+  },
+  {
+    "prompt": "What is the atomic number of Lead?",
+    "response": "The atomic number of Lead is 82, meaning each atom has 82 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Lead?",
+    "response": "The chemical symbol for Lead on the periodic table is Pb."
+  },
+  {
+    "prompt": "What is the atomic number of Uranium?",
+    "response": "The atomic number of Uranium is 92, meaning each atom has 92 protons."
+  },
+  {
+    "prompt": "What is the chemical symbol for Uranium?",
+    "response": "The chemical symbol for Uranium on the periodic table is U."
+  },
+  {
+    "prompt": "What is the SI unit of force?",
+    "response": "The SI unit of force is the newton (N)."
+  },
+  {
+    "prompt": "What is the SI unit of energy?",
+    "response": "The SI unit of energy is the joule (J)."
+  },
+  {
+    "prompt": "What is the SI unit of power?",
+    "response": "The SI unit of power is the watt (W), equal to one joule per second."
+  },
+  {
+    "prompt": "What is the SI unit of electric current?",
+    "response": "The SI unit of electric current is the ampere (A)."
+  },
+  {
+    "prompt": "What is the SI unit of voltage?",
+    "response": "The SI unit of electric potential or voltage is the volt (V)."
+  },
+  {
+    "prompt": "What is the SI unit of electrical resistance?",
+    "response": "The SI unit of electrical resistance is the ohm."
+  },
+  {
+    "prompt": "What is the SI unit of frequency?",
+    "response": "The SI unit of frequency is the hertz (Hz)."
+  },
+  {
+    "prompt": "What is the SI unit of pressure?",
+    "response": "The SI unit of pressure is the pascal (Pa)."
+  },
+  {
+    "prompt": "What is the SI unit of electric charge?",
+    "response": "The SI unit of electric charge is the coulomb (C)."
+  },
+  {
+    "prompt": "What is Ohm's law?",
+    "response": "Ohm's law states that voltage equals current multiplied by resistance: V = I * R."
+  },
+  {
+    "prompt": "What is kinetic energy?",
+    "response": "Kinetic energy is the energy of motion, given by KE = 1/2 * m * v^2."
+  },
+  {
+    "prompt": "What is potential energy?",
+    "response": "Potential energy is stored energy based on position or configuration, such as gravitational potential energy mgh."
+  },
+  {
+    "prompt": "What is momentum?",
+    "response": "Momentum is the product of an object's mass and velocity: p = m * v."
+  },
+  {
+    "prompt": "What is acceleration due to gravity on Earth?",
+    "response": "Standard acceleration due to gravity near Earth's surface is approximately 9.8 meters per second squared."
+  },
+  {
+    "prompt": "What is refraction of light?",
+    "response": "Refraction is the bending of light as it passes from one medium into another of different refractive index and speed."
+  },
+  {
+    "prompt": "What is reflection of light?",
+    "response": "Reflection occurs when light bounces off a surface such that the angle of incidence equals the angle of reflection."
+  },
+  {
+    "prompt": "What is sound unable to travel through?",
+    "response": "Sound cannot travel through a vacuum because mechanical waves require a material medium."
+  },
+  {
+    "prompt": "What particle has a negative electric charge?",
+    "response": "The electron is the subatomic particle carrying a negative electric charge."
+  },
+  {
+    "prompt": "What particle has a positive electric charge?",
+    "response": "The proton is the subatomic particle in an atomic nucleus carrying a positive electric charge."
+  },
+  {
+    "prompt": "What particle in an atom has no electric charge?",
+    "response": "The neutron is the subatomic particle in an atomic nucleus with zero net electric charge."
+  },
+  {
+    "prompt": "What is nuclear fusion?",
+    "response": "Nuclear fusion is the process of combining light atomic nuclei, such as hydrogen into helium, releasing enormous energy."
+  },
+  {
+    "prompt": "What is nuclear fission?",
+    "response": "Nuclear fission is the splitting of a heavy atomic nucleus into lighter nuclei, releasing energy."
+  },
+  {
+    "prompt": "What is absolute zero in Celsius?",
+    "response": "Absolute zero is -273.15 degrees Celsius, the lowest possible thermodynamic temperature."
+  },
+  {
+    "prompt": "What is the boiling point of water at sea level in Celsius?",
+    "response": "Pure water boils at 100 degrees Celsius at standard sea-level atmospheric pressure."
+  },
+  {
+    "prompt": "What is the freezing point of water in Celsius?",
+    "response": "Pure water freezes at 0 degrees Celsius under standard atmospheric pressure."
+  },
+  {
+    "prompt": "What is Hooke's law about?",
+    "response": "Hooke's law describes the force needed to extend or compress a spring as proportional to its extension: F = kx."
+  },
+  {
+    "prompt": "What is Archimedes' principle?",
+    "response": "Archimedes' principle states that the upward buoyant force on a submerged body equals the weight of the fluid it displaces."
+  },
+  {
+    "prompt": "What is the Doppler effect?",
+    "response": "The Doppler effect is the observed change in wave frequency when the source and observer move relative to each other."
+  },
+  {
+    "prompt": "What is a photon?",
+    "response": "A photon is the elementary quantum particle of light and electromagnetic radiation."
+  },
+  {
+    "prompt": "What is dark matter?",
+    "response": "Dark matter is an invisible form of matter inferred from gravitational effects on galaxies and cosmic structure."
+  },
+  {
+    "prompt": "What is a black hole?",
+    "response": "A black hole is a region of spacetime where gravity is so strong that nothing, not even light, can escape beyond its event horizon."
+  },
+  {
+    "prompt": "What is the Milky Way?",
+    "response": "The Milky Way is the barred spiral galaxy that contains our Solar System."
+  },
+  {
+    "prompt": "What is the closest star to Earth?",
+    "response": "The Sun is the closest star to Earth."
+  },
+  {
+    "prompt": "What planet is closest to the Sun?",
+    "response": "Mercury is the closest planet to the Sun in our Solar System."
+  },
+  {
+    "prompt": "What is the largest planet in our solar system?",
+    "response": "Jupiter is the largest planet in our Solar System."
+  },
+  {
+    "prompt": "Which planet is known as the Red Planet?",
+    "response": "Mars is known as the Red Planet due to iron oxide on its surface."
+  },
+  {
+    "prompt": "Which planet has prominent icy rings?",
+    "response": "Saturn is famous for its prominent system of icy rings."
+  },
+  {
+    "prompt": "How long does Earth take to orbit the Sun?",
+    "response": "Earth takes approximately 365.25 days, or one year, to complete one orbit around the Sun."
+  },
+  {
+    "prompt": "What causes tides on Earth?",
+    "response": "Ocean tides on Earth are primarily caused by the gravitational pull of the Moon and the Sun."
+  },
+  {
+    "prompt": "What is RNA?",
+    "response": "RNA (ribonucleic acid) is a single-stranded nucleic acid essential for coding, decoding, and expressing genes into proteins."
+  },
+  {
+    "prompt": "What is the chemical formula for carbon dioxide?",
+    "response": "The chemical formula for carbon dioxide is CO2."
+  },
+  {
+    "prompt": "What is the chemical formula for table salt?",
+    "response": "The chemical formula for table salt (sodium chloride) is NaCl."
+  },
+  {
+    "prompt": "What is the chemical formula for methane?",
+    "response": "The chemical formula for methane is CH4."
+  },
+  {
+    "prompt": "What is the chemical formula for ammonia?",
+    "response": "The chemical formula for ammonia is NH3."
+  },
+  {
+    "prompt": "What is the pH of pure neutral water?",
+    "response": "Pure neutral water has a pH of 7 at 25 degrees Celsius."
+  },
+  {
+    "prompt": "What is an acid?",
+    "response": "An acid is a substance that donates hydrogen ions (H+ protons) in solution and has a pH below 7."
+  },
+  {
+    "prompt": "What is a base in chemistry?",
+    "response": "A base is a substance that accepts protons or produces hydroxide ions (OH-) in solution, with a pH above 7."
+  },
+  {
+    "prompt": "What is a covalent bond?",
+    "response": "A covalent bond is a chemical bond formed by the sharing of electron pairs between atoms."
+  },
+  {
+    "prompt": "What is an ionic bond?",
+    "response": "An ionic bond is formed by the electrostatic attraction between oppositely charged ions after electron transfer."
+  },
+  {
+    "prompt": "What gas do humans inhale to survive?",
+    "response": "Humans inhale oxygen (O2) to support cellular respiration."
+  },
+  {
+    "prompt": "What gas makes up most of Earth's atmosphere?",
+    "response": "Nitrogen makes up about 78% of Earth's dry atmosphere."
+  },
+  {
+    "prompt": "What is osmosis?",
+    "response": "Osmosis is the net movement of water molecules across a selectively permeable membrane toward higher solute concentration."
+  },
+  {
+    "prompt": "What is mitosis?",
+    "response": "Mitosis is the process of cell division that produces two genetically identical daughter cells."
+  },
+  {
+    "prompt": "What is meiosis?",
+    "response": "Meiosis is a specialized cell division producing gametes with half the original chromosome count."
+  },
+  {
+    "prompt": "How many chromosomes do humans normally have?",
+    "response": "Normal human somatic cells contain 46 chromosomes arranged in 23 pairs."
+  },
+  {
+    "prompt": "What organ pumps blood through the human body?",
+    "response": "The heart is the muscular organ that pumps blood throughout the circulatory system."
+  },
+  {
+    "prompt": "What cells carry oxygen in human blood?",
+    "response": "Red blood cells (erythrocytes) carry oxygen using the protein hemoglobin."
+  },
+  {
+    "prompt": "What is the largest organ of the human body?",
+    "response": "The skin is the largest organ of the human body."
+  },
+  {
+    "prompt": "What part of the cell contains genetic material in eukaryotes?",
+    "response": "The nucleus houses the cell's genetic material in eukaryotic organisms."
+  },
+  {
+    "prompt": "What organelle synthesizes proteins?",
+    "response": "The ribosome is the molecular machine that synthesizes proteins from amino acids."
+  },
+  {
+    "prompt": "What is cellular respiration?",
+    "response": "Cellular respiration is the metabolic process that converts glucose and oxygen into ATP energy."
+  },
+  {
+    "prompt": "What is a catalyst?",
+    "response": "A catalyst speeds up a chemical reaction by lowering activation energy without being consumed."
+  },
+  {
+    "prompt": "What metal is liquid at room temperature?",
+    "response": "Mercury is the only metallic element that is liquid at standard room temperature."
+  },
+  {
+    "prompt": "What is the hardest naturally occurring mineral?",
+    "response": "Diamond is the hardest naturally occurring mineral on the Mohs scale."
+  },
+  {
+    "prompt": "What is insulin?",
+    "response": "Insulin is a hormone produced by the pancreas that regulates blood sugar (glucose) levels."
+  },
+  {
+    "prompt": "What is homeostasis?",
+    "response": "Homeostasis is the ability of an organism to maintain a stable internal physiological balance."
+  },
+  {
+    "prompt": "What is a vaccine?",
+    "response": "A vaccine stimulates the immune system to produce antibodies and memory against a specific disease."
+  },
+  {
+    "prompt": "What is an antibiotic used to treat?",
+    "response": "Antibiotics are medications used specifically to treat bacterial infections."
+  },
+  {
+    "prompt": "What is inheritance in OOP?",
+    "response": "Inheritance allows a child subclass to acquire attributes and methods from a parent class."
+  },
+  {
+    "prompt": "What is polymorphism in OOP?",
+    "response": "Polymorphism allows objects of different types to be accessed through the same interface."
+  },
+  {
+    "prompt": "What is encapsulation in OOP?",
+    "response": "Encapsulation bundles data and methods inside a class while restricting direct access to private state."
+  },
+  {
+    "prompt": "What is the time complexity of binary search?",
+    "response": "Binary search runs in O(log n) logarithmic time on sorted arrays."
+  },
+  {
+    "prompt": "What is the average time complexity of hash table lookup?",
+    "response": "Hash table lookup has an average time complexity of O(1) constant time."
+  },
+  {
+    "prompt": "What is the average time complexity of quicksort?",
+    "response": "Quicksort has an average-case time complexity of O(n log n)."
+  },
+  {
+    "prompt": "What is the worst-case time complexity of bubble sort?",
+    "response": "Bubble sort has a worst-case time complexity of O(n^2)."
+  },
+  {
+    "prompt": "What is a stack data structure?",
+    "response": "A stack is a LIFO (Last In, First Out) linear data structure."
+  },
+  {
+    "prompt": "What is a queue data structure?",
+    "response": "A queue is a FIFO (First In, First Out) linear data structure."
+  },
+  {
+    "prompt": "What is a linked list?",
+    "response": "A linked list is a linear data structure of nodes where each node holds data and a pointer to the next node."
+  },
+  {
+    "prompt": "What is a binary tree?",
+    "response": "A binary tree is a hierarchical tree data structure in which each node has at most two children: left and right."
+  },
+  {
+    "prompt": "What is Breadth-First Search (BFS)?",
+    "response": "Breadth-First Search explores a graph level by level using a queue."
+  },
+  {
+    "prompt": "What is Depth-First Search (DFS)?",
+    "response": "Depth-First Search explores as deep as possible along each branch using a stack or recursion."
+  },
+  {
+    "prompt": "What does HTTP status code 200 mean?",
+    "response": "HTTP status code 200 means OK, indicating the request succeeded."
+  },
+  {
+    "prompt": "What does HTTP status code 404 mean?",
+    "response": "HTTP status code 404 means Not Found, indicating the requested resource does not exist on the server."
+  },
+  {
+    "prompt": "What does HTTP status code 500 mean?",
+    "response": "HTTP status code 500 means Internal Server Error, indicating an unexpected server failure."
+  },
+  {
+    "prompt": "What does HTTP status code 401 mean?",
+    "response": "HTTP status code 401 means Unauthorized, indicating missing or invalid authentication."
+  },
+  {
+    "prompt": "What does HTTP status code 403 mean?",
+    "response": "HTTP status code 403 means Forbidden, indicating the server refuses access."
+  },
+  {
+    "prompt": "What does SQL stand for?",
+    "response": "SQL stands for Structured Query Language."
+  },
+  {
+    "prompt": "What does HTML stand for?",
+    "response": "HTML stands for HyperText Markup Language."
+  },
+  {
+    "prompt": "What does CSS stand for?",
+    "response": "CSS stands for Cascading Style Sheets."
+  },
+  {
+    "prompt": "What does JSON stand for?",
+    "response": "JSON stands for JavaScript Object Notation."
+  },
+  {
+    "prompt": "What does API stand for?",
+    "response": "API stands for Application Programming Interface."
+  },
+  {
+    "prompt": "What does CPU stand for?",
+    "response": "CPU stands for Central Processing Unit."
+  },
+  {
+    "prompt": "What does GPU stand for?",
+    "response": "GPU stands for Graphics Processing Unit."
+  },
+  {
+    "prompt": "What does RAM stand for?",
+    "response": "RAM stands for Random Access Memory."
+  },
+  {
+    "prompt": "What does DNS stand for?",
+    "response": "DNS stands for Domain Name System."
+  },
+  {
+    "prompt": "What does TCP/IP stand for?",
+    "response": "TCP/IP stands for Transmission Control Protocol / Internet Protocol."
+  },
+  {
+    "prompt": "What is a Git commit?",
+    "response": "A Git commit records a snapshot of staged changes in a repository's history."
+  },
+  {
+    "prompt": "What does git clone do?",
+    "response": "The git clone command creates a local copy of a remote Git repository."
+  },
+  {
+    "prompt": "What does git pull do?",
+    "response": "The git pull command fetches updates from a remote repository and merges them into the current branch."
+  },
+  {
+    "prompt": "What does git push do?",
+    "response": "The git push command uploads local repository commits to a remote repository."
+  },
+  {
+    "prompt": "What is a Python set?",
+    "response": "A Python set is an unordered collection of unique elements."
+  },
+  {
+    "prompt": "What is a Python dictionary?",
+    "response": "A Python dictionary is a mutable mapping storing key-value pairs."
+  },
+  {
+    "prompt": "What does len() do in Python?",
+    "response": "The len() function returns the number of items in an object such as a list, string, or dictionary."
+  },
+  {
+    "prompt": "What does range(5) produce in Python?",
+    "response": "range(5) generates the sequence of integers 0, 1, 2, 3, 4."
+  },
+  {
+    "prompt": "What keyword handles exceptions in Python?",
+    "response": "Python handles exceptions using try and except blocks."
+  },
+  {
+    "prompt": "What keyword creates an anonymous function in Python?",
+    "response": "The lambda keyword creates small anonymous functions in Python."
+  },
+  {
+    "prompt": "What does pip do in Python?",
+    "response": "pip is the standard package manager used to install and manage Python libraries."
+  },
+  {
+    "prompt": "What is a virtual environment in Python?",
+    "response": "A virtual environment is an isolated Python directory that keeps project dependencies separate."
+  },
+  {
+    "prompt": "What is a compiler?",
+    "response": "A compiler translates an entire source code program into machine code before execution."
+  },
+  {
+    "prompt": "What is an interpreter?",
+    "response": "An interpreter executes program instructions directly, translating code line by line at runtime."
+  },
+  {
+    "prompt": "What is a deadlock in operating systems?",
+    "response": "A deadlock occurs when processes wait in a circular chain for resources held by one another."
+  },
+  {
+    "prompt": "What is dynamic programming?",
+    "response": "Dynamic programming solves complex problems by breaking them into overlapping subproblems and storing results via memoization."
+  },
+  {
+    "prompt": "What is a primary key in SQL?",
+    "response": "A primary key uniquely identifies each row in a SQL database table."
+  },
+  {
+    "prompt": "What is a foreign key in SQL?",
+    "response": "A foreign key is a column that references the primary key of another table to link records."
+  },
+  {
+    "prompt": "What is Docker?",
+    "response": "Docker is a platform for packaging applications and their dependencies into isolated containers."
+  },
+  {
+    "prompt": "What is Kubernetes?",
+    "response": "Kubernetes is an open-source orchestration system for automating container deployment and scaling."
+  },
+  {
+    "prompt": "What is UTF-8?",
+    "response": "UTF-8 is a variable-width character encoding capable of representing all Unicode characters."
+  },
+  {
+    "prompt": "What is base-2 number system called?",
+    "response": "The base-2 number system is called binary."
+  },
+  {
+    "prompt": "What is base-16 number system called?",
+    "response": "The base-16 number system is called hexadecimal."
+  },
+  {
+    "prompt": "How many bits are in a byte?",
+    "response": "There are 8 bits in one byte."
+  },
+  {
+    "prompt": "How many bytes are in a kilobyte (binary)?",
+    "response": "In binary measurement (kibibyte), there are 1024 bytes."
+  },
+  {
+    "prompt": "When did World War I begin?",
+    "response": "World War I began in July 1914."
+  },
+  {
+    "prompt": "In what year was the Declaration of Independence signed?",
+    "response": "The United States Declaration of Independence was adopted on July 4, 1776."
+  },
+  {
+    "prompt": "Who invented the movable-type printing press in Europe?",
+    "response": "Johannes Gutenberg invented the movable-type printing press in Europe around 1440."
+  },
+  {
+    "prompt": "When did the Berlin Wall fall?",
+    "response": "The Berlin Wall fell on November 9, 1989."
+  },
+  {
+    "prompt": "When did the French Revolution begin?",
+    "response": "The French Revolution began in 1789."
+  },
+  {
+    "prompt": "Who was the first woman to win a Nobel Prize?",
+    "response": "Marie Curie was the first woman to win a Nobel Prize, awarded in Physics in 1903."
+  },
+  {
+    "prompt": "Who painted the Mona Lisa?",
+    "response": "Leonardo da Vinci painted the Mona Lisa during the Italian Renaissance."
+  },
+  {
+    "prompt": "Who invented the telephone?",
+    "response": "Alexander Graham Bell was awarded the first patent for the practical telephone in 1876."
+  },
+  {
+    "prompt": "Who achieved the first powered airplane flight?",
+    "response": "The Wright brothers, Orville and Wilbur Wright, achieved the first powered airplane flight in 1903."
+  },
+  {
+    "prompt": "When did the Titanic sink?",
+    "response": "The RMS Titanic sank on April 15, 1912."
+  },
+  {
+    "prompt": "What ancient civilization built the pyramids of Giza?",
+    "response": "Ancient Egypt built the pyramids of Giza during the Old Kingdom."
+  },
+  {
+    "prompt": "What ancient civilization developed democracy in Athens?",
+    "response": "Ancient Greece developed early direct democracy in the city-state of Athens."
+  },
+  {
+    "prompt": "Who was the Macedonian king who conquered the Persian Empire?",
+    "response": "Alexander the Great was the Macedonian king who conquered the Persian Empire."
+  },
+  {
+    "prompt": "When did the Roman Empire fall in the West?",
+    "response": "The Western Roman Empire traditionally fell in 476 AD."
+  },
+  {
+    "prompt": "What trade route connected China and the Mediterranean?",
+    "response": "The Silk Road was the ancient network of trade routes connecting China and the Mediterranean."
+  },
+  {
+    "prompt": "Who sailed across the Atlantic in 1492?",
+    "response": "Christopher Columbus sailed across the Atlantic Ocean in 1492."
+  },
+  {
+    "prompt": "Who led the Indian independence movement with nonviolence?",
+    "response": "Mahatma Gandhi led India's independence movement through nonviolent civil disobedience."
+  },
+  {
+    "prompt": "In what year did India gain independence?",
+    "response": "India gained independence on August 15, 1947."
+  },
+  {
+    "prompt": "Who was the first human in space?",
+    "response": "Soviet cosmonaut Yuri Gagarin became the first human in space in 1961."
+  },
+  {
+    "prompt": "In what year was the Soviet Union dissolved?",
+    "response": "The Soviet Union was formally dissolved in December 1991."
+  },
+  {
+    "prompt": "Who created the World Wide Web?",
+    "response": "Tim Berners-Lee invented the World Wide Web in 1989 at CERN."
+  },
+  {
+    "prompt": "When was the United Nations founded?",
+    "response": "The United Nations was founded in 1945 following World War II."
+  },
+  {
+    "prompt": "What is stoicism?",
+    "response": "Stoicism is a philosophy teaching virtue, reason, and focusing on what lies within our control."
+  },
+  {
+    "prompt": "What is empiricism?",
+    "response": "Empiricism is the philosophical view that knowledge comes primarily from sensory experience and observation."
+  },
+  {
+    "prompt": "What is rationalism?",
+    "response": "Rationalism is the view that reason and logic are the primary sources of knowledge."
+  },
+  {
+    "prompt": "What is deontology?",
+    "response": "Deontology is an ethical theory, associated with Immanuel Kant, grounded in moral duty and rules."
+  },
+  {
+    "prompt": "What is virtue ethics?",
+    "response": "Virtue ethics, rooted in Aristotle, emphasizes moral character and cultivating virtues."
+  },
+  {
+    "prompt": "What is a syllogism?",
+    "response": "A syllogism is a deductive logical argument with two premises leading to a necessary conclusion."
+  },
+  {
+    "prompt": "What is falsifiability in science?",
+    "response": "Proposed by Karl Popper, falsifiability means a scientific theory must be testable and potentially disproven."
+  },
+  {
+    "prompt": "What is the sum of angles in a triangle?",
+    "response": "The interior angles of any Euclidean triangle always sum to 180 degrees."
+  },
+  {
+    "prompt": "What is 2 to the power of 10?",
+    "response": "2 to the power of 10 equals 1024."
+  },
+  {
+    "prompt": "What is the only even prime number?",
+    "response": "2 is the only even prime number."
+  },
+  {
+    "prompt": "What is artificial intelligence?",
+    "response": "Artificial intelligence is the field of building machines and software capable of performing tasks that typically require human intelligence."
+  },
+  {
+    "prompt": "What is machine learning?",
+    "response": "Machine learning is a branch of AI where algorithms learn patterns from data to make predictions."
+  },
+  {
+    "prompt": "What is a neural network?",
+    "response": "A neural network is a computing model of interconnected layers of artificial neurons and weights."
+  },
+  {
+    "prompt": "What is a transformer model?",
+    "response": "A transformer is a deep learning architecture that uses self-attention mechanisms to process sequences."
+  },
+  {
+    "prompt": "What is tokenization in NLP?",
+    "response": "Tokenization is the process of splitting text into smaller units called tokens for language models."
+  },
+  {
+    "prompt": "What is gradient descent?",
+    "response": "Gradient descent is an optimization algorithm that updates model weights to minimize a loss function."
+  },
+  {
+    "prompt": "What is overfitting in machine learning?",
+    "response": "Overfitting occurs when a model memorizes training data too closely and fails to generalize to new data."
+  },
+  {
+    "prompt": "How many meters are in 1 kilometers?",
+    "response": "There are 1000 meters in 1 kilometers."
+  },
+  {
+    "prompt": "How many meters are in 2 kilometers?",
+    "response": "There are 2000 meters in 2 kilometers."
+  },
+  {
+    "prompt": "How many meters are in 3 kilometers?",
+    "response": "There are 3000 meters in 3 kilometers."
+  },
+  {
+    "prompt": "How many meters are in 4 kilometers?",
+    "response": "There are 4000 meters in 4 kilometers."
+  },
+  {
+    "prompt": "How many meters are in 5 kilometers?",
+    "response": "There are 5000 meters in 5 kilometers."
+  },
+  {
+    "prompt": "How many meters are in 6 kilometers?",
+    "response": "There are 6000 meters in 6 kilometers."
+  },
+  {
+    "prompt": "How many meters are in 7 kilometers?",
+    "response": "There are 7000 meters in 7 kilometers."
+  },
+  {
+    "prompt": "How many meters are in 8 kilometers?",
+    "response": "There are 8000 meters in 8 kilometers."
+  },
+  {
+    "prompt": "How many meters are in 9 kilometers?",
+    "response": "There are 9000 meters in 9 kilometers."
+  },
+  {
+    "prompt": "How many meters are in 10 kilometers?",
+    "response": "There are 10000 meters in 10 kilometers."
+  },
+  {
+    "prompt": "How many minutes are in 1 hours?",
+    "response": "There are 60 minutes in 1 hours."
+  },
+  {
+    "prompt": "How many minutes are in 2 hours?",
+    "response": "There are 120 minutes in 2 hours."
+  },
+  {
+    "prompt": "How many minutes are in 3 hours?",
+    "response": "There are 180 minutes in 3 hours."
+  },
+  {
+    "prompt": "How many minutes are in 4 hours?",
+    "response": "There are 240 minutes in 4 hours."
+  },
+  {
+    "prompt": "How many minutes are in 5 hours?",
+    "response": "There are 300 minutes in 5 hours."
+  },
+  {
+    "prompt": "How many minutes are in 6 hours?",
+    "response": "There are 360 minutes in 6 hours."
+  },
+  {
+    "prompt": "How many minutes are in 7 hours?",
+    "response": "There are 420 minutes in 7 hours."
+  },
+  {
+    "prompt": "How many minutes are in 8 hours?",
+    "response": "There are 480 minutes in 8 hours."
+  },
+  {
+    "prompt": "How many minutes are in 9 hours?",
+    "response": "There are 540 minutes in 9 hours."
+  },
+  {
+    "prompt": "How many minutes are in 10 hours?",
+    "response": "There are 600 minutes in 10 hours."
+  },
+  {
+    "prompt": "How many hours are in 1 days?",
+    "response": "There are 24 hours in 1 days."
+  },
+  {
+    "prompt": "How many hours are in 2 days?",
+    "response": "There are 48 hours in 2 days."
+  },
+  {
+    "prompt": "How many hours are in 3 days?",
+    "response": "There are 72 hours in 3 days."
+  },
+  {
+    "prompt": "How many hours are in 4 days?",
+    "response": "There are 96 hours in 4 days."
+  },
+  {
+    "prompt": "How many hours are in 5 days?",
+    "response": "There are 120 hours in 5 days."
+  },
+  {
+    "prompt": "How many hours are in 6 days?",
+    "response": "There are 144 hours in 6 days."
+  },
+  {
+    "prompt": "How many hours are in 7 days?",
+    "response": "There are 168 hours in 7 days."
+  },
+  {
+    "prompt": "How many hours are in 8 days?",
+    "response": "There are 192 hours in 8 days."
+  },
+  {
+    "prompt": "How many hours are in 9 days?",
+    "response": "There are 216 hours in 9 days."
+  },
+  {
+    "prompt": "How many hours are in 10 days?",
+    "response": "There are 240 hours in 10 days."
+  },
+  {
+    "prompt": "What is the study of fungi called?",
+    "response": "The scientific study of fungi is called mycology."
+  },
+  {
+    "prompt": "What is the study of plants called?",
+    "response": "The scientific study of plants is called botany."
+  },
+  {
+    "prompt": "What is the study of animals called?",
+    "response": "The scientific study of animals is called zoology."
+  },
+  {
+    "prompt": "What is the study of microorganisms called?",
+    "response": "The scientific study of microorganisms is called microbiology."
+  },
+  {
+    "prompt": "What is oxidation?",
+    "response": "Oxidation is a chemical reaction involving the loss of electrons by a molecule, atom, or ion."
+  },
+  {
+    "prompt": "What is reduction in chemistry?",
+    "response": "Reduction is a chemical reaction involving the gain of electrons by a molecule, atom, or ion."
+  },
+  {
+    "prompt": "What is a noble gas?",
+    "response": "A noble gas is a chemically inert element in Group 18 with a full valence electron shell."
+  },
+  {
+    "prompt": "What vitamin is produced when skin is exposed to sunlight?",
+    "response": "Vitamin D is synthesized in the skin upon exposure to ultraviolet B sunlight."
+  },
+  {
+    "prompt": "What is an ecosystem?",
+    "response": "An ecosystem is a biological community of interacting organisms and their physical environment."
+  },
+  {
+    "prompt": "What is biodiversity?",
+    "response": "Biodiversity refers to the variety and variability of life forms and species on Earth."
+  },
+  {
+    "prompt": "What is the difference between a virus and bacteria?",
+    "response": "Bacteria are single-celled living organisms, whereas viruses require a living host cell to replicate."
+  },
+  {
+    "prompt": "What is fermentation?",
+    "response": "Fermentation is an anaerobic metabolic process in which yeast or bacteria convert sugar into alcohol or acids."
+  },
+  {
+    "prompt": "What is the atomic mass unit based on?",
+    "response": "The unified atomic mass unit is defined as one-twelfth of the mass of a carbon-12 atom."
+  },
+  {
+    "prompt": "What is the difference between a list and a tuple?",
+    "response": "In Python, lists are mutable and use square brackets [], while tuples are immutable and use parentheses ()."
+  },
+  {
+    "prompt": "What is binary search?",
+    "response": "Binary search is an O(log n) algorithm on sorted arrays that repeatedly divides the search interval in half."
+  },
+  {
+    "prompt": "What is a class in object-oriented programming?",
+    "response": "A class is a blueprint or template for creating objects with shared attributes and methods."
+  },
+  {
+    "prompt": "What is a thread?",
+    "response": "A thread is the smallest lightweight unit of execution within a process."
+  },
+  {
+    "prompt": "What is a greedy algorithm?",
+    "response": "A greedy algorithm makes the locally optimal choice at each step in hopes of finding a global optimum."
+  },
+  {
+    "prompt": "What does SELECT * FROM users do in SQL?",
+    "response": "SELECT * FROM users retrieves all columns and rows from the users table."
+  },
+  {
+    "prompt": "What is REST in web development?",
+    "response": "REST (Representational State Transfer) is a stateless architectural style for web APIs built over HTTP."
+  },
+  {
+    "prompt": "What is GraphQL?",
+    "response": "GraphQL is a query language for APIs that lets clients request the exact data fields they need."
+  },
+  {
+    "prompt": "What is unit testing?",
+    "response": "Unit testing verifies the behavior of individual functions or software components in isolation."
+  },
+  {
+    "prompt": "What is a regular expression?",
+    "response": "A regular expression is a sequence of characters defining a search pattern for matching strings."
+  },
+  {
+    "prompt": "History question: When did World War II take place?",
+    "response": "World War II lasted from September 1, 1939 to September 2, 1945."
+  },
+  {
+    "prompt": "History question: When did World War I begin?",
+    "response": "World War I began in July 1914."
+  },
+  {
+    "prompt": "History question: When did World War I end?",
+    "response": "World War I ended with the Armistice of November 11, 1918."
+  },
+  {
+    "prompt": "History question: Who was the first emperor of Rome?",
+    "response": "Caesar Augustus (Octavian) became the first Emperor of Rome in 27 BC."
+  },
+  {
+    "prompt": "History question: When was the Industrial Revolution?",
+    "response": "The Industrial Revolution began around 1760 in Great Britain."
+  },
+  {
+    "prompt": "History question: Who was the first President of the United States?",
+    "response": "George Washington was the first President of the United States."
+  },
+  {
+    "prompt": "History question: When did Apollo 11 land on the Moon?",
+    "response": "Apollo 11 landed on the Moon on July 20, 1969, with Neil Armstrong walking on the lunar surface."
+  },
+  {
+    "prompt": "History question: Who wrote the Declaration of Independence?",
+    "response": "Thomas Jefferson was the principal author of the Declaration of Independence."
+  },
+  {
+    "prompt": "History question: In what year was the Declaration of Independence signed?",
+    "response": "The Declaration of Independence was adopted in 1776."
+  },
+  {
+    "prompt": "History question: What was the Renaissance?",
+    "response": "The Renaissance was a European cultural and artistic rebirth spanning roughly the 14th to 17th centuries."
+  },
+  {
+    "prompt": "History question: Who invented the movable-type printing press in Europe?",
+    "response": "Johannes Gutenberg invented the movable-type printing press in Europe."
+  },
+  {
+    "prompt": "History question: When did the Berlin Wall fall?",
+    "response": "The Berlin Wall fell in November 1989."
+  },
+  {
+    "prompt": "History question: When did the French Revolution begin?",
+    "response": "The French Revolution began in 1789."
+  },
+  {
+    "prompt": "History question: Who was the first woman to win a Nobel Prize?",
+    "response": "Marie Curie was the first woman to win a Nobel Prize."
+  },
+  {
+    "prompt": "History question: Who painted the Mona Lisa?",
+    "response": "Leonardo da Vinci painted the Mona Lisa."
+  },
+  {
+    "prompt": "History question: Who invented the telephone?",
+    "response": "Alexander Graham Bell invented the practical telephone."
+  },
+  {
+    "prompt": "Who invented the practical incandescent light bulb?",
+    "response": "Thomas Edison developed the practical incandescent light bulb."
+  },
+  {
+    "prompt": "History question: Who invented the practical incandescent light bulb?",
+    "response": "Thomas Edison developed the practical incandescent light bulb."
+  },
+  {
+    "prompt": "History question: Who achieved the first powered airplane flight?",
+    "response": "The Wright brothers achieved the first powered airplane flight in 1903."
+  },
+  {
+    "prompt": "History question: When did the Titanic sink?",
+    "response": "The RMS Titanic sank in April 1912."
+  },
+  {
+    "prompt": "History question: What ancient civilization built the pyramids of Giza?",
+    "response": "Ancient Egypt built the pyramids of Giza."
+  },
+  {
+    "prompt": "History question: What ancient civilization developed democracy in Athens?",
+    "response": "Ancient Greece developed democracy in Athens."
+  },
+  {
+    "prompt": "History question: Who was the Macedonian king who conquered the Persian Empire?",
+    "response": "Alexander the Great conquered the Persian Empire."
+  },
+  {
+    "prompt": "What empire was ruled by Julius Caesar as dictator?",
+    "response": "Julius Caesar served as dictator of the Roman Republic in Rome."
+  },
+  {
+    "prompt": "History question: What empire was ruled by Julius Caesar as dictator?",
+    "response": "Julius Caesar served as dictator of the Roman Republic in Rome."
+  },
+  {
+    "prompt": "History question: When did the Roman Empire fall in the West?",
+    "response": "The Western Roman Empire fell in 476 AD."
+  },
+  {
+    "prompt": "History question: What trade route connected China and the Mediterranean?",
+    "response": "The Silk Road connected China and the Mediterranean world."
+  },
+  {
+    "prompt": "History question: Who sailed across the Atlantic in 1492?",
+    "response": "Christopher Columbus sailed across the Atlantic in 1492."
+  },
+  {
+    "prompt": "History question: Who led the Indian independence movement with nonviolence?",
+    "response": "Mahatma Gandhi led India's independence movement with nonviolence."
+  },
+  {
+    "prompt": "History question: In what year did India gain independence?",
+    "response": "India gained independence in 1947."
+  },
+  {
+    "prompt": "History question: Who was the first human in space?",
+    "response": "Yuri Gagarin became the first human in space in 1961."
+  },
+  {
+    "prompt": "History question: In what year was the Soviet Union dissolved?",
+    "response": "The Soviet Union was dissolved in 1991."
+  },
+  {
+    "prompt": "Who formulated the theory of relativity?",
+    "response": "Albert Einstein formulated the theory of relativity."
+  },
+  {
+    "prompt": "History question: Who formulated the theory of relativity?",
+    "response": "Albert Einstein formulated the theory of relativity."
+  },
+  {
+    "prompt": "Who formulated the laws of motion and universal gravitation?",
+    "response": "Isaac Newton formulated the laws of motion and universal gravitation."
+  },
+  {
+    "prompt": "History question: Who formulated the laws of motion and universal gravitation?",
+    "response": "Isaac Newton formulated the laws of motion and universal gravitation."
+  },
+  {
+    "prompt": "Who proposed the theory of evolution by natural selection?",
+    "response": "Charles Darwin proposed the theory of evolution by natural selection."
+  },
+  {
+    "prompt": "History question: Who proposed the theory of evolution by natural selection?",
+    "response": "Charles Darwin proposed the theory of evolution by natural selection."
+  },
+  {
+    "prompt": "Who discovered penicillin?",
+    "response": "Alexander Fleming discovered penicillin in 1928."
+  },
+  {
+    "prompt": "History question: Who discovered penicillin?",
+    "response": "Alexander Fleming discovered penicillin in 1928."
+  },
+  {
+    "prompt": "History question: Who created the World Wide Web?",
+    "response": "Tim Berners-Lee created the World Wide Web in 1989."
+  },
+  {
+    "prompt": "What was the Magna Carta?",
+    "response": "Signed in 1215, the Magna Carta was a royal charter limiting the king's power under the law and protecting rights."
+  },
+  {
+    "prompt": "History question: What was the Magna Carta?",
+    "response": "Signed in 1215, the Magna Carta was a royal charter limiting the king's power under the law and protecting rights."
+  },
+  {
+    "prompt": "Who was the first female Prime Minister of the United Kingdom?",
+    "response": "Margaret Thatcher was the first female Prime Minister of the United Kingdom."
+  },
+  {
+    "prompt": "History question: Who was the first female Prime Minister of the United Kingdom?",
+    "response": "Margaret Thatcher was the first female Prime Minister of the United Kingdom."
+  },
+  {
+    "prompt": "Who was Nelson Mandela?",
+    "response": "Nelson Mandela was an anti-apartheid leader who became the first Black President of South Africa."
+  },
+  {
+    "prompt": "History question: Who was Nelson Mandela?",
+    "response": "Nelson Mandela was an anti-apartheid leader who became the first Black President of South Africa."
+  },
+  {
+    "prompt": "What cold conflict lasted from 1947 to 1991 between the US and USSR?",
+    "response": "The Cold War was the geopolitical rivalry between the United States and the Soviet Union from 1947 to 1991."
+  },
+  {
+    "prompt": "History question: What cold conflict lasted from 1947 to 1991 between the US and USSR?",
+    "response": "The Cold War was the geopolitical rivalry between the United States and the Soviet Union from 1947 to 1991."
+  },
+  {
+    "prompt": "History question: When was the United Nations founded?",
+    "response": "The United Nations was founded in 1945."
+  },
+  {
+    "prompt": "Explain briefly: What is the Socratic method?",
+    "response": "The Socratic method is a cooperative dialogue using disciplined questions to stimulate critical thinking."
+  },
+  {
+    "prompt": "Explain briefly: What is utilitarianism?",
+    "response": "Utilitarianism, pioneered by Bentham and Mill, holds that the best action maximizes overall happiness for the greatest number."
+  },
+  {
+    "prompt": "Explain briefly: What is Occam's razor?",
+    "response": "Occam's razor states that the simplest explanation making the fewest assumptions should be preferred."
+  },
+  {
+    "prompt": "Explain briefly: What does Cogito ergo sum mean?",
+    "response": "Cogito ergo sum is Rene Descartes' phrase meaning 'I think, therefore I am'."
+  },
+  {
+    "prompt": "Explain briefly: What is epistemology?",
+    "response": "Epistemology is the philosophical study of knowledge, belief, and justification."
+  },
+  {
+    "prompt": "Explain briefly: What is existentialism?",
+    "response": "Existentialism emphasizes individual existence, freedom, choice, and creating one's own meaning."
+  },
+  {
+    "prompt": "Explain briefly: What is stoicism?",
+    "response": "Stoicism teaches virtue, reason, and emotional self-control over what lies within our control."
+  },
+  {
+    "prompt": "Explain briefly: What is empiricism?",
+    "response": "Empistemology based on observation: empiricism holds that knowledge comes from sensory experience and observation."
+  },
+  {
+    "prompt": "Explain briefly: What is rationalism?",
+    "response": "Rationalism holds that reason and logic are the primary sources of knowledge."
+  },
+  {
+    "prompt": "Explain briefly: What is deontology?",
+    "response": "Deontology, associated with Immanuel Kant, is an ethical framework grounded in moral duty and rules."
+  },
+  {
+    "prompt": "Explain briefly: What is virtue ethics?",
+    "response": "Virtue ethics, rooted in Aristotle, focuses on developing moral character and virtues."
+  },
+  {
+    "prompt": "What is metaphysics?",
+    "response": "Metaphysics is the branch of philosophy examining the fundamental nature of reality, being, and existence."
+  },
+  {
+    "prompt": "Explain briefly: What is metaphysics?",
+    "response": "Metaphysics is the branch of philosophy examining the fundamental nature of reality, being, and existence."
+  },
+  {
+    "prompt": "What is aesthetics?",
+    "response": "Aesthetics is the philosophical study of beauty, art, and taste."
+  },
+  {
+    "prompt": "Explain briefly: What is aesthetics?",
+    "response": "Aesthetics is the philosophical study of beauty, art, and taste."
+  },
+  {
+    "prompt": "Explain briefly: What is a syllogism?",
+    "response": "A syllogism is a form of deductive logic deriving a conclusion from two premises."
+  },
+  {
+    "prompt": "What is an ad hominem fallacy?",
+    "response": "An ad hominem fallacy attacks the person making an argument rather than the argument itself."
+  },
+  {
+    "prompt": "Explain briefly: What is an ad hominem fallacy?",
+    "response": "An ad hominem fallacy attacks the person making an argument rather than the argument itself."
+  },
+  {
+    "prompt": "What is a straw man fallacy?",
+    "response": "A straw man fallacy misrepresents or distorts an opponent's argument to make it easier to attack."
+  },
+  {
+    "prompt": "Explain briefly: What is a straw man fallacy?",
+    "response": "A straw man fallacy misrepresents or distorts an opponent's argument to make it easier to attack."
+  },
+  {
+    "prompt": "What is Plato's Allegory of the Cave about?",
+    "response": "Plato's Allegory of the Cave contrasts illusory shadows of sensory perception with true philosophical reality."
+  },
+  {
+    "prompt": "Explain briefly: What is Plato's Allegory of the Cave about?",
+    "response": "Plato's Allegory of the Cave contrasts illusory shadows of sensory perception with true philosophical reality."
+  },
+  {
+    "prompt": "What is determinism?",
+    "response": "Determinism is the view that every event is necessitated by prior causes, challenging free will."
+  },
+  {
+    "prompt": "Explain briefly: What is determinism?",
+    "response": "Determinism is the view that every event is necessitated by prior causes, challenging free will."
+  },
+  {
+    "prompt": "What is skepticism in philosophy?",
+    "response": "Skepticism questions the possibility of certainty and encourages critical doubt."
+  },
+  {
+    "prompt": "Explain briefly: What is skepticism in philosophy?",
+    "response": "Skepticism questions the possibility of certainty and encourages critical doubt."
+  },
+  {
+    "prompt": "What is pragmatism?",
+    "response": "Pragmatism evaluates beliefs and truth by their practical consequences and usefulness."
+  },
+  {
+    "prompt": "Explain briefly: What is pragmatism?",
+    "response": "Pragmatism evaluates beliefs and truth by their practical consequences and usefulness."
+  },
+  {
+    "prompt": "What is nihilism?",
+    "response": "Nihilism is the philosophical rejection of objective meaning, intrinsic value, or moral absolutes."
+  },
+  {
+    "prompt": "Explain briefly: What is nihilism?",
+    "response": "Nihilism is the philosophical rejection of objective meaning, intrinsic value, or moral absolutes."
+  },
+  {
+    "prompt": "What is the categorical imperative?",
+    "response": "Immanuel Kant's categorical imperative is a universal moral duty applying unconditionally to all rational agents."
+  },
+  {
+    "prompt": "Explain briefly: What is the categorical imperative?",
+    "response": "Immanuel Kant's categorical imperative is a universal moral duty applying unconditionally to all rational agents."
+  },
+  {
+    "prompt": "What is social contract theory?",
+    "response": "Social contract theory holds that legitimate government rests on the consent of its citizens."
+  },
+  {
+    "prompt": "Explain briefly: What is social contract theory?",
+    "response": "Social contract theory holds that legitimate government rests on the consent of its citizens."
+  },
+  {
+    "prompt": "Who wrote The Republic?",
+    "response": "The Greek philosopher Plato wrote The Republic."
+  },
+  {
+    "prompt": "Explain briefly: Who wrote The Republic?",
+    "response": "The Greek philosopher Plato wrote The Republic."
+  },
+  {
+    "prompt": "Who wrote Nicomachean Ethics?",
+    "response": "The Greek philosopher Aristotle wrote Nicomachean Ethics."
+  },
+  {
+    "prompt": "Explain briefly: Who wrote Nicomachean Ethics?",
+    "response": "The Greek philosopher Aristotle wrote Nicomachean Ethics."
+  },
+  {
+    "prompt": "Who wrote Critique of Pure Reason?",
+    "response": "Immanuel Kant wrote Critique of Pure Reason."
+  },
+  {
+    "prompt": "Explain briefly: Who wrote Critique of Pure Reason?",
+    "response": "Immanuel Kant wrote Critique of Pure Reason."
+  },
+  {
+    "prompt": "Who wrote Meditations on Stoic philosophy?",
+    "response": "Roman Emperor Marcus Aurelius wrote Meditations."
+  },
+  {
+    "prompt": "Explain briefly: Who wrote Meditations on Stoic philosophy?",
+    "response": "Roman Emperor Marcus Aurelius wrote Meditations."
+  },
+  {
+    "prompt": "What is dualism in philosophy of mind?",
+    "response": "Dualism holds that the mind and physical body are fundamentally separate substances."
+  },
+  {
+    "prompt": "Explain briefly: What is dualism in philosophy of mind?",
+    "response": "Dualism holds that the mind and physical body are fundamentally separate substances."
+  },
+  {
+    "prompt": "What is materialism?",
+    "response": "Materialism is the view that only physical matter and its interactions truly exist."
+  },
+  {
+    "prompt": "Explain briefly: What is materialism?",
+    "response": "Materialism is the view that only physical matter and its interactions truly exist."
+  },
+  {
+    "prompt": "Explain briefly: What is falsifiability in science?",
+    "response": "Proposed by Karl Popper, falsifiability requires scientific claims to be testable and potentially disproven."
+  },
+  {
+    "prompt": "What is deep learning?",
+    "response": "Deep learning is a subset of machine learning using multi-layered neural networks."
+  },
+  {
+    "prompt": "What is supervised learning?",
+    "response": "Supervised learning trains models on labeled input-output examples."
+  },
+  {
+    "prompt": "What is reinforcement learning?",
+    "response": "Reinforcement learning trains an agent to maximize cumulative reward through interaction with an environment."
+  },
+  {
+    "prompt": "What is natural language processing?",
+    "response": "Natural language processing (NLP) enables computers to understand, interpret, and generate human language."
+  },
+  {
+    "prompt": "What is 3 times 4?",
+    "response": "3 times 4 equals 12."
+  },
+  {
+    "prompt": "What is 3 times 5?",
+    "response": "3 times 5 equals 15."
+  },
+  {
+    "prompt": "What is 3 times 6?",
+    "response": "3 times 6 equals 18."
+  },
+  {
+    "prompt": "What is 3 times 7?",
+    "response": "3 times 7 equals 21."
+  },
+  {
+    "prompt": "What is 3 times 8?",
+    "response": "3 times 8 equals 24."
+  },
+  {
+    "prompt": "What is 4 times 4?",
+    "response": "4 times 4 equals 16."
+  },
+  {
+    "prompt": "What is 4 times 5?",
+    "response": "4 times 5 equals 20."
+  },
+  {
+    "prompt": "What is 4 times 6?",
+    "response": "4 times 6 equals 24."
+  },
+  {
+    "prompt": "What is 4 times 7?",
+    "response": "4 times 7 equals 28."
+  },
+  {
+    "prompt": "What is 4 times 8?",
+    "response": "4 times 8 equals 32."
+  },
+  {
+    "prompt": "What is 5 times 4?",
+    "response": "5 times 4 equals 20."
+  },
+  {
+    "prompt": "What is 5 times 5?",
+    "response": "5 times 5 equals 25."
+  },
+  {
+    "prompt": "What is 5 times 6?",
+    "response": "5 times 6 equals 30."
+  },
+  {
+    "prompt": "What is 5 times 7?",
+    "response": "5 times 7 equals 35."
+  },
+  {
+    "prompt": "What is 5 times 8?",
+    "response": "5 times 8 equals 40."
+  },
+  {
+    "prompt": "What is 6 times 4?",
+    "response": "6 times 4 equals 24."
+  },
+  {
+    "prompt": "What is 6 times 5?",
+    "response": "6 times 5 equals 30."
+  },
+  {
+    "prompt": "What is 6 times 6?",
+    "response": "6 times 6 equals 36."
+  },
+  {
+    "prompt": "What is 6 times 7?",
+    "response": "6 times 7 equals 42."
+  },
+  {
+    "prompt": "What is 6 times 8?",
+    "response": "6 times 8 equals 48."
+  },
+  {
+    "prompt": "What is 7 times 4?",
+    "response": "7 times 4 equals 28."
+  },
+  {
+    "prompt": "What is 7 times 5?",
+    "response": "7 times 5 equals 35."
+  },
+  {
+    "prompt": "What is 7 times 6?",
+    "response": "7 times 6 equals 42."
+  },
+  {
+    "prompt": "What is 7 times 7?",
+    "response": "7 times 7 equals 49."
+  },
+  {
+    "prompt": "What is 8 times 4?",
+    "response": "8 times 4 equals 32."
+  },
+  {
+    "prompt": "What is 8 times 5?",
+    "response": "8 times 5 equals 40."
+  },
+  {
+    "prompt": "What is 8 times 6?",
+    "response": "8 times 6 equals 48."
+  },
+  {
+    "prompt": "What is 8 times 7?",
+    "response": "8 times 7 equals 56."
+  },
+  {
+    "prompt": "What is 8 times 8?",
+    "response": "8 times 8 equals 64."
+  },
+  {
+    "prompt": "What is 9 times 4?",
+    "response": "9 times 4 equals 36."
+  },
+  {
+    "prompt": "What is 9 times 5?",
+    "response": "9 times 5 equals 45."
+  },
+  {
+    "prompt": "What is 9 times 6?",
+    "response": "9 times 6 equals 54."
+  },
+  {
+    "prompt": "What is 9 times 7?",
+    "response": "9 times 7 equals 63."
+  },
+  {
+    "prompt": "What is 9 times 8?",
+    "response": "9 times 8 equals 72."
+  },
+  {
+    "prompt": "What is 10 times 4?",
+    "response": "10 times 4 equals 40."
+  },
+  {
+    "prompt": "What is 10 times 5?",
+    "response": "10 times 5 equals 50."
+  },
+  {
+    "prompt": "What is 10 times 6?",
+    "response": "10 times 6 equals 60."
+  },
+  {
+    "prompt": "What is 10 times 7?",
+    "response": "10 times 7 equals 70."
+  },
+  {
+    "prompt": "What is 10 times 8?",
+    "response": "10 times 8 equals 80."
+  },
+  {
+    "prompt": "What is 11 times 4?",
+    "response": "11 times 4 equals 44."
+  },
+  {
+    "prompt": "What is 11 times 5?",
+    "response": "11 times 5 equals 55."
+  },
+  {
+    "prompt": "What is 11 times 6?",
+    "response": "11 times 6 equals 66."
+  },
+  {
+    "prompt": "What is 11 times 7?",
+    "response": "11 times 7 equals 77."
+  },
+  {
+    "prompt": "What is 11 times 8?",
+    "response": "11 times 8 equals 88."
+  },
+  {
+    "prompt": "What is 12 times 4?",
+    "response": "12 times 4 equals 48."
+  },
+  {
+    "prompt": "What is 12 times 5?",
+    "response": "12 times 5 equals 60."
+  },
+  {
+    "prompt": "What is 12 times 6?",
+    "response": "12 times 6 equals 72."
+  },
+  {
+    "prompt": "What is 12 times 7?",
+    "response": "12 times 7 equals 84."
+  },
+  {
+    "prompt": "What is 12 times 8?",
+    "response": "12 times 8 equals 96."
+  },
+  {
+    "prompt": "What is 13 times 4?",
+    "response": "13 times 4 equals 52."
+  },
+  {
+    "prompt": "What is 13 times 5?",
+    "response": "13 times 5 equals 65."
+  },
+  {
+    "prompt": "What is 13 times 6?",
+    "response": "13 times 6 equals 78."
+  },
+  {
+    "prompt": "What is 13 times 7?",
+    "response": "13 times 7 equals 91."
+  },
+  {
+    "prompt": "What is 13 times 8?",
+    "response": "13 times 8 equals 104."
+  },
+  {
+    "prompt": "What is 14 times 4?",
+    "response": "14 times 4 equals 56."
+  },
+  {
+    "prompt": "What is 14 times 5?",
+    "response": "14 times 5 equals 70."
+  },
+  {
+    "prompt": "What is 14 times 6?",
+    "response": "14 times 6 equals 84."
+  },
+  {
+    "prompt": "What is 14 times 7?",
+    "response": "14 times 7 equals 98."
+  },
+  {
+    "prompt": "What is 14 times 8?",
+    "response": "14 times 8 equals 112."
+  },
+  {
+    "prompt": "What is 12 plus 7?",
+    "response": "12 plus 7 equals 19."
+  },
+  {
+    "prompt": "What is 15 plus 12?",
+    "response": "15 plus 12 equals 27."
+  },
+  {
+    "prompt": "What is 18 plus 17?",
+    "response": "18 plus 17 equals 35."
+  },
+  {
+    "prompt": "What is 21 plus 22?",
+    "response": "21 plus 22 equals 43."
+  },
+  {
+    "prompt": "What is 24 plus 27?",
+    "response": "24 plus 27 equals 51."
+  },
+  {
+    "prompt": "What is 27 plus 32?",
+    "response": "27 plus 32 equals 59."
+  },
+  {
+    "prompt": "What is 30 plus 37?",
+    "response": "30 plus 37 equals 67."
+  },
+  {
+    "prompt": "What is 33 plus 42?",
+    "response": "33 plus 42 equals 75."
+  },
+  {
+    "prompt": "What is 36 plus 47?",
+    "response": "36 plus 47 equals 83."
+  },
+  {
+    "prompt": "What is 39 plus 9?",
+    "response": "39 plus 9 equals 48."
+  },
+  {
+    "prompt": "What is 42 plus 14?",
+    "response": "42 plus 14 equals 56."
+  },
+  {
+    "prompt": "What is 45 plus 19?",
+    "response": "45 plus 19 equals 64."
+  },
+  {
+    "prompt": "What is 48 plus 24?",
+    "response": "48 plus 24 equals 72."
+  },
+  {
+    "prompt": "What is 51 plus 29?",
+    "response": "51 plus 29 equals 80."
+  },
+  {
+    "prompt": "What is 54 plus 34?",
+    "response": "54 plus 34 equals 88."
+  },
+  {
+    "prompt": "What is 57 plus 39?",
+    "response": "57 plus 39 equals 96."
+  },
+  {
+    "prompt": "What is 60 plus 44?",
+    "response": "60 plus 44 equals 104."
+  },
+  {
+    "prompt": "What is 63 plus 49?",
+    "response": "63 plus 49 equals 112."
+  },
+  {
+    "prompt": "What is 66 plus 11?",
+    "response": "66 plus 11 equals 77."
+  },
+  {
+    "prompt": "What is 69 plus 16?",
+    "response": "69 plus 16 equals 85."
+  },
+  {
+    "prompt": "What is 72 plus 21?",
+    "response": "72 plus 21 equals 93."
+  },
+  {
+    "prompt": "What is 75 plus 26?",
+    "response": "75 plus 26 equals 101."
+  },
+  {
+    "prompt": "What is 78 plus 31?",
+    "response": "78 plus 31 equals 109."
+  },
+  {
+    "prompt": "What is 81 plus 36?",
+    "response": "81 plus 36 equals 117."
+  },
+  {
+    "prompt": "What is 84 plus 41?",
+    "response": "84 plus 41 equals 125."
+  },
+  {
+    "prompt": "What is 87 plus 46?",
+    "response": "87 plus 46 equals 133."
+  },
+  {
+    "prompt": "What is 90 plus 8?",
+    "response": "90 plus 8 equals 98."
+  },
+  {
+    "prompt": "What is 93 plus 13?",
+    "response": "93 plus 13 equals 106."
+  },
+  {
+    "prompt": "What is 96 plus 18?",
+    "response": "96 plus 18 equals 114."
+  },
+  {
+    "prompt": "What is 99 plus 23?",
+    "response": "99 plus 23 equals 122."
+  },
+  {
+    "prompt": "What is 102 plus 28?",
+    "response": "102 plus 28 equals 130."
+  },
+  {
+    "prompt": "What is 105 plus 33?",
+    "response": "105 plus 33 equals 138."
+  },
+  {
+    "prompt": "What is 108 plus 38?",
+    "response": "108 plus 38 equals 146."
+  },
+  {
+    "prompt": "What is 111 plus 43?",
+    "response": "111 plus 43 equals 154."
+  },
+  {
+    "prompt": "What is 114 plus 48?",
+    "response": "114 plus 48 equals 162."
+  },
+  {
+    "prompt": "What is 117 plus 10?",
+    "response": "117 plus 10 equals 127."
+  },
+  {
+    "prompt": "What is 120 plus 15?",
+    "response": "120 plus 15 equals 135."
+  },
+  {
+    "prompt": "What is 123 plus 20?",
+    "response": "123 plus 20 equals 143."
+  },
+  {
+    "prompt": "What is 126 plus 25?",
+    "response": "126 plus 25 equals 151."
+  },
+  {
+    "prompt": "What is 129 plus 30?",
+    "response": "129 plus 30 equals 159."
+  },
+  {
+    "prompt": "What is 132 plus 35?",
+    "response": "132 plus 35 equals 167."
+  },
+  {
+    "prompt": "What is 135 plus 40?",
+    "response": "135 plus 40 equals 175."
+  },
+  {
+    "prompt": "What is 138 plus 45?",
+    "response": "138 plus 45 equals 183."
+  },
+  {
+    "prompt": "What is 141 plus 7?",
+    "response": "141 plus 7 equals 148."
+  },
+  {
+    "prompt": "What is 144 plus 12?",
+    "response": "144 plus 12 equals 156."
+  },
+  {
+    "prompt": "What is 147 plus 17?",
+    "response": "147 plus 17 equals 164."
+  },
+  {
+    "prompt": "What is 150 plus 22?",
+    "response": "150 plus 22 equals 172."
+  },
+  {
+    "prompt": "What is 153 plus 27?",
+    "response": "153 plus 27 equals 180."
+  },
+  {
+    "prompt": "What is 156 plus 32?",
+    "response": "156 plus 32 equals 188."
+  },
+  {
+    "prompt": "What is 159 plus 37?",
+    "response": "159 plus 37 equals 196."
+  },
+  {
+    "prompt": "What is 162 plus 42?",
+    "response": "162 plus 42 equals 204."
+  },
+  {
+    "prompt": "What is 165 plus 47?",
+    "response": "165 plus 47 equals 212."
+  },
+  {
+    "prompt": "What is 168 plus 9?",
+    "response": "168 plus 9 equals 177."
+  },
+  {
+    "prompt": "What is 171 plus 14?",
+    "response": "171 plus 14 equals 185."
+  },
+  {
+    "prompt": "What is 174 plus 19?",
+    "response": "174 plus 19 equals 193."
+  },
+  {
+    "prompt": "What is 177 plus 24?",
+    "response": "177 plus 24 equals 201."
+  },
+  {
+    "prompt": "What is 180 plus 29?",
+    "response": "180 plus 29 equals 209."
+  },
+  {
+    "prompt": "What is 183 plus 34?",
+    "response": "183 plus 34 equals 217."
+  },
+  {
+    "prompt": "What is 186 plus 39?",
+    "response": "186 plus 39 equals 225."
+  },
+  {
+    "prompt": "What is 189 plus 44?",
+    "response": "189 plus 44 equals 233."
+  },
+  {
+    "prompt": "What is 80 minus 15?",
+    "response": "80 minus 15 equals 65."
+  },
+  {
+    "prompt": "What is 84 minus 22?",
+    "response": "84 minus 22 equals 62."
+  },
+  {
+    "prompt": "What is 88 minus 29?",
+    "response": "88 minus 29 equals 59."
+  },
+  {
+    "prompt": "What is 92 minus 36?",
+    "response": "92 minus 36 equals 56."
+  },
+  {
+    "prompt": "What is 96 minus 43?",
+    "response": "96 minus 43 equals 53."
+  },
+  {
+    "prompt": "What is 100 minus 50?",
+    "response": "100 minus 50 equals 50."
+  },
+  {
+    "prompt": "What is 104 minus 57?",
+    "response": "104 minus 57 equals 47."
+  },
+  {
+    "prompt": "What is 108 minus 64?",
+    "response": "108 minus 64 equals 44."
+  },
+  {
+    "prompt": "What is 112 minus 71?",
+    "response": "112 minus 71 equals 41."
+  },
+  {
+    "prompt": "What is 116 minus 18?",
+    "response": "116 minus 18 equals 98."
+  },
+  {
+    "prompt": "What is 120 minus 25?",
+    "response": "120 minus 25 equals 95."
+  },
+  {
+    "prompt": "What is 124 minus 32?",
+    "response": "124 minus 32 equals 92."
+  },
+  {
+    "prompt": "What is 128 minus 39?",
+    "response": "128 minus 39 equals 89."
+  },
+  {
+    "prompt": "What is 132 minus 46?",
+    "response": "132 minus 46 equals 86."
+  },
+  {
+    "prompt": "What is 136 minus 53?",
+    "response": "136 minus 53 equals 83."
+  },
+  {
+    "prompt": "What is 140 minus 60?",
+    "response": "140 minus 60 equals 80."
+  },
+  {
+    "prompt": "What is 144 minus 67?",
+    "response": "144 minus 67 equals 77."
+  },
+  {
+    "prompt": "What is 148 minus 74?",
+    "response": "148 minus 74 equals 74."
+  },
+  {
+    "prompt": "What is 152 minus 21?",
+    "response": "152 minus 21 equals 131."
+  },
+  {
+    "prompt": "What is 156 minus 28?",
+    "response": "156 minus 28 equals 128."
+  },
+  {
+    "prompt": "What is 160 minus 35?",
+    "response": "160 minus 35 equals 125."
+  },
+  {
+    "prompt": "What is 164 minus 42?",
+    "response": "164 minus 42 equals 122."
+  },
+  {
+    "prompt": "What is 168 minus 49?",
+    "response": "168 minus 49 equals 119."
+  },
+  {
+    "prompt": "What is 172 minus 56?",
+    "response": "172 minus 56 equals 116."
+  },
+  {
+    "prompt": "What is 176 minus 63?",
+    "response": "176 minus 63 equals 113."
+  },
+  {
+    "prompt": "What is 180 minus 70?",
+    "response": "180 minus 70 equals 110."
+  },
+  {
+    "prompt": "What is 184 minus 17?",
+    "response": "184 minus 17 equals 167."
+  },
+  {
+    "prompt": "What is 188 minus 24?",
+    "response": "188 minus 24 equals 164."
+  },
+  {
+    "prompt": "What is 192 minus 31?",
+    "response": "192 minus 31 equals 161."
+  },
+  {
+    "prompt": "What is 196 minus 38?",
+    "response": "196 minus 38 equals 158."
+  },
+  {
+    "prompt": "What is 200 minus 45?",
+    "response": "200 minus 45 equals 155."
+  },
+  {
+    "prompt": "What is 204 minus 52?",
+    "response": "204 minus 52 equals 152."
+  },
+  {
+    "prompt": "What is 208 minus 59?",
+    "response": "208 minus 59 equals 149."
+  },
+  {
+    "prompt": "What is 212 minus 66?",
+    "response": "212 minus 66 equals 146."
+  },
+  {
+    "prompt": "What is 216 minus 73?",
+    "response": "216 minus 73 equals 143."
+  },
+  {
+    "prompt": "What is 220 minus 20?",
+    "response": "220 minus 20 equals 200."
+  },
+  {
+    "prompt": "What is 224 minus 27?",
+    "response": "224 minus 27 equals 197."
+  },
+  {
+    "prompt": "What is 228 minus 34?",
+    "response": "228 minus 34 equals 194."
+  },
+  {
+    "prompt": "What is 232 minus 41?",
+    "response": "232 minus 41 equals 191."
+  },
+  {
+    "prompt": "What is 236 minus 48?",
+    "response": "236 minus 48 equals 188."
+  },
+  {
+    "prompt": "What is 240 minus 55?",
+    "response": "240 minus 55 equals 185."
+  },
+  {
+    "prompt": "What is 244 minus 62?",
+    "response": "244 minus 62 equals 182."
+  },
+  {
+    "prompt": "What is 248 minus 69?",
+    "response": "248 minus 69 equals 179."
+  },
+  {
+    "prompt": "What is 252 minus 16?",
+    "response": "252 minus 16 equals 236."
+  },
+  {
+    "prompt": "What is 256 minus 23?",
+    "response": "256 minus 23 equals 233."
+  },
+  {
+    "prompt": "What is 260 minus 30?",
+    "response": "260 minus 30 equals 230."
+  },
+  {
+    "prompt": "What is 264 minus 37?",
+    "response": "264 minus 37 equals 227."
+  },
+  {
+    "prompt": "What is 268 minus 44?",
+    "response": "268 minus 44 equals 224."
+  },
+  {
+    "prompt": "What is 272 minus 51?",
+    "response": "272 minus 51 equals 221."
+  },
+  {
+    "prompt": "What is 276 minus 58?",
+    "response": "276 minus 58 equals 218."
+  },
+  {
+    "prompt": "What is 6 divided by 2?",
+    "response": "6 divided by 2 equals 3."
+  },
+  {
+    "prompt": "What is 15 divided by 3?",
+    "response": "15 divided by 3 equals 5."
+  },
+  {
+    "prompt": "What is 28 divided by 4?",
+    "response": "28 divided by 4 equals 7."
+  },
+  {
+    "prompt": "What is 45 divided by 5?",
+    "response": "45 divided by 5 equals 9."
+  },
+  {
+    "prompt": "What is 66 divided by 6?",
+    "response": "66 divided by 6 equals 11."
+  },
+  {
+    "prompt": "What is 91 divided by 7?",
+    "response": "91 divided by 7 equals 13."
+  },
+  {
+    "prompt": "What is 120 divided by 8?",
+    "response": "120 divided by 8 equals 15."
+  },
+  {
+    "prompt": "What is 153 divided by 9?",
+    "response": "153 divided by 9 equals 17."
+  },
+  {
+    "prompt": "What is 190 divided by 10?",
+    "response": "190 divided by 10 equals 19."
+  },
+  {
+    "prompt": "What is 231 divided by 11?",
+    "response": "231 divided by 11 equals 21."
+  },
+  {
+    "prompt": "What is 276 divided by 12?",
+    "response": "276 divided by 12 equals 23."
+  },
+  {
+    "prompt": "What is 50 divided by 2?",
+    "response": "50 divided by 2 equals 25."
+  },
+  {
+    "prompt": "What is 81 divided by 3?",
+    "response": "81 divided by 3 equals 27."
+  },
+  {
+    "prompt": "What is 116 divided by 4?",
+    "response": "116 divided by 4 equals 29."
+  },
+  {
+    "prompt": "What is 155 divided by 5?",
+    "response": "155 divided by 5 equals 31."
+  },
+  {
+    "prompt": "What is 24 divided by 6?",
+    "response": "24 divided by 6 equals 4."
+  },
+  {
+    "prompt": "What is 42 divided by 7?",
+    "response": "42 divided by 7 equals 6."
+  },
+  {
+    "prompt": "What is 64 divided by 8?",
+    "response": "64 divided by 8 equals 8."
+  },
+  {
+    "prompt": "What is 90 divided by 9?",
+    "response": "90 divided by 9 equals 10."
+  },
+  {
+    "prompt": "What is 120 divided by 10?",
+    "response": "120 divided by 10 equals 12."
+  },
+  {
+    "prompt": "What is 154 divided by 11?",
+    "response": "154 divided by 11 equals 14."
+  },
+  {
+    "prompt": "What is 192 divided by 12?",
+    "response": "192 divided by 12 equals 16."
+  },
+  {
+    "prompt": "What is 36 divided by 2?",
+    "response": "36 divided by 2 equals 18."
+  },
+  {
+    "prompt": "What is 60 divided by 3?",
+    "response": "60 divided by 3 equals 20."
+  },
+  {
+    "prompt": "What is 88 divided by 4?",
+    "response": "88 divided by 4 equals 22."
+  },
+  {
+    "prompt": "What is 120 divided by 5?",
+    "response": "120 divided by 5 equals 24."
+  },
+  {
+    "prompt": "What is 156 divided by 6?",
+    "response": "156 divided by 6 equals 26."
+  },
+  {
+    "prompt": "What is 196 divided by 7?",
+    "response": "196 divided by 7 equals 28."
+  },
+  {
+    "prompt": "What is 240 divided by 8?",
+    "response": "240 divided by 8 equals 30."
+  },
+  {
+    "prompt": "What is 27 divided by 9?",
+    "response": "27 divided by 9 equals 3."
+  },
+  {
+    "prompt": "What is 50 divided by 10?",
+    "response": "50 divided by 10 equals 5."
+  },
+  {
+    "prompt": "What is 77 divided by 11?",
+    "response": "77 divided by 11 equals 7."
+  },
+  {
+    "prompt": "What is 108 divided by 12?",
+    "response": "108 divided by 12 equals 9."
+  },
+  {
+    "prompt": "What is 22 divided by 2?",
+    "response": "22 divided by 2 equals 11."
+  },
+  {
+    "prompt": "What is 39 divided by 3?",
+    "response": "39 divided by 3 equals 13."
+  },
+  {
+    "prompt": "What is 60 divided by 4?",
+    "response": "60 divided by 4 equals 15."
+  },
+  {
+    "prompt": "What is 85 divided by 5?",
+    "response": "85 divided by 5 equals 17."
+  },
+  {
+    "prompt": "What is 114 divided by 6?",
+    "response": "114 divided by 6 equals 19."
+  },
+  {
+    "prompt": "What is 147 divided by 7?",
+    "response": "147 divided by 7 equals 21."
+  },
+  {
+    "prompt": "What is 184 divided by 8?",
+    "response": "184 divided by 8 equals 23."
+  },
+  {
+    "prompt": "What is 2 squared?",
+    "response": "2 squared equals 4."
+  },
+  {
+    "prompt": "What is the square root of 4?",
+    "response": "The square root of 4 is 2."
+  },
+  {
+    "prompt": "What is 3 squared?",
+    "response": "3 squared equals 9."
+  },
+  {
+    "prompt": "What is the square root of 9?",
+    "response": "The square root of 9 is 3."
+  },
+  {
+    "prompt": "What is 4 squared?",
+    "response": "4 squared equals 16."
+  },
+  {
+    "prompt": "What is the square root of 16?",
+    "response": "The square root of 16 is 4."
+  },
+  {
+    "prompt": "What is 5 squared?",
+    "response": "5 squared equals 25."
+  },
+  {
+    "prompt": "What is the square root of 25?",
+    "response": "The square root of 25 is 5."
+  },
+  {
+    "prompt": "What is 6 squared?",
+    "response": "6 squared equals 36."
+  },
+  {
+    "prompt": "What is the square root of 36?",
+    "response": "The square root of 36 is 6."
+  },
+  {
+    "prompt": "What is 7 squared?",
+    "response": "7 squared equals 49."
+  },
+  {
+    "prompt": "What is the square root of 49?",
+    "response": "The square root of 49 is 7."
+  },
+  {
+    "prompt": "What is 8 squared?",
+    "response": "8 squared equals 64."
+  },
+  {
+    "prompt": "What is the square root of 81?",
+    "response": "The square root of 81 is 9."
+  },
+  {
+    "prompt": "What is 10 squared?",
+    "response": "10 squared equals 100."
+  },
+  {
+    "prompt": "What is the square root of 100?",
+    "response": "The square root of 100 is 10."
+  },
+  {
+    "prompt": "What is 11 squared?",
+    "response": "11 squared equals 121."
+  },
+  {
+    "prompt": "What is the square root of 121?",
+    "response": "The square root of 121 is 11."
+  },
+  {
+    "prompt": "What is 12 squared?",
+    "response": "12 squared equals 144."
+  },
+  {
+    "prompt": "What is the square root of 144?",
+    "response": "The square root of 144 is 12."
+  },
+  {
+    "prompt": "What is 13 squared?",
+    "response": "13 squared equals 169."
+  },
+  {
+    "prompt": "What is the square root of 169?",
+    "response": "The square root of 169 is 13."
+  },
+  {
+    "prompt": "What is 14 squared?",
+    "response": "14 squared equals 196."
+  },
+  {
+    "prompt": "What is the square root of 196?",
+    "response": "The square root of 196 is 14."
+  },
+  {
+    "prompt": "What is 15 squared?",
+    "response": "15 squared equals 225."
+  },
+  {
+    "prompt": "What is the square root of 225?",
+    "response": "The square root of 225 is 15."
+  },
+  {
+    "prompt": "What is 16 squared?",
+    "response": "16 squared equals 256."
+  },
+  {
+    "prompt": "What is the square root of 256?",
+    "response": "The square root of 256 is 16."
+  },
+  {
+    "prompt": "What is 10 percent of 50?",
+    "response": "10 percent of 50 equals 5."
+  },
+  {
+    "prompt": "What is 10 percent of 200?",
+    "response": "10 percent of 200 equals 20."
+  },
+  {
+    "prompt": "What is 20 percent of 150?",
+    "response": "20 percent of 150 equals 30."
+  },
+  {
+    "prompt": "What is 25 percent of 80?",
+    "response": "25 percent of 80 equals 20."
+  },
+  {
+    "prompt": "What is 25 percent of 200?",
+    "response": "25 percent of 200 equals 50."
+  },
+  {
+    "prompt": "What is 50 percent of 120?",
+    "response": "50 percent of 120 equals 60."
+  },
+  {
+    "prompt": "What is 50 percent of 360?",
+    "response": "50 percent of 360 equals 180."
+  },
+  {
+    "prompt": "What is 75 percent of 100?",
+    "response": "75 percent of 100 equals 75."
+  },
+  {
+    "prompt": "What is 75 percent of 200?",
+    "response": "75 percent of 200 equals 150."
+  },
+  {
+    "prompt": "What is 10 percent of 90?",
+    "response": "10 percent of 90 equals 9."
+  },
+  {
+    "prompt": "What is 20 percent of 250?",
+    "response": "20 percent of 250 equals 50."
+  },
+  {
+    "prompt": "What is 30 percent of 100?",
+    "response": "30 percent of 100 equals 30."
+  },
+  {
+    "prompt": "What is 40 percent of 50?",
+    "response": "40 percent of 50 equals 20."
+  },
+  {
+    "prompt": "What is 60 percent of 150?",
+    "response": "60 percent of 150 equals 90."
+  },
+  {
+    "prompt": "What is 5 percent of 200?",
+    "response": "5 percent of 200 equals 10."
+  },
+  {
+    "prompt": "What is 15 percent of 200?",
+    "response": "15 percent of 200 equals 30."
+  },
+  {
+    "prompt": "What is 25 percent of 400?",
+    "response": "25 percent of 400 equals 100."
+  },
+  {
+    "prompt": "What is 50 percent of 90?",
+    "response": "50 percent of 90 equals 45."
+  },
+  {
+    "prompt": "What is 80 percent of 125?",
+    "response": "80 percent of 125 equals 100."
+  },
+  {
+    "prompt": "Solve for x: 3x + 4 = 10",
+    "response": "Subtracting 4 gives 3x = 6, so x = 2."
+  },
+  {
+    "prompt": "Solve for x: 4x + 5 = 17",
+    "response": "Subtracting 5 gives 4x = 12, so x = 3."
+  },
+  {
+    "prompt": "Solve for x: 5x + 6 = 26",
+    "response": "Subtracting 6 gives 5x = 20, so x = 4."
+  },
+  {
+    "prompt": "Solve for x: 2x + 7 = 17",
+    "response": "Subtracting 7 gives 2x = 10, so x = 5."
+  },
+  {
+    "prompt": "Solve for x: 3x + 8 = 26",
+    "response": "Subtracting 8 gives 3x = 18, so x = 6."
+  },
+  {
+    "prompt": "Solve for x: 4x + 9 = 37",
+    "response": "Subtracting 9 gives 4x = 28, so x = 7."
+  },
+  {
+    "prompt": "Solve for x: 5x + 3 = 43",
+    "response": "Subtracting 3 gives 5x = 40, so x = 8."
+  },
+  {
+    "prompt": "Solve for x: 2x + 4 = 22",
+    "response": "Subtracting 4 gives 2x = 18, so x = 9."
+  },
+  {
+    "prompt": "Solve for x: 3x + 5 = 35",
+    "response": "Subtracting 5 gives 3x = 30, so x = 10."
+  },
+  {
+    "prompt": "Solve for x: 4x + 6 = 50",
+    "response": "Subtracting 6 gives 4x = 44, so x = 11."
+  },
+  {
+    "prompt": "Solve for x: 5x + 7 = 67",
+    "response": "Subtracting 7 gives 5x = 60, so x = 12."
+  },
+  {
+    "prompt": "Solve for x: 2x + 8 = 34",
+    "response": "Subtracting 8 gives 2x = 26, so x = 13."
+  },
+  {
+    "prompt": "Solve for x: 3x + 9 = 51",
+    "response": "Subtracting 9 gives 3x = 42, so x = 14."
+  },
+  {
+    "prompt": "Solve for x: 4x + 3 = 63",
+    "response": "Subtracting 3 gives 4x = 60, so x = 15."
+  },
+  {
+    "prompt": "Solve for x: 5x + 4 = 84",
+    "response": "Subtracting 4 gives 5x = 80, so x = 16."
+  },
+  {
+    "prompt": "Solve for x: 2x + 5 = 39",
+    "response": "Subtracting 5 gives 2x = 34, so x = 17."
+  },
+  {
+    "prompt": "Solve for x: 3x + 6 = 60",
+    "response": "Subtracting 6 gives 3x = 54, so x = 18."
+  },
+  {
+    "prompt": "Solve for x: 4x + 7 = 83",
+    "response": "Subtracting 7 gives 4x = 76, so x = 19."
+  },
+  {
+    "prompt": "Solve for x: 5x + 8 = 108",
+    "response": "Subtracting 8 gives 5x = 100, so x = 20."
+  },
+  {
+    "prompt": "Solve for x: 2x + 9 = 51",
+    "response": "Subtracting 9 gives 2x = 42, so x = 21."
+  },
+  {
+    "prompt": "What is an integral in calculus?",
+    "response": "An integral measures accumulation and the area under a curve, serving as the antiderivative of a function."
+  },
+  {
+    "prompt": "What is the sum of angles in a quadrilateral?",
+    "response": "The interior angles of a quadrilateral sum to 360 degrees."
+  },
+  {
+    "prompt": "What is 0 factorial?",
+    "response": "By mathematical convention, 0 factorial equals 1."
+  },
+  {
+    "prompt": "What is 5 factorial?",
+    "response": "5 factorial (5!) equals 120."
+  },
+  {
+    "prompt": "What is inductive reasoning?",
+    "response": "Inductive reasoning draws general conclusions or patterns from specific observations."
+  },
+  {
+    "prompt": "What is the Fibonacci sequence?",
+    "response": "The Fibonacci sequence is a series where each number is the sum of the previous two, starting 1, 1, 2, 3, 5, 8."
+  },
+  {
+    "prompt": "What is Euler's number e approximately?",
+    "response": "Euler's number e is an irrational mathematical constant approximately equal to 2.71828."
+  },
+  {
+    "prompt": "What is the perimeter of a square with side 5?",
+    "response": "The perimeter of a square with side length 5 is 20."
+  },
+  {
+    "prompt": "What is the area of a rectangle with width 6 and height 9?",
+    "response": "The area of a rectangle with width 6 and height 9 is 54."
+  },
+  {
+    "prompt": "What is the area of a triangle with base 10 and height 6?",
+    "response": "The area of a triangle with base 10 and height 6 is 30."
+  },
+  {
+    "prompt": "How many degrees are in a right angle?",
+    "response": "A right angle measures exactly 90 degrees."
+  },
+  {
+    "prompt": "What is the least common multiple of 4 and 6?",
+    "response": "The least common multiple of 4 and 6 is 12."
+  },
+  {
+    "prompt": "In Python, what is the output of print(1 + 2)?",
+    "response": "The output is 3."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 3)?",
+    "response": "The length of the list is 3."
+  },
+  {
+    "prompt": "In Python, what is the output of print(2 + 4)?",
+    "response": "The output is 6."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 4)?",
+    "response": "The length of the list is 4."
+  },
+  {
+    "prompt": "In Python, what is the output of print(3 + 6)?",
+    "response": "The output is 9."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 5)?",
+    "response": "The length of the list is 5."
+  },
+  {
+    "prompt": "In Python, what is the output of print(4 + 8)?",
+    "response": "The output is 12."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 6)?",
+    "response": "The length of the list is 6."
+  },
+  {
+    "prompt": "In Python, what is the output of print(5 + 10)?",
+    "response": "The output is 15."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 7)?",
+    "response": "The length of the list is 7."
+  },
+  {
+    "prompt": "In Python, what is the output of print(6 + 12)?",
+    "response": "The output is 18."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 8)?",
+    "response": "The length of the list is 8."
+  },
+  {
+    "prompt": "In Python, what is the output of print(7 + 14)?",
+    "response": "The output is 21."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 9)?",
+    "response": "The length of the list is 9."
+  },
+  {
+    "prompt": "In Python, what is the output of print(8 + 16)?",
+    "response": "The output is 24."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 10)?",
+    "response": "The length of the list is 10."
+  },
+  {
+    "prompt": "In Python, what is the output of print(9 + 18)?",
+    "response": "The output is 27."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 11)?",
+    "response": "The length of the list is 11."
+  },
+  {
+    "prompt": "In Python, what is the output of print(10 + 20)?",
+    "response": "The output is 30."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 12)?",
+    "response": "The length of the list is 12."
+  },
+  {
+    "prompt": "In Python, what is the output of print(11 + 22)?",
+    "response": "The output is 33."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 13)?",
+    "response": "The length of the list is 13."
+  },
+  {
+    "prompt": "In Python, what is the output of print(12 + 24)?",
+    "response": "The output is 36."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 14)?",
+    "response": "The length of the list is 14."
+  },
+  {
+    "prompt": "In Python, what is the output of print(13 + 26)?",
+    "response": "The output is 39."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 15)?",
+    "response": "The length of the list is 15."
+  },
+  {
+    "prompt": "In Python, what is the output of print(14 + 28)?",
+    "response": "The output is 42."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 16)?",
+    "response": "The length of the list is 16."
+  },
+  {
+    "prompt": "In Python, what is the output of print(15 + 30)?",
+    "response": "The output is 45."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 17)?",
+    "response": "The length of the list is 17."
+  },
+  {
+    "prompt": "In Python, what is the output of print(16 + 32)?",
+    "response": "The output is 48."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 18)?",
+    "response": "The length of the list is 18."
+  },
+  {
+    "prompt": "In Python, what is the output of print(17 + 34)?",
+    "response": "The output is 51."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 19)?",
+    "response": "The length of the list is 19."
+  },
+  {
+    "prompt": "In Python, what is the output of print(18 + 36)?",
+    "response": "The output is 54."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 20)?",
+    "response": "The length of the list is 20."
+  },
+  {
+    "prompt": "In Python, what is the output of print(19 + 38)?",
+    "response": "The output is 57."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 21)?",
+    "response": "The length of the list is 21."
+  },
+  {
+    "prompt": "In Python, what is the output of print(20 + 40)?",
+    "response": "The output is 60."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 22)?",
+    "response": "The length of the list is 22."
+  },
+  {
+    "prompt": "In Python, what is the output of print(21 + 42)?",
+    "response": "The output is 63."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 23)?",
+    "response": "The length of the list is 23."
+  },
+  {
+    "prompt": "In Python, what is the output of print(22 + 44)?",
+    "response": "The output is 66."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 24)?",
+    "response": "The length of the list is 24."
+  },
+  {
+    "prompt": "In Python, what is the output of print(23 + 46)?",
+    "response": "The output is 69."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 25)?",
+    "response": "The length of the list is 25."
+  },
+  {
+    "prompt": "In Python, what is the output of print(24 + 48)?",
+    "response": "The output is 72."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 26)?",
+    "response": "The length of the list is 26."
+  },
+  {
+    "prompt": "In Python, what is the output of print(25 + 50)?",
+    "response": "The output is 75."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 27)?",
+    "response": "The length of the list is 27."
+  },
+  {
+    "prompt": "In Python, what is the output of print(26 + 52)?",
+    "response": "The output is 78."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 28)?",
+    "response": "The length of the list is 28."
+  },
+  {
+    "prompt": "In Python, what is the output of print(27 + 54)?",
+    "response": "The output is 81."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 29)?",
+    "response": "The length of the list is 29."
+  },
+  {
+    "prompt": "In Python, what is the output of print(28 + 56)?",
+    "response": "The output is 84."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 30)?",
+    "response": "The length of the list is 30."
+  },
+  {
+    "prompt": "In Python, what is the output of print(29 + 58)?",
+    "response": "The output is 87."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 31)?",
+    "response": "The length of the list is 31."
+  },
+  {
+    "prompt": "In Python, what is the output of print(30 + 60)?",
+    "response": "The output is 90."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 32)?",
+    "response": "The length of the list is 32."
+  },
+  {
+    "prompt": "In Python, what is the output of print(31 + 62)?",
+    "response": "The output is 93."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 33)?",
+    "response": "The length of the list is 33."
+  },
+  {
+    "prompt": "In Python, what is the output of print(32 + 64)?",
+    "response": "The output is 96."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 34)?",
+    "response": "The length of the list is 34."
+  },
+  {
+    "prompt": "In Python, what is the output of print(33 + 66)?",
+    "response": "The output is 99."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 35)?",
+    "response": "The length of the list is 35."
+  },
+  {
+    "prompt": "In Python, what is the output of print(34 + 68)?",
+    "response": "The output is 102."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 36)?",
+    "response": "The length of the list is 36."
+  },
+  {
+    "prompt": "In Python, what is the output of print(35 + 70)?",
+    "response": "The output is 105."
+  },
+  {
+    "prompt": "In Python, what is len([0] * 37)?",
+    "response": "The length of the list is 37."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 2, 4, 6, 8, ...?",
+    "response": "Adding 2 at each step gives the next number: 10."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 3, 6, 9, 12, ...?",
+    "response": "Adding 3 at each step gives the next number: 15."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 4, 8, 12, 16, ...?",
+    "response": "Adding 4 at each step gives the next number: 20."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 5, 10, 15, 20, ...?",
+    "response": "Adding 5 at each step gives the next number: 25."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 6, 12, 18, 24, ...?",
+    "response": "Adding 6 at each step gives the next number: 30."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 7, 14, 21, 28, ...?",
+    "response": "Adding 7 at each step gives the next number: 35."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 8, 16, 24, 32, ...?",
+    "response": "Adding 8 at each step gives the next number: 40."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 9, 18, 27, 36, ...?",
+    "response": "Adding 9 at each step gives the next number: 45."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 10, 20, 30, 40, ...?",
+    "response": "Adding 10 at each step gives the next number: 50."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 11, 22, 33, 44, ...?",
+    "response": "Adding 11 at each step gives the next number: 55."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 12, 24, 36, 48, ...?",
+    "response": "Adding 12 at each step gives the next number: 60."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 13, 26, 39, 52, ...?",
+    "response": "Adding 13 at each step gives the next number: 65."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 14, 28, 42, 56, ...?",
+    "response": "Adding 14 at each step gives the next number: 70."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 15, 30, 45, 60, ...?",
+    "response": "Adding 15 at each step gives the next number: 75."
+  },
+  {
+    "prompt": "What is the next number in the sequence: 16, 32, 48, 64, ...?",
+    "response": "Adding 16 at each step gives the next number: 80."
+  },
+  {
+    "prompt": "Write a Python function to check if a number is prime.",
+    "response": "Here is an efficient Python prime checker:\n\n```python\ndef is_prime(n: int) -> bool:\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n```"
+  },
+  {
+    "prompt": "Write a Python function for binary search.",
+    "response": "Here is an iterative binary search in O(log n) time:\n\n```python\ndef binary_search(arr: list, target) -> int:\n    lo, hi = 0, len(arr) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1\n```"
+  },
+  {
+    "prompt": "Write a Python function to generate Fibonacci numbers up to n.",
+    "response": "Here is an iterative Fibonacci generator:\n\n```python\ndef fibonacci(n: int) -> list:\n    seq = []\n    a, b = 0, 1\n    for _ in range(n):\n        seq.append(a)\n        a, b = b, a + b\n    return seq\n```"
+  },
+  {
+    "prompt": "Write a Python function to check if a string is a palindrome.",
+    "response": "You can normalize the string and compare it to its reverse:\n\n```python\ndef is_palindrome(text: str) -> bool:\n    cleaned = ''.join(c.lower() for c in text if c.isalnum())\n    return cleaned == cleaned[::-1]\n```"
+  },
+  {
+    "prompt": "Write a Python function to check if two strings are anagrams.",
+    "response": "Using `collections.Counter` checks character frequencies in O(n) time:\n\n```python\nfrom collections import Counter\n\ndef are_anagrams(s1: str, s2: str) -> bool:\n    return Counter(s1.lower()) == Counter(s2.lower())\n```"
+  },
+  {
+    "prompt": "Write a Python function to compute factorial recursively and iteratively.",
+    "response": "Here is a clean iterative factorial function:\n\n```python\ndef factorial(n: int) -> int:\n    if n < 0:\n        raise ValueError('Negative numbers are not allowed')\n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result\n```"
+  },
+  {
+    "prompt": "Write a Python function to count word frequencies in a sentence.",
+    "response": "Use a dictionary or `Counter` to count words cleanly:\n\n```python\nfrom collections import Counter\n\ndef word_count(text: str) -> dict:\n    words = text.lower().split()\n    return dict(Counter(words))\n```"
+  },
+  {
+    "prompt": "Write a Python function to remove duplicates from a list while preserving order.",
+    "response": "Using `dict.fromkeys()` preserves insertion order in Python 3.7+:\n\n```python\ndef deduplicate(items: list) -> list:\n    return list(dict.fromkeys(items))\n```"
+  },
+  {
+    "prompt": "Write a Python function to flatten a nested list of lists.",
+    "response": "You can flatten a 2D list with a list comprehension:\n\n```python\ndef flatten(nested: list) -> list:\n    return [item for sublist in nested for item in sublist]\n```"
+  },
+  {
+    "prompt": "Write a Python function to merge two dictionaries.",
+    "response": "In Python 3.9+, use the `|` operator:\n\n```python\ndef merge_dicts(d1: dict, d2: dict) -> dict:\n    return d1 | d2\n```\nFor older versions, use `{**d1, **d2}`."
+  },
+  {
+    "prompt": "Write a Python function to sort a list of dictionaries by a key.",
+    "response": "Pass a `lambda` key to `sorted()`:\n\n```python\ndef sort_by_key(records: list, key: str, reverse: bool = False) -> list:\n    return sorted(records, key=lambda item: item[key], reverse=reverse)\n```"
+  },
+  {
+    "prompt": "Write a Python function to find the maximum and minimum in a list without built-ins.",
+    "response": "Track the smallest and largest values in a single pass:\n\n```python\ndef find_min_max(nums: list) -> tuple:\n    low = high = nums[0]\n    for x in nums[1:]:\n        if x < low:\n            low = x\n        if x > high:\n            high = x\n    return low, high\n```"
+  },
+  {
+    "prompt": "Write a Python function to implement quicksort.",
+    "response": "Here is a clean recursive quicksort implementation:\n\n```python\ndef quicksort(arr: list) -> list:\n    if len(arr) <= 1:\n        return arr\n    pivot = arr[len(arr) // 2]\n    left = [x for x in arr if x < pivot]\n    mid = [x for x in arr if x == pivot]\n    right = [x for x in arr if x > pivot]\n    return quicksort(left) + mid + quicksort(right)\n```"
+  },
+  {
+    "prompt": "Write a Python function to compute the greatest common divisor (GCD).",
+    "response": "Use Euclid's algorithm (or `math.gcd`):\n\n```python\ndef gcd(a: int, b: int) -> int:\n    while b:\n        a, b = b, a % b\n    return abs(a)\n```"
+  },
+  {
+    "prompt": "Write a Python function to transpose a 2D matrix.",
+    "response": "Use `zip(*matrix)` to transpose rows and columns:\n\n```python\ndef transpose(matrix: list) -> list:\n    return [list(row) for row in zip(*matrix)]\n```"
+  },
+  {
+    "prompt": "Write a Stack class in Python.",
+    "response": "Here is a LIFO Stack class backed by a Python list:\n\n```python\nclass Stack:\n    def __init__(self):\n        self._items = []\n\n    def push(self, item):\n        self._items.append(item)\n\n    def pop(self):\n        if not self._items:\n            raise IndexError('pop from empty stack')\n        return self._items.pop()\n\n    def peek(self):\n        return self._items[-1] if self._items else None\n```"
+  },
+  {
+    "prompt": "Write a Queue class in Python.",
+    "response": "Use `collections.deque` for O(1) enqueue and dequeue:\n\n```python\nfrom collections import deque\n\nclass Queue:\n    def __init__(self):\n        self._q = deque()\n\n    def enqueue(self, item):\n        self._q.append(item)\n\n    def dequeue(self):\n        return self._q.popleft()\n```"
+  },
+  {
+    "prompt": "Write a Python class for a BankAccount with deposit and withdraw.",
+    "response": "Here is an encapsulated `BankAccount` class:\n\n```python\nclass BankAccount:\n    def __init__(self, owner: str, balance: float = 0.0):\n        self.owner = owner\n        self.balance = balance\n\n    def deposit(self, amount: float):\n        if amount > 0:\n            self.balance += amount\n\n    def withdraw(self, amount: float):\n        if amount > self.balance:\n            raise ValueError('Insufficient funds')\n        self.balance -= amount\n```"
+  },
+  {
+    "prompt": "Write a Python decorator to measure function execution time.",
+    "response": "Use `functools.wraps` and `time.perf_counter()`:\n\n```python\nimport time\nfrom functools import wraps\n\ndef timer(func):\n    @wraps(func)\n    def wrapper(*args, **kwargs):\n        t0 = time.perf_counter()\n        res = func(*args, **kwargs)\n        print(f'{func.__name__} took {time.perf_counter() - t0:.4f}s')\n        return res\n    return wrapper\n```"
+  },
+  {
+    "prompt": "How do you read and write a JSON file in Python?",
+    "response": "Use the `json` module with a `with open(...)` context manager:\n\n```python\nimport json\n\nwith open('data.json', 'w', encoding='utf-8') as f:\n    json.dump({'name': 'KAIN', 'active': True}, f, indent=2)\n\nwith open('data.json', 'r', encoding='utf-8') as f:\n    data = json.load(f)\n```"
+  },
+  {
+    "prompt": "How do you read a CSV file in Python?",
+    "response": "Use `csv.DictReader` to access rows by column name:\n\n```python\nimport csv\n\nwith open('users.csv', 'r', encoding='utf-8') as f:\n    reader = csv.DictReader(f)\n    rows = list(reader)\n```"
+  },
+  {
+    "prompt": "How do you make a GET request and parse JSON in Python?",
+    "response": "Using `urllib.request` from the standard library:\n\n```python\nimport json, urllib.request\n\nwith urllib.request.urlopen('https://api.example.com/data', timeout=10) as resp:\n    payload = json.loads(resp.read().decode('utf-8'))\n```"
+  },
+  {
+    "prompt": "How do you query a SQLite database in Python?",
+    "response": "Use `sqlite3` with parameterized queries to prevent SQL injection:\n\n```python\nimport sqlite3\n\nwith sqlite3.connect('app.db') as conn:\n    cur = conn.cursor()\n    cur.execute('SELECT id, name FROM users WHERE active = ?', (1,))\n    rows = cur.fetchall()\n```"
+  },
+  {
+    "prompt": "How do you list all .py files in a directory recursively in Python?",
+    "response": "Use `pathlib.Path.rglob()`:\n\n```python\nfrom pathlib import Path\n\npy_files = list(Path('.').rglob('*.py'))\n```"
+  },
+  {
+    "prompt": "How do you handle exceptions safely in Python?",
+    "response": "Catch specific exceptions in a `try/except` block and optionally use `finally`:\n\n```python\ntry:\n    value = int(user_input)\nexcept ValueError as e:\n    print(f'Invalid integer: {e}')\n```"
+  },
+  {
+    "prompt": "Write a simple HTTP server in Python using aiohttp.",
+    "response": "Here is a minimal async `aiohttp` server:\n\n```python\nfrom aiohttp import web\n\nasync def handle(request):\n    return web.json_response({'status': 'ok'})\n\napp = web.Application()\napp.router.add_get('/', handle)\nweb.run_app(app, port=8080)\n```"
+  },
+  {
+    "prompt": "Why is using a mutable default argument like def f(x=[]): a bug in Python?",
+    "response": "Default arguments are evaluated once when the function is defined, not on each call. Use `None` instead:\n\n```python\ndef add_item(item, items=None):\n    if items is None:\n        items = []\n    items.append(item)\n    return items\n```"
+  },
+  {
+    "prompt": "Fix this bug: for x in nums: if x % 2 == 0: nums.remove(x)",
+    "response": "Modifying a list while iterating over it skips elements. Use a list comprehension instead:\n\n```python\nnums = [x for x in nums if x % 2 != 0]\n```"
+  },
+  {
+    "prompt": "How do you fix a KeyError in Python?",
+    "response": "A `KeyError` happens when accessing a missing dictionary key. Fix it by using `.get(key, default)` or checking `if key in d:` before accessing `d[key]`."
+  },
+  {
+    "prompt": "How do you fix a ZeroDivisionError in Python?",
+    "response": "Guard against a zero divisor before dividing:\n\n```python\ndef safe_divide(a: float, b: float) -> float:\n    if b == 0:\n        return 0.0\n    return a / b\n```"
+  },
+  {
+    "prompt": "What is the difference between == and is in Python?",
+    "response": "`==` checks whether two objects have equal values, while `is` checks whether two variables point to the exact same object in memory. Use `is None` for None checks."
+  },
+  {
+    "prompt": "What is the difference between *args and **kwargs in Python?",
+    "response": "`*args` collects extra positional arguments into a tuple, while `**kwargs` collects extra keyword arguments into a dictionary."
+  },
+  {
+    "prompt": "Write a SQL query to create a users table and insert a row.",
+    "response": "```sql\nCREATE TABLE users (\n    id INTEGER PRIMARY KEY,\n    name TEXT NOT NULL,\n    email TEXT UNIQUE\n);\nINSERT INTO users (name, email) VALUES ('Alice', 'alice@example.com');\n```"
+  },
+  {
+    "prompt": "Write a SQL query to count orders per user using GROUP BY.",
+    "response": "```sql\nSELECT user_id, COUNT(*) AS order_count\nFROM orders\nGROUP BY user_id\nORDER BY order_count DESC;\n```"
+  },
+  {
+    "prompt": "Write a SQL query to join users and orders tables.",
+    "response": "```sql\nSELECT u.name, o.id AS order_id, o.total\nFROM users u\nINNER JOIN orders o ON u.id = o.user_id;\n```"
+  },
+  {
+    "prompt": "How do you create and activate a Python virtual environment on Windows PowerShell?",
+    "response": "Run these commands in PowerShell:\n\n```powershell\npython -m venv venv\n.\\venv\\Scripts\\Activate.ps1\npip install -r requirements.txt\n```"
+  },
+  {
+    "prompt": "How do you create a new Git branch, commit changes, and push?",
+    "response": "```bash\ngit checkout -b feature/my-change\ngit add .\ngit commit -m \"Implement feature\"\ngit push -u origin feature/my-change\n```"
+  },
+  {
+    "prompt": "Calculate 412 + 153.",
+    "response": "412 + 153 equals 565."
+  },
+  {
+    "prompt": "Calculate 28 * 15.",
+    "response": "28 * 15 equals 420."
+  },
+  {
+    "prompt": "Calculate 70 / 10.",
+    "response": "70 / 10 equals 7."
+  },
+  {
+    "prompt": "Calculate 108 / 12.",
+    "response": "108 / 12 equals 9."
+  },
+  {
+    "prompt": "Calculate 468 / 18.",
+    "response": "468 / 18 equals 26."
+  },
+  {
+    "prompt": "Calculate 492 - 221.",
+    "response": "492 - 221 equals 271."
+  },
+  {
+    "prompt": "Calculate 23 * 10.",
+    "response": "23 * 10 equals 230."
+  },
+  {
+    "prompt": "Calculate 553 - 184.",
+    "response": "553 - 184 equals 369."
+  },
+  {
+    "prompt": "Calculate 379 + 152.",
+    "response": "379 + 152 equals 531."
+  },
+  {
+    "prompt": "Calculate 318 - 195.",
+    "response": "318 - 195 equals 123."
+  },
+  {
+    "prompt": "Calculate 271 + 26.",
+    "response": "271 + 26 equals 297."
+  },
+  {
+    "prompt": "Calculate 214 - 165.",
+    "response": "214 - 165 equals 49."
+  },
+  {
+    "prompt": "Calculate 27 * 10.",
+    "response": "27 * 10 equals 270."
+  },
+  {
+    "prompt": "Calculate 27 * 6.",
+    "response": "27 * 6 equals 162."
+  },
+  {
+    "prompt": "Calculate 364 - 49.",
+    "response": "364 - 49 equals 315."
+  },
+  {
+    "prompt": "Calculate 406 + 75.",
+    "response": "406 + 75 equals 481."
+  },
+  {
+    "prompt": "Calculate 150 / 6.",
+    "response": "150 / 6 equals 25."
+  },
+  {
+    "prompt": "Calculate 510 / 15.",
+    "response": "510 / 15 equals 34."
+  },
+  {
+    "prompt": "Calculate 56 / 8.",
+    "response": "56 / 8 equals 7."
+  },
+  {
+    "prompt": "Calculate 102 + 306.",
+    "response": "102 + 306 equals 408."
+  },
+  {
+    "prompt": "What is 2 to the power of 6?",
+    "response": "2 to the power of 6 equals 64."
+  },
+  {
+    "prompt": "What is 2 to the power of 7?",
+    "response": "2 to the power of 7 equals 128."
+  },
+  {
+    "prompt": "What is 2 to the power of 8?",
+    "response": "2 to the power of 8 equals 256."
+  },
+  {
+    "prompt": "What is 3 to the power of 4?",
+    "response": "3 to the power of 4 equals 81."
+  },
+  {
+    "prompt": "What is 5 to the power of 3?",
+    "response": "5 to the power of 3 equals 125."
+  },
+  {
+    "prompt": "What is 4 to the power of 3?",
+    "response": "4 to the power of 3 equals 64."
+  },
+  {
+    "prompt": "What is 17 squared?",
+    "response": "17 squared equals 289."
+  },
+  {
+    "prompt": "What is 18 squared?",
+    "response": "18 squared equals 324."
+  },
+  {
+    "prompt": "What is 19 squared?",
+    "response": "19 squared equals 361."
+  },
+  {
+    "prompt": "What is 20 squared?",
+    "response": "20 squared equals 400."
+  },
+  {
+    "prompt": "What is 25 squared?",
+    "response": "25 squared equals 625."
+  },
+  {
+    "prompt": "What is 47 modulo 5?",
+    "response": "47 modulo 5 equals 2."
+  },
+  {
+    "prompt": "What is 83 modulo 9?",
+    "response": "83 modulo 9 equals 2."
+  },
+  {
+    "prompt": "What is 100 modulo 7?",
+    "response": "100 modulo 7 equals 2."
+  },
+  {
+    "prompt": "What is 55 modulo 6?",
+    "response": "55 modulo 6 equals 1."
+  },
+  {
+    "prompt": "Find 15% of 300.",
+    "response": "15% of 300 is 45."
+  },
+  {
+    "prompt": "Find 35% of 200.",
+    "response": "35% of 200 is 70."
+  },
+  {
+    "prompt": "Find 45% of 200.",
+    "response": "45% of 200 is 90."
+  },
+  {
+    "prompt": "Find 12% of 250.",
+    "response": "12% of 250 is 30."
+  },
+  {
+    "prompt": "Find 80% of 150.",
+    "response": "80% of 150 is 120."
+  },
+  {
+    "prompt": "Find 60% of 250.",
+    "response": "60% of 250 is 150."
+  },
+  {
+    "prompt": "Find 25% of 320.",
+    "response": "25% of 320 is 80."
+  },
+  {
+    "prompt": "Find 5% of 400.",
+    "response": "5% of 400 is 20."
+  },
+  {
+    "prompt": "What is the average of 10, 20, 30?",
+    "response": "The average of 10, 20, 30 is 20."
+  },
+  {
+    "prompt": "What is the average of 12, 18, 24?",
+    "response": "The average of 12, 18, 24 is 18."
+  },
+  {
+    "prompt": "What is the average of 15, 25, 35, 45?",
+    "response": "The average of 15, 25, 35, 45 is 30."
+  },
+  {
+    "prompt": "What is the average of 8, 12, 16, 20?",
+    "response": "The average of 8, 12, 16, 20 is 14."
+  },
+  {
+    "prompt": "What is the average of 50, 70, 90?",
+    "response": "The average of 50, 70, 90 is 70."
+  },
+  {
+    "prompt": "What is the average of 4, 8, 12, 16?",
+    "response": "The average of 4, 8, 12, 16 is 10."
+  },
+  {
+    "prompt": "What is the average of 20, 40, 60?",
+    "response": "The average of 20, 40, 60 is 40."
+  },
+  {
+    "prompt": "Solve for x: 2x - 13 = -9",
+    "response": "Adding 13 gives 2x = 4, so x = 2."
+  },
+  {
+    "prompt": "Solve for x: 3x - 2 = 28",
+    "response": "Adding 2 gives 3x = 30, so x = 10."
+  },
+  {
+    "prompt": "Solve for x: 4x - 15 = 53",
+    "response": "Adding 15 gives 4x = 68, so x = 17."
+  },
+  {
+    "prompt": "Solve for x: 2x - 6 = 26",
+    "response": "Adding 6 gives 2x = 32, so x = 16."
+  },
+  {
+    "prompt": "Solve for x: 7x - 1 = 34",
+    "response": "Adding 1 gives 7x = 35, so x = 5."
+  },
+  {
+    "prompt": "Solve for x: 7x - 1 = 41",
+    "response": "Adding 1 gives 7x = 42, so x = 6."
+  },
+  {
+    "prompt": "Solve for x: 6x - 3 = 27",
+    "response": "Adding 3 gives 6x = 30, so x = 5."
+  },
+  {
+    "prompt": "Solve for x: 5x - 8 = 2",
+    "response": "Adding 8 gives 5x = 10, so x = 2."
+  },
+  {
+    "prompt": "Solve for x: 3x - 7 = 20",
+    "response": "Adding 7 gives 3x = 27, so x = 9."
+  },
+  {
+    "prompt": "Solve for x: 5x - 13 = 32",
+    "response": "Adding 13 gives 5x = 45, so x = 9."
+  },
+  {
+    "prompt": "If x^2 = 25 and x > 0, what is x?",
+    "response": "Taking the positive square root of 25 gives x = 5."
+  },
+  {
+    "prompt": "If x^2 = 49 and x > 0, what is x?",
+    "response": "Taking the positive square root of 49 gives x = 7."
+  },
+  {
+    "prompt": "If x^2 = 64 and x > 0, what is x?",
+    "response": "Taking the positive square root of 64 gives x = 8."
+  },
+  {
+    "prompt": "If x^2 = 121 and x > 0, what is x?",
+    "response": "Taking the positive square root of 121 gives x = 11."
+  },
+  {
+    "prompt": "If x^2 = 144 and x > 0, what is x?",
+    "response": "Taking the positive square root of 144 gives x = 12."
+  },
+  {
+    "prompt": "What is the area of a square with side 6?",
+    "response": "The area of a square with side 6 is 36."
+  },
+  {
+    "prompt": "What is the area of a square with side 7?",
+    "response": "The area of a square with side 7 is 49."
+  },
+  {
+    "prompt": "What is the area of a square with side 9?",
+    "response": "The area of a square with side 9 is 81."
+  },
+  {
+    "prompt": "What is the area of a square with side 11?",
+    "response": "The area of a square with side 11 is 121."
+  },
+  {
+    "prompt": "What is the perimeter of a rectangle with length 5 and width 8?",
+    "response": "The perimeter is 2 * (5 + 8) = 26."
+  },
+  {
+    "prompt": "What is the perimeter of a rectangle with length 7 and width 12?",
+    "response": "The perimeter is 2 * (7 + 12) = 38."
+  },
+  {
+    "prompt": "What is the perimeter of a rectangle with length 9 and width 10?",
+    "response": "The perimeter is 2 * (9 + 10) = 38."
+  },
+  {
+    "prompt": "What is the perimeter of a rectangle with length 4 and width 15?",
+    "response": "The perimeter is 2 * (4 + 15) = 38."
+  },
+  {
+    "prompt": "What is the area of a triangle with base 8 and height 5?",
+    "response": "The area is 1/2 * 8 * 5 = 20."
+  },
+  {
+    "prompt": "What is the area of a triangle with base 12 and height 7?",
+    "response": "The area is 1/2 * 12 * 7 = 42."
+  },
+  {
+    "prompt": "What is the area of a triangle with base 14 and height 6?",
+    "response": "The area is 1/2 * 14 * 6 = 42."
+  },
+  {
+    "prompt": "What is the area of a triangle with base 20 and height 9?",
+    "response": "The area is 1/2 * 20 * 9 = 90."
+  },
+  {
+    "prompt": "What is the volume of a cube with side 3?",
+    "response": "The volume of a cube with side 3 is 27."
+  },
+  {
+    "prompt": "What is the volume of a cube with side 4?",
+    "response": "The volume of a cube with side 4 is 64."
+  },
+  {
+    "prompt": "What is the volume of a cube with side 5?",
+    "response": "The volume of a cube with side 5 is 125."
+  },
+  {
+    "prompt": "If a car travels at 60 km/h for 3 hours, how far does it go?",
+    "response": "Distance equals speed times time: 60 * 3 = 180 kilometers."
+  },
+  {
+    "prompt": "If a train travels 240 km in 4 hours, what is its average speed?",
+    "response": "Speed equals distance divided by time: 240 / 4 = 60 km/h."
+  },
+  {
+    "prompt": "What is the greatest common divisor of 24 and 36?",
+    "response": "The greatest common divisor (GCD) of 24 and 36 is 12."
+  },
+  {
+    "prompt": "What is the greatest common divisor of 18 and 27?",
+    "response": "The greatest common divisor (GCD) of 18 and 27 is 9."
+  },
+  {
+    "prompt": "What is the least common multiple of 6 and 8?",
+    "response": "The least common multiple (LCM) of 6 and 8 is 24."
+  },
+  {
+    "prompt": "What is the least common multiple of 5 and 7?",
+    "response": "The least common multiple (LCM) of 5 and 7 is 35."
+  },
+  {
+    "prompt": "What is log base 10 of 100?",
+    "response": "Log base 10 of 100 is 2."
+  },
+  {
+    "prompt": "What is log base 10 of 1000?",
+    "response": "Log base 10 of 1000 is 3."
+  },
+  {
+    "prompt": "What is log base 2 of 32?",
+    "response": "Log base 2 of 32 is 5."
+  },
+  {
+    "prompt": "What is 6 factorial?",
+    "response": "6 factorial (6!) equals 720."
+  },
+  {
+    "prompt": "What is 4 factorial?",
+    "response": "4 factorial (4!) equals 24."
+  },
+  {
+    "prompt": "What is 1/2 + 1/4?",
+    "response": "1/2 + 1/4 equals 3/4 (or 0.75)."
+  },
+  {
+    "prompt": "What is 3/4 as a decimal?",
+    "response": "3/4 as a decimal is 0.75."
+  },
+  {
+    "prompt": "What is 1/5 as a percentage?",
+    "response": "1/5 as a percentage is 20%."
+  },
+  {
+    "prompt": "What is sin(30 degrees)?",
+    "response": "sin(30 degrees) equals 0.5."
+  },
+  {
+    "prompt": "What is cos(0 degrees)?",
+    "response": "cos(0 degrees) equals 1."
+  },
+  {
+    "prompt": "If a fair 6-sided die is rolled, what is the probability of rolling a 4?",
+    "response": "The probability of rolling a 4 on a fair 6-sided die is 1/6."
+  },
+  {
+    "prompt": "What is the third angle of a triangle with angles 50 and 60 degrees?",
+    "response": "Since angles sum to 180, the third angle is 180 - 50 - 60 = 70 degrees."
+  },
+  {
+    "prompt": "How many prime numbers are there between 1 and 10?",
+    "response": "There are 4 prime numbers between 1 and 10: 2, 3, 5, and 7."
+  },
+  {
+    "prompt": "What is the sum of the first 5 positive integers?",
+    "response": "1 + 2 + 3 + 4 + 5 equals 15."
+  }
+]

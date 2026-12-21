@@ -12,6 +12,8 @@ or it can push text into an ``IntakeBuffer`` and let ``consume_intake`` pull it.
 from __future__ import annotations
 
 import dataclasses
+import hashlib
+import json
 import logging
 import math
 import os
@@ -41,7 +43,7 @@ from tokenizer import BOS_ID, EOS_ID, PAD_ID, DynamicTokenizer
 
 logger = logging.getLogger("brain")
 
-CHECKPOINT_VERSION = 4
+CHECKPOINT_VERSION = 5
 
 
 @dataclass
@@ -160,6 +162,7 @@ class AutonomousBrain:
         )
         self.history: Deque[StepMetrics] = deque(maxlen=self.train_config.history_limit)
         self.tokens_seen = 0
+        self._data_cursor: Optional[Dict[str, Any]] = None
 
     # ------------------------------------------------------------------ #
     # Internals
@@ -253,6 +256,104 @@ class AutonomousBrain:
             return FeedReport(domain=domain)
         with self._lock:
             return self._ingest(text, epochs, domain, add_bos, add_eos)
+
+    def feed_token_ids(self, token_ids: Sequence[int], epochs: int = 1,
+                       domain: str = "token-memmap") -> FeedReport:
+        """Train directly from an already tokenized bounded slice."""
+        if epochs < 1:
+            raise ValueError("epochs must be >= 1")
+        ids = [int(value) for value in token_ids]
+        if any(value < 0 or value >= self.model.vocab_size for value in ids):
+            raise ValueError("pre-tokenized input contains an id outside the model vocabulary")
+        report = FeedReport(domain=domain, tokens=len(ids))
+        if not ids:
+            return report
+        with self._lock:
+            started = time.perf_counter()
+            windows = chunk_tokens(ids, self.model.config.block_size, self._stride())
+            if not windows:
+                return report
+            tc = self.train_config
+            fresh_per_batch = self.sampler.new_per_batch()
+            pending: List[Tuple[torch.Tensor, torch.Tensor]] = []
+            pending_fresh = pending_replay = 0
+            finished = False
+            for _ in range(epochs):
+                order = torch.randperm(len(windows), generator=self._shuffle_gen).tolist()
+                for start in range(0, len(order), fresh_per_batch):
+                    fresh = [windows[i] for i in order[start:start + fresh_per_batch]]
+                    batch, n_fresh, n_replay = self.sampler.mix(fresh)
+                    inputs, targets = collate_windows(batch, PAD_ID)
+                    pending.append((inputs.to(self.device), targets.to(self.device)))
+                    pending_fresh += n_fresh
+                    pending_replay += n_replay
+                    if len(pending) >= tc.grad_accum_steps:
+                        self._optimizer_step(pending, pending_fresh, pending_replay, domain, report)
+                        pending, pending_fresh, pending_replay = [], 0, 0
+                        if tc.max_steps_per_feed is not None and report.steps >= tc.max_steps_per_feed:
+                            finished = True
+                            break
+                if finished:
+                    break
+            if pending and not finished:
+                self._optimizer_step(pending, pending_fresh, pending_replay, domain, report)
+            self.replay.add_many(windows, domain)
+            self.tokens_seen += report.tokens * max(1, epochs)
+            report.seconds = time.perf_counter() - started
+        return report
+
+    def feed_token_memmap(self, path: str, chunk_tokens: int = 65_536,
+                          domain: str = "token-memmap", shuffle_seed: Optional[int] = None,
+                          epochs: int = 1,
+                          checkpoint_path: Optional[str] = None) -> FeedReport:
+        """Stream a uint16 NumPy token memmap and save the next token position."""
+        if chunk_tokens < 1 or epochs < 1:
+            raise ValueError("chunk_tokens and epochs must be >= 1")
+        mapped_path = os.path.realpath(path)
+        stat = os.stat(mapped_path)
+        content_hash = hashlib.sha256()
+        with open(mapped_path, "rb") as source:
+            for block in iter(lambda: source.read(1024 * 1024), b""):
+                content_hash.update(block)
+        signature = hashlib.sha256(f"{os.path.basename(mapped_path)}:{stat.st_size}:{content_hash.hexdigest()}".encode("utf-8")).hexdigest()
+        data = np.memmap(mapped_path, dtype=np.uint16, mode="r")
+        total = FeedReport(domain=domain)
+        cursor = self._data_cursor
+        start = 0
+        domain_key = domain
+        if cursor and not cursor.get("pass_complete"):
+            if (cursor.get("kind") != "token_memmap" or cursor.get("source_signature") != signature
+                    or cursor.get("shuffle_seed") != shuffle_seed
+                    or cursor.get("chunk_tokens") != chunk_tokens
+                    or cursor.get("epochs") != epochs
+                    or cursor.get("domain") != domain_key):
+                raise ValueError("cannot resume token memmap cursor: source, seed, or chunk size changed")
+            start = int(cursor["next_token"])
+        elif cursor:
+            self._data_cursor = None
+        for offset in range(start, len(data), chunk_tokens):
+            end = min(len(data), offset + chunk_tokens)
+            report = self.feed_token_ids(data[offset:end], epochs=epochs, domain=domain)
+            total.merge(report)
+            self._data_cursor = {
+                "kind": "token_memmap", "source_signature": signature,
+                "shuffle_seed": shuffle_seed, "chunk_tokens": chunk_tokens, "epochs": epochs,
+                "domain": domain_key,
+                "next_token": end, "pass_complete": False,
+            }
+            if checkpoint_path:
+                self.save_checkpoint(checkpoint_path)
+        self._data_cursor = {
+            "kind": "token_memmap", "source_signature": signature,
+            "shuffle_seed": shuffle_seed, "chunk_tokens": chunk_tokens, "epochs": epochs,
+            "domain": domain_key,
+            "pass_complete": True,
+            "next_seed": shuffle_seed + 1 if shuffle_seed is not None else None,
+        }
+        if checkpoint_path:
+            self.save_checkpoint(checkpoint_path)
+        del data
+        return total
 
     def _ingest(self, text: str, epochs: int, domain: str, add_bos: bool, add_eos: bool) -> FeedReport:
         started = time.perf_counter()
@@ -425,16 +526,84 @@ class AutonomousBrain:
         may be a callable ``path -> domain`` so replay can balance across sources.
         """
         paths = expand_paths(sources)
+        source_signature = self._file_source_signature(paths)
         if shuffle_seed is not None:
             paths = shuffled(paths, shuffle_seed)
         total = FeedReport(domain=domain if isinstance(domain, str) else "mixed")
-        for path in paths:
+        cursor = self._data_cursor
+        start_file = 0
+        start_segment = 0
+        domain_key = (domain if isinstance(domain, str) else
+                      f"{getattr(domain, '__module__', '')}.{getattr(domain, '__qualname__', type(domain).__qualname__)}")
+        if cursor:
+            if cursor.get("pass_complete"):
+                self._data_cursor = None
+            else:
+                if cursor.get("kind", "file") != "file":
+                    raise ValueError("cannot resume file feed: checkpoint contains a different input type")
+                expected = (source_signature, shuffle_seed, int(chunk_chars), int(epochs), domain_key)
+                actual = (cursor.get("source_signature"), cursor.get("shuffle_seed"),
+                          cursor.get("chunk_chars"), cursor.get("epochs"), cursor.get("domain"))
+                if actual != expected:
+                    raise ValueError("cannot resume data cursor: sources, shuffle seed, chunk size, or epochs changed")
+                start_file = int(cursor["file_index"])
+                start_segment = int(cursor["next_segment"])
+
+        for file_index, path in enumerate(paths):
+            if file_index < start_file:
+                continue
             name = domain(path) if callable(domain) else domain
-            part = self._feed_segments(
-                iter_file_segments(path, chunk_chars), name, epochs, checkpoint_path, checkpoint_every, os.path.basename(path)
-            )
+            part = FeedReport(domain=name)
+            first_segment = start_segment if file_index == start_file else 0
+            for segment_index, (segment, first, last) in enumerate(iter_file_segments(path, chunk_chars)):
+                if segment_index < first_segment:
+                    continue
+                with self._lock:
+                    item_report = self._ingest(segment, epochs, name, first, last)
+                part.merge(item_report)
+                self._data_cursor = {
+                    "kind": "file", "source_signature": source_signature, "shuffle_seed": shuffle_seed, "domain": domain_key,
+                    "chunk_chars": int(chunk_chars), "epochs": int(epochs),
+                    "file_index": file_index, "next_segment": segment_index + 1,
+                    "pass_complete": False,
+                }
+                logger.info("%s | segment %d | %.0f tok/s | loss %.4f | vocab %d",
+                            os.path.basename(path), segment_index + 1, item_report.tokens_per_sec,
+                            item_report.tail_mean(), self.model.vocab_size)
+                if checkpoint_path and checkpoint_every > 0 and (segment_index + 1) % checkpoint_every == 0:
+                    self.save_checkpoint(checkpoint_path)
             total.merge(part)
+            self._data_cursor = {
+                "kind": "file", "source_signature": source_signature, "shuffle_seed": shuffle_seed, "domain": domain_key,
+                "chunk_chars": int(chunk_chars), "epochs": int(epochs),
+                "file_index": file_index + 1, "next_segment": 0,
+                "pass_complete": False,
+            }
+            if checkpoint_path:
+                self.save_checkpoint(checkpoint_path)
+            start_segment = 0
+        self._data_cursor = {
+            "kind": "file", "source_signature": source_signature, "shuffle_seed": shuffle_seed, "domain": domain_key,
+            "chunk_chars": int(chunk_chars), "epochs": int(epochs),
+            "pass_complete": True,
+            "next_seed": shuffle_seed + 1 if shuffle_seed is not None else None,
+        }
+        if checkpoint_path:
+            self.save_checkpoint(checkpoint_path)
         return total
+
+    @staticmethod
+    def _file_source_signature(paths: Sequence[str]) -> str:
+        records = []
+        for path in paths:
+            stat = os.stat(path)
+            digest = hashlib.sha256()
+            with open(path, "rb") as source:
+                for block in iter(lambda: source.read(1024 * 1024), b""):
+                    digest.update(block)
+            records.append((os.path.basename(path), stat.st_size, digest.hexdigest()))
+        records.sort()
+        return hashlib.sha256(json.dumps(records, separators=(",", ":")).encode("utf-8")).hexdigest()
 
     def consume_intake(self, intake: IntakeBuffer, max_items: Optional[int] = None, epochs: int = 1) -> List[FeedReport]:
         """Drain an ``IntakeBuffer`` and learn from every queued item in order."""
@@ -531,6 +700,7 @@ class AutonomousBrain:
                 "tokens_seen": self.tokens_seen,
                 "seed": self._seed,
                 "rng_state": self._capture_rng_state(),
+                "data_cursor": self._data_cursor,
             }
             directory = os.path.dirname(os.path.abspath(path))
             os.makedirs(directory, exist_ok=True)
@@ -543,7 +713,7 @@ class AutonomousBrain:
         """Restore everything written by ``save_checkpoint`` (in place)."""
         payload = torch.load(path, map_location="cpu", weights_only=True)
         checkpoint_version = int(payload.get("format_version", 0))
-        if checkpoint_version not in (1, 2, 3, CHECKPOINT_VERSION):
+        if checkpoint_version not in (1, 2, 3, 4, CHECKPOINT_VERSION):
             raise ValueError(f"unsupported checkpoint format: {payload.get('format_version')!r}")
 
         with self._lock:
@@ -594,6 +764,8 @@ class AutonomousBrain:
             self.sampler = self._make_sampler()
             self.history = deque((StepMetrics(**m) for m in payload["history"]), maxlen=train_cfg.history_limit)
             self.tokens_seen = int(payload["tokens_seen"])
+            cursor = payload.get("data_cursor")
+            self._data_cursor = cursor if isinstance(cursor, dict) else None
             self._seed = int(payload["seed"])
             rng_state = payload.get("rng_state")
             if isinstance(rng_state, dict):

@@ -1,4 +1,0 @@
-body: cooking_robot
-mode: simulation
-actuators: [gripper, mixer, heater]
-sensors: [temperature, position]

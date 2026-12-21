@@ -1,0 +1,15 @@
+[
+  {
+    "id": "OBJ-0001",
+    "objective": "Investigate efficient sorting algorithms in Python",
+    "priority": "high",
+    "status": "completed",
+    "created_at": "2026-12-08 19:26:02",
+    "notes": [
+      {
+        "ts": "2026-12-08 19:26:02",
+        "outcome": "Verified Timsort + sandbox + safety gates."
+      }
+    ]
+  }
+]

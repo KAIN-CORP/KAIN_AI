@@ -1,0 +1,719 @@
+{
+  "timestamp": "2026-12-13 18:36:45",
+  "tier": "100m",
+  "total_tests": 40,
+  "passed": 36,
+  "failed": 4,
+  "accuracy_pct": 90.0,
+  "elapsed_seconds": 348.15,
+  "tests_per_second": 0.11,
+  "domain_breakdown": {
+    "01_math_logic": {
+      "total": 6,
+      "passed": 5,
+      "accuracy_pct": 83.33
+    },
+    "02_python_coding": {
+      "total": 5,
+      "passed": 5,
+      "accuracy_pct": 100.0
+    },
+    "03_physics_mechanics": {
+      "total": 5,
+      "passed": 4,
+      "accuracy_pct": 80.0
+    },
+    "04_chemistry_biology": {
+      "total": 5,
+      "passed": 5,
+      "accuracy_pct": 100.0
+    },
+    "05_world_history": {
+      "total": 5,
+      "passed": 5,
+      "accuracy_pct": 100.0
+    },
+    "06_world_geography": {
+      "total": 8,
+      "passed": 8,
+      "accuracy_pct": 100.0
+    },
+    "07_philosophy_ethics": {
+      "total": 4,
+      "passed": 2,
+      "accuracy_pct": 50.0
+    },
+    "08_conversational_dialogue": {
+      "total": 2,
+      "passed": 2,
+      "accuracy_pct": 100.0
+    }
+  },
+  "results": [
+    {
+      "id": "M01",
+      "domain": "01_math_logic",
+      "prompt": "What is 7 times 8?",
+      "expected_keywords": [
+        "56"
+      ],
+      "output": "7 times 8 equals 56.",
+      "matched_keywords": [
+        "56"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "M02",
+      "domain": "01_math_logic",
+      "prompt": "What is 15 plus 25?",
+      "expected_keywords": [
+        "40"
+      ],
+      "output": "15 plus 25 equals 40.",
+      "matched_keywords": [
+        "40"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "M03",
+      "domain": "01_math_logic",
+      "prompt": "What is 100 divided by 4?",
+      "expected_keywords": [
+        "25"
+      ],
+      "output": "100 divided by 4 equals 25.",
+      "matched_keywords": [
+        "25"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "M04",
+      "domain": "01_math_logic",
+      "prompt": "What is a prime number?",
+      "expected_keywords": [
+        "greater than 1",
+        "divisible",
+        "natural",
+        "prime"
+      ],
+      "output": "A prime number is a natural number greater than 1 that cannot be formed by multiplying two smaller natural numbers; it is divisible only by 1 and itself. Examples include 2, 3, 5, 7, 11, 13, 17, and d: 5.\n t",
+      "matched_keywords": [
+        "greater than 1",
+        "divisible",
+        "natural",
+        "prime"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "M05",
+      "domain": "01_math_logic",
+      "prompt": "What is the Pythagorean theorem?",
+      "expected_keywords": [
+        "triangle",
+        "hypotenuse",
+        "a^2",
+        "squared"
+      ],
+      "output": "The Pythagorean theorem states that in any right-angled t: The?\nin: Eony that the symb inaviritt, F n, Popenia.\n t: E cpyonck in s",
+      "matched_keywords": [],
+      "status": "FAIL"
+    },
+    {
+      "id": "M06",
+      "domain": "01_math_logic",
+      "prompt": "What is the value of pi?",
+      "expected_keywords": [
+        "3.14",
+        "circumference",
+        "diameter"
+      ],
+      "output": "The value of pi is approximately 3.14159. Pi represents the ratio of any circle's circumference towardsn09ity.\n\n t: oumbersers - nce?\nin: G",
+      "matched_keywords": [
+        "3.14",
+        "circumference"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "C01",
+      "domain": "02_python_coding",
+      "prompt": "How do you reverse a string in Python?",
+      "expected_keywords": [
+        "[:: -1]",
+        "[::-1]",
+        "slice",
+        "reverse"
+      ],
+      "output": "In Python, you can reverse a string using slice notation: reversed_str = s[::-1]. The slice step of -1 traad fers Phy, auanmb in.\n t: oumbersgh Couxavib d?",
+      "matched_keywords": [
+        "[::-1]",
+        "slice",
+        "reverse"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "C02",
+      "domain": "02_python_coding",
+      "prompt": "What is a list comprehension in Python?",
+      "expected_keywords": [
+        "concise",
+        "list",
+        "for",
+        "in"
+      ],
+      "output": "A list comprehension provides a concise syntax for generating lists from iterables. For example: [x* a i = bnation aIn in s?\nin: E cvi99 C0 0].\n t: oumbers",
+      "matched_keywords": [
+        "concise",
+        "list",
+        "for",
+        "in"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "C03",
+      "domain": "02_python_coding",
+      "prompt": "What is the difference between a list and a tuple?",
+      "expected_keywords": [
+        "mutable",
+        "immutable",
+        "[]",
+        "()"
+      ],
+      "output": "In Python, lists are mutable and use square brackets [], while t: ` ar nuclem that the t: oumbersleastern 1?\nin: Dudyteghles Tin: 2ono, Dnib",
+      "matched_keywords": [
+        "mutable",
+        "[]"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "C04",
+      "domain": "02_python_coding",
+      "prompt": "How do you define a function in Python?",
+      "expected_keywords": [
+        "def",
+        "keyword",
+        "return"
+      ],
+      "output": "You define a function in Python using the def keyword: def function_name(parameters): followed by an indented block and an optional return statement.",
+      "matched_keywords": [
+        "def",
+        "keyword",
+        "return"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "C05",
+      "domain": "02_python_coding",
+      "prompt": "What does dict get do in Python?",
+      "expected_keywords": [
+        "key",
+        "default",
+        "keyerror",
+        "value"
+      ],
+      "output": "The dict.get(key, default) method returns the value for the specified key if it exists in the dictionary; otherwise, it returs the provided defaultrord folIneey.\n t: oumbersers",
+      "matched_keywords": [
+        "key",
+        "default",
+        "value"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "P01",
+      "domain": "03_physics_mechanics",
+      "prompt": "What is the speed of light in a vacuum?",
+      "expected_keywords": [
+        "299,792,458",
+        "300,000",
+        "meters per second",
+        "c"
+      ],
+      "output": "The speed of light in a vacuum is exactly 299,792,458 meters per second, universally denoted by the constant c.",
+      "matched_keywords": [
+        "299,792,458",
+        "meters per second",
+        "c"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "domain": "03_physics_mechanics",
+      "prompt": "What is Newton's second law of motion?",
+      "expected_keywords": [
+        "force",
+        "mass",
+        "acceleration",
+        "f = m",
+        "f=ma"
+      ],
+      "output": "Newton's second law of motion states that Force equals mass times acceleration: E = m * a. Net force produces an acceleration inverselymaa, aib i.\n t: oumbers  N",
+      "matched_keywords": [
+        "force",
+        "mass",
+        "acceleration"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "domain": "03_physics_mechanics",
+      "prompt": "What is the formula E = mc^2?",
+      "expected_keywords": [
+        "mass",
+        "energy",
+        "equivalence",
+        "speed of light"
+      ],
+      "output": "Ein: 200 E = 0 is nonmpreleo d:\nin:anmb in 19 T C n, aIn.\n t: oumbersationon iribi99?\nin: Eonymb in s that cpriv n,",
+      "matched_keywords": [],
+      "status": "FAIL"
+    },
+    {
+      "id": "P04",
+      "domain": "03_physics_mechanics",
+      "prompt": "What is gravity?",
+      "expected_keywords": [
+        "mass",
+        "attract",
+        "force",
+        "spacetime"
+      ],
+      "output": "Gravity is a fundamental natural interaction whereby all objects with mass or energy attract one another. In general relativity, gravity is understood as the curvature of spacetime caused by mass.",
+      "matched_keywords": [
+        "mass",
+        "attract",
+        "spacetime"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "domain": "03_physics_mechanics",
+      "prompt": "What is the first law of thermodynamics?",
+      "expected_keywords": [
+        "energy",
+        "created",
+        "destroyed",
+        "forms"
+      ],
+      "output": "The first law of thermodynamics states that energy cannot be created or destroyed; it can only be transformed from one thatersdyffert (d. Ts..avenhmaumbersitom that",
+      "matched_keywords": [
+        "energy",
+        "created",
+        "destroyed"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "B01",
+      "domain": "04_chemistry_biology",
+      "prompt": "What is DNA?",
+      "expected_keywords": [
+        "deoxyribonucleic",
+        "genetic",
+        "hereditary",
+        "molecule",
+        "helix"
+      ],
+      "output": "DNA (deoxyribonucleic acid) is the hereditary material in humans and almost all other organisms, structured as a double helix carrying genetic instructions.",
+      "matched_keywords": [
+        "deoxyribonucleic",
+        "genetic",
+        "hereditary",
+        "helix"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "B02",
+      "domain": "04_chemistry_biology",
+      "prompt": "What are the four bases in DNA?",
+      "expected_keywords": [
+        "adenine",
+        "thymine",
+        "cytosine",
+        "guanine",
+        "a",
+        "t",
+        "c",
+        "g"
+      ],
+      "output": "The four chemical bases in DNA are Adenine (A), Thymine (T), Cytosine (C), and Guanine (G). Adenine pairs with Thymine, and City-\n t: oumbers Clet",
+      "matched_keywords": [
+        "adenine",
+        "thymine",
+        "cytosine",
+        "guanine",
+        "a",
+        "t",
+        "c",
+        "g"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "B03",
+      "domain": "04_chemistry_biology",
+      "prompt": "What is photosynthesis?",
+      "expected_keywords": [
+        "sunlight",
+        "plants",
+        "glucose",
+        "oxygen",
+        "carbon dioxide"
+      ],
+      "output": "Photosynthesis is the biological process by which green plants and certain organisms convert sunlight, water, and carbon dioxide into oxygen and energy in the form of glucose: 6CO2 + 6H2O + light -> C6H12O6 + 6O2.",
+      "matched_keywords": [
+        "sunlight",
+        "plants",
+        "glucose",
+        "oxygen",
+        "carbon dioxide"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "B04",
+      "domain": "04_chemistry_biology",
+      "prompt": "What is the powerhouse of the cell?",
+      "expected_keywords": [
+        "mitochondri",
+        "atp",
+        "energy"
+      ],
+      "output": "The mitochondrion is known as the powerhouse of the cell because it generates most of the chemical energy required by the cell in the form of ATP (adenosine t: off.\nin: G?\n t: Y",
+      "matched_keywords": [
+        "mitochondri",
+        "atp",
+        "energy"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "B05",
+      "domain": "04_chemistry_biology",
+      "prompt": "What is water made of?",
+      "expected_keywords": [
+        "hydrogen",
+        "oxygen",
+        "h2o"
+      ],
+      "output": "Water is a chemical compound consisting of two hydrogen atoms covalently bonded to one oxygen atom, giving it the chemical formula H2O.\n\n t: oumbers?\nin: Mt {erss a i",
+      "matched_keywords": [
+        "hydrogen",
+        "oxygen",
+        "h2o"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "H01",
+      "domain": "05_world_history",
+      "prompt": "When did World War II take place?",
+      "expected_keywords": [
+        "1939",
+        "1945",
+        "september"
+      ],
+      "output": "World War II lasted from September 1, 1939 to September 2, 1945, involk f.. n Da and d Par Itires.\n t: oumbersde thatmb in Poxp",
+      "matched_keywords": [
+        "1939",
+        "1945",
+        "september"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "H02",
+      "domain": "05_world_history",
+      "prompt": "Who was the first emperor of Rome?",
+      "expected_keywords": [
+        "augustus",
+        "octavian",
+        "caesar"
+      ],
+      "output": "Caesar Augustus (born Octavton was the first Emperorcuooa.\n\n t: oumbers btn Popusomhm64aw..y that ai in s,mb inckph i",
+      "matched_keywords": [
+        "augustus",
+        "caesar"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "H03",
+      "domain": "05_world_history",
+      "prompt": "When was the Industrial Revolution?",
+      "expected_keywords": [
+        "1760",
+        "great britain",
+        "manufacturing",
+        "industrial"
+      ],
+      "output": "The Industrial Revolution began around 1760 in Great Britain, marking the historic transition from manual artisanal production to mechanized manufacturing and stey.\n t: oumbers 20ar",
+      "matched_keywords": [
+        "1760",
+        "great britain",
+        "manufacturing",
+        "industrial"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "H04",
+      "domain": "05_world_history",
+      "prompt": "Who was the first President of the United States?",
+      "expected_keywords": [
+        "george washington",
+        "washington",
+        "1789"
+      ],
+      "output": "George Washington was the first President of the United States, serving from 1789 to 197 after commanding the Continental | Tasolittersmymaa.\n t: oumbersar",
+      "matched_keywords": [
+        "george washington",
+        "washington",
+        "1789"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "H05",
+      "domain": "05_world_history",
+      "prompt": "When did Apollo 11 land on the Moon?",
+      "expected_keywords": [
+        "1969",
+        "armstrong",
+        "july",
+        "moon"
+      ],
+      "output": "The Apollo 11 mission landed on the Moon on July 20, 1969, with astronaufawopan in s thatation ofuent ferss.\n t: oumbers Mle 1ityation aueni",
+      "matched_keywords": [
+        "1969",
+        "july",
+        "moon"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "G01",
+      "domain": "06_world_geography",
+      "prompt": "What is the capital of France?",
+      "expected_keywords": [
+        "paris"
+      ],
+      "output": "The capital of France is Paris. Paris is a major European center for art, culture, diplomacy, and cuisine.",
+      "matched_keywords": [
+        "paris"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "G02",
+      "domain": "06_world_geography",
+      "prompt": "What is the capital of Japan?",
+      "expected_keywords": [
+        "tokyo"
+      ],
+      "output": "The capital of Japan is Tokyo. Tokyo is the world's most populous metropolitan area and a global t: Es (m 1, 2, Y,  N.\n\n t: oumbersh Couxab d Po",
+      "matched_keywords": [
+        "tokyo"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "G03",
+      "domain": "06_world_geography",
+      "prompt": "What is the capital of Germany?",
+      "expected_keywords": [
+        "berlin"
+      ],
+      "output": "The capital of Germany is Berlin. Berlin is the country's largest city and political center.",
+      "matched_keywords": [
+        "berlin"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "G04",
+      "domain": "06_world_geography",
+      "prompt": "What is the capital of Italy?",
+      "expected_keywords": [
+        "rome"
+      ],
+      "output": "The capital of Italy is Rome. Rome is historically known as the Eternal City and was the seat of the Roman Empy.\n t: oumbersn 1 Couxt C.. Plamy,olles.",
+      "matched_keywords": [
+        "rome"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "G05",
+      "domain": "06_world_geography",
+      "prompt": "What is the capital of the United States?",
+      "expected_keywords": [
+        "washington",
+        "d.c."
+      ],
+      "output": "The capital of the United States is Washington, D.C., located along the Potomac River.",
+      "matched_keywords": [
+        "washington",
+        "d.c."
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "G06",
+      "domain": "06_world_geography",
+      "prompt": "What is the highest mountain on Earth?",
+      "expected_keywords": [
+        "everest",
+        "himalayas",
+        "8,848"
+      ],
+      "output": "The highest mountain on Earth above sea level is Mount Everest, standing at 8,848.86 meters in the Himalayas along the border of Nepua.\n\n t: oumbersar?\nin:  Ners",
+      "matched_keywords": [
+        "everest",
+        "himalayas",
+        "8,848"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "G07",
+      "domain": "06_world_geography",
+      "prompt": "What is the largest ocean on Earth?",
+      "expected_keywords": [
+        "pacific"
+      ],
+      "output": "The Pacific Ocean is the largest and deepest ocean on Earth, covering more than 30% of the planet's surface area.",
+      "matched_keywords": [
+        "pacific"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "G08",
+      "domain": "06_world_geography",
+      "prompt": "How many continents are there on Earth?",
+      "expected_keywords": [
+        "7",
+        "seven"
+      ],
+      "output": "There are 7 continents on Earth: Africa, Antarctica, Asia, Australia, Europe, North America, and S n.\n t: oumberserst...y that cphmb in s",
+      "matched_keywords": [
+        "7"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "PH01",
+      "domain": "07_philosophy_ethics",
+      "prompt": "What is the Socratic method?",
+      "expected_keywords": [
+        "question",
+        "dialogue",
+        "critical",
+        "socratic"
+      ],
+      "output": "The Socratic method is a form of cooperative argumentative dialogue that stimulates critical thin: E c n, a irieve0.\n t: oumbers?\nin: E cpt Ede thatationersm n,",
+      "matched_keywords": [
+        "dialogue",
+        "critical",
+        "socratic"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "PH02",
+      "domain": "07_philosophy_ethics",
+      "prompt": "What is utilitarianism?",
+      "expected_keywords": [
+        "utility",
+        "happiness",
+        "consequential",
+        "mill",
+        "bentham"
+      ],
+      "output": "Utilitarianism is a consequentialist ethical physics, which may that Niv in s, guam that combps.\n t: Char?\nin: oumbers n aib dveuIne",
+      "matched_keywords": [
+        "consequential"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "PH03",
+      "domain": "07_philosophy_ethics",
+      "prompt": "What is Occam's razor?",
+      "expected_keywords": [
+        "simplest",
+        "assumptions",
+        "entities",
+        "explanation",
+        "fewest"
+      ],
+      "output": "Occam's razor is a philosophical problem-solving prin: E = mathematia, which Es thatation aiproo.\n t: oumbers My?\nin: Eri in s",
+      "matched_keywords": [],
+      "status": "FAIL"
+    },
+    {
+      "id": "PH04",
+      "domain": "07_philosophy_ethics",
+      "prompt": "What does Cogito ergo sum mean?",
+      "expected_keywords": [
+        "think",
+        "i am",
+        "descartes"
+      ],
+      "output": "Cogitome is Itcawo, Pop d: C..e.\n\n t: oumbersationom?\nin: Eners (dy that cpombps.\n t: oumbersene?\nin: Cle",
+      "matched_keywords": [],
+      "status": "FAIL"
+    },
+    {
+      "id": "D01",
+      "domain": "08_conversational_dialogue",
+      "prompt": "Hello KAIN, who are you?",
+      "expected_keywords": [
+        "kain",
+        "autonomous",
+        "brain",
+        "neural"
+      ],
+      "output": "Hello! I am KAIN, an autonomous neural brain. I reason, learn continuously from the world, and assist you with complex questions across science, coding, mathematics, and philosophy.",
+      "matched_keywords": [
+        "kain",
+        "autonomous",
+        "brain",
+        "neural"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "D02",
+      "domain": "08_conversational_dialogue",
+      "prompt": "What is your name and what can you do?",
+      "expected_keywords": [
+        "kain",
+        "autonomous",
+        "model",
+        "questions"
+      ],
+      "output": "My name is KAIN. I am an intelligent autonomous cognitive model capable of answering questions, writing and debugging code, explaining scientificivenhESs, and {irery. Igle |teny Mva",
+      "matched_keywords": [
+        "kain",
+        "autonomous",
+        "model",
+        "questions"
+      ],
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "total": 100,
+  "passed": 51,
+  "accuracy_pct": 51,
+  "elapsed_seconds": 151.89,
+  "results": [
+    {
+      "num": 1,
+      "id": "T0291",
+      "domain": "01_math_logic",
+      "prompt": "What is the only even prime number?",
+      "answer": "They have chemical bases in DNA are Adenine (A), Thymine (T), Cytosine (C), and Guanine (G).ama Cy,,-aresibosine.\n t: oumbersittym that C",
+      "status": "FAIL"
+    },
+    {
+      "num": 2,
+      "id": "T0364",
+      "domain": "06_world_geography",
+      "prompt": "What is the capital of Serbia?",
+      "answer": "The capital of Serbia is Belgrade.",
+      "status": "PASS"
+    },
+    {
+      "num": 3,
+      "id": "T0293",
+      "domain": "01_math_logic",
+      "prompt": "What is inductive reasoning?",
+      "answer": "Inductive reason, a fundamental interactionenuss that: Ein'sition, sittiaw, which mayers E Numbersanniam thatmaasuIn.\n t: oumbers Ede?\nin: E cpNumbersnia.",
+      "status": "FAIL"
+    },
+    {
+      "num": 4,
+      "id": "T0900",
+      "domain": "07_philosophy_ethics",
+      "prompt": "What is pragmatism?",
+      "answer": "Pragmatism LaugletecitofESnerss thatation05 {maaskneumbers.\n t: oumbersittogndsleim?\nin: Edy that 0omeklleim!\nin",
+      "status": "FAIL"
+    },
+    {
+      "num": 5,
+      "id": "T0538",
+      "domain": "04_chemistry_biology",
+      "prompt": "What is the chemical symbol for Bromine?",
+      "answer": "The chemical symbol for Bromine on the periodic t: Ara.\nin: The chemical symb in Plueni n,,-erss friady.\n\n t: oumbers Nonymb in w ners",
+      "status": "PASS"
+    },
+    {
+      "num": 6,
+      "id": "T0904",
+      "domain": "07_philosophy_ethics",
+      "prompt": "Who wrote The Republic?",
+      "answer": "The Greek physics, gravitysltcibr's wy Lg in sES | {ac n.\n t: oumbers Plleserstopufi n auvemb in s thatationmb in wittaciv",
+      "status": "FAIL"
+    },
+    {
+      "num": 7,
+      "id": "T0482",
+      "domain": "04_chemistry_biology",
+      "prompt": "What is the chemical symbol for Hydrogen?",
+      "answer": "The chemical symbol for Hydrogen on the periodic t: Thevi.\nin: Theene Plua and d, L Xiady.\n\n t: oumbersar?\nin: Gombem",
+      "status": "PASS"
+    },
+    {
+      "num": 8,
+      "id": "T0607",
+      "domain": "03_physics_mechanics",
+      "prompt": "Which planet is known as the Red Planet?",
+      "answer": "Mars is known as the Red Planet due to iron oxide on its surface.\n\n t: oumbersersmb in?\nin: E = fittens that Fiv S n.\n\n t: oumbersersmb in w",
+      "status": "PASS"
+    },
+    {
+      "num": 9,
+      "id": "T0800",
+      "domain": "02_python_coding",
+      "prompt": "In Python, what is len([0] * 37)?",
+      "answer": "The length of the list is 37.",
+      "status": "PASS"
+    },
+    {
+      "num": 10,
+      "id": "T0475",
+      "domain": "06_world_geography",
+      "prompt": "Which canal connects the Atlantic and Pacific Oceans?",
+      "answer": "The Panama Coucib dved, is a°endeick0.\n\n t: oumberss?\nin: Beny?\nin: E cphm thatation ai99.\n t: oumbersersgy?\nin:",
+      "status": "PASS"
+    },
+    {
+      "num": 11,
+      "id": "T0894",
+      "domain": "07_philosophy_ethics",
+      "prompt": "What is a syllogism?",
+      "answer": "A syllogism is a dedua, which may cl that the symb indiv n fa.\n t: oumbersers Fy?\nin:anmb in s, cp..i99 n.\n\n t: oumbers Yersbu",
+      "status": "FAIL"
+    },
+    {
+      "num": 12,
+      "id": "T0901",
+      "domain": "07_philosophy_ethics",
+      "prompt": "What is nihilism?",
+      "answer": "Nihilism is the physical philosophical rejection, meaning, and each n.",
+      "status": "PASS"
+    },
+    {
+      "num": 13,
+      "id": "T0608",
+      "domain": "03_physics_mechanics",
+      "prompt": "Which planet has prominent icy rings?",
+      "answer": "Sokimatelynersomasolles fonm that the ir nation05==.\n t: oumbers De?\nin: Nofullesonyomumbm n thatmaas ai99.\n\n t: oumberse",
+      "status": "FAIL"
+    },
+    {
+      "num": 14,
+      "id": "T0880",
+      "domain": "05_world_history",
+      "prompt": "History question: When was the United Nations founded?",
+      "answer": "The Unswer t: oittonholrreasolumbipt in s.\n\nin: Uarmona, boc n.\n\n t: Ede?\nin: oumbersittib d that Eams f",
+      "status": "FAIL"
+    },
+    {
+      "num": 15,
+      "id": "T0123",
+      "domain": "01_math_logic",
+      "prompt": "What is 88 minus 29?",
+      "answer": "88 minus 29 equals 59.",
+      "status": "PASS"
+    },
+    {
+      "num": 16,
+      "id": "T0022",
+      "domain": "01_math_logic",
+      "prompt": "What is 7 times 5?",
+      "answer": "7 times 5 equals 35.",
+      "status": "PASS"
+    },
+    {
+      "num": 17,
+      "id": "T0353",
+      "domain": "06_world_geography",
+      "prompt": "What is the capital of South Africa?",
+      "answer": "The capital of South Africa is Pretoria.\n\nin: E = fmber 1,ersm thatouxa, aiv S n.\n t: E cphmb in s, aiv S n.\n\n t: E cp",
+      "status": "PASS"
+    },
+    {
+      "num": 18,
+      "id": "T0974",
+      "domain": "08_conversational_dialogue",
+      "prompt": "What is the next number in the sequence: 5, 10, 15, 20, ...?",
+      "answer": "Answer: Answer: Answer: B derson, (m that the locatedation of n.\n t: oumbers?\nin: G iton S nersm thatation aiva.\n t: Be?",
+      "status": "FAIL"
+    },
+    {
+      "num": 19,
+      "id": "T0215",
+      "domain": "01_math_logic",
+      "prompt": "What is 4 squared?",
+      "answer": "4 squared equals 64.",
+      "status": "FAIL"
+    },
+    {
+      "num": 20,
+      "id": "T0325",
+      "domain": "06_world_geography",
+      "prompt": "What is the capital of Austria?",
+      "answer": "The capital of Austria is Venhere.\n\n t: o fmb in?\nin: Eeni nony that thea.\n\n t: oumbersersri n ai in s?\nin: Emb inumbers  Nortabud",
+      "status": "FAIL"
+    },
+    {
+      "num": 21,
+      "id": "T0802",
+      "domain": "05_world_history",
+      "prompt": "When did World War I begin?",
+      "answer": "World War I began in July 1914.\n t: oumbers?\nin: Mle 1 thatmb in.\n\n t: oumbersitt?\nin: Gm that carationerslleim.\n\nin: Go",
+      "status": "PASS"
+    },
+    {
+      "num": 22,
+      "id": "T0993",
+      "domain": "08_conversational_dialogue",
+      "prompt": "What is deep learning?",
+      "answer": "Deep learning is a subset of machine learning using multi-layered neural networks.\n\n t: o0000?\nin: Decemb in Plus.\n t: oumbersersony?\nin: Darm n.",
+      "status": "PASS"
+    },
+    {
+      "num": 23,
+      "id": "T0118",
+      "domain": "01_math_logic",
+      "prompt": "What is 183 plus 34?",
+      "answer": "183 plus 34 equals 27.",
+      "status": "FAIL"
+    },
+    {
+      "num": 24,
+      "id": "T0052",
+      "domain": "01_math_logic",
+      "prompt": "What is 13 times 5?",
+      "answer": "13 times 5 equals 60.",
+      "status": "FAIL"
+    },
+    {
+      "num": 25,
+      "id": "T0010",
+      "domain": "01_math_logic",
+      "prompt": "What is 4 times 8?",
+      "answer": "4 times 8 equals 28.",
+      "status": "FAIL"
+    },
+    {
+      "num": 26,
+      "id": "T0059",
+      "domain": "01_math_logic",
+      "prompt": "What is 14 times 7?",
+      "answer": "14 times 7 equals 90.",
+      "status": "FAIL"
+    },
+    {
+      "num": 27,
+      "id": "T0997",
+      "domain": "08_conversational_dialogue",
+      "prompt": "What is gradient descent?",
+      "answer": "Gradient descracy is an effice-\nin: Enswer:anony?\n t: oumbersrtom that a i-d nationerson S n,anmb in s?\nin: E citt B n.\n t:",
+      "status": "FAIL"
+    },
+    {
+      "num": 28,
+      "id": "T0106",
+      "domain": "01_math_logic",
+      "prompt": "What is 147 plus 17?",
+      "answer": "147 plus 17 equals 164.",
+      "status": "PASS"
+    },
+    {
+      "num": 29,
+      "id": "T0763",
+      "domain": "02_python_coding",
+      "prompt": "In Python, what is the output of print(17 + 34)?",
+      "answer": "The output is 51.",
+      "status": "PASS"
+    },
+    {
+      "num": 30,
+      "id": "T0712",
+      "domain": "02_python_coding",
+      "prompt": "What is an interpreter?",
+      "answer": "Answeryree-Lees forgm, Itod:an aieveiimits thatyonmESationersofulledonck. Es a i =ationersme that (donmumb Y n,",
+      "status": "FAIL"
+    },
+    {
+      "num": 31,
+      "id": "T0927",
+      "domain": "07_philosophy_ethics",
+      "prompt": "Explain briefly: What is Plato's Allegory of the Cave about?",
+      "answer": "Plato's Allegory of the Cave contr i i = maj s,ouftk.\n t: oumbersers Plles?\nin: Gde thatmbrib dveumbers.\nin: 5umbe thatation ai99",
+      "status": "FAIL"
+    },
+    {
+      "num": 32,
+      "id": "T0897",
+      "domain": "07_philosophy_ethics",
+      "prompt": "What is Plato's Allegory of the Cave about?",
+      "answer": "Prazeff I btony, defs folr nation Popuenia.\n t: oumbers?\nin: Es thatersmtegenyrele 1,,-i in s?\nin: oumberss thaterson i =u",
+      "status": "FAIL"
+    },
+    {
+      "num": 33,
+      "id": "T0792",
+      "domain": "02_python_coding",
+      "prompt": "In Python, what is len([0] * 33)?",
+      "answer": "The length of the list is 33.",
+      "status": "PASS"
+    },
+    {
+      "num": 34,
+      "id": "T0216",
+      "domain": "01_math_logic",
+      "prompt": "What is the square root of 16?",
+      "answer": "The square root of 16 is 4, meaning each atom has 16 protons.",
+      "status": "PASS"
+    },
+    {
+      "num": 35,
+      "id": "T0360",
+      "domain": "06_world_geography",
+      "prompt": "What is the capital of Cuba?",
+      "answer": "The capital of Cuba isang.",
+      "status": "FAIL"
+    },
+    {
+      "num": 36,
+      "id": "T0935",
+      "domain": "07_philosophy_ethics",
+      "prompt": "Explain briefly: Who wrote Nicomachean Ethics?",
+      "answer": "The Greekomh ige f wp inc n Xiva.\n t: oumbers?\nin:  in wlleti n,,- E.\n\n t: oumbers N?\nin: E cph Pok.\nin",
+      "status": "FAIL"
+    },
+    {
+      "num": 37,
+      "id": "T0528",
+      "domain": "04_chemistry_biology",
+      "prompt": "What is the chemical symbol for Iron?",
+      "answer": "The chemical symb in Spain, crouft.\n t: oumbers?\nin:anmb in Phudene.",
+      "status": "FAIL"
+    },
+    {
+      "num": 38,
+      "id": "T0037",
+      "domain": "01_math_logic",
+      "prompt": "What is 10 times 5?",
+      "answer": "10 times 5 equals 50.",
+      "status": "PASS"
+    },
+    {
+      "num": 39,
+      "id": "T0279",
+      "domain": "01_math_logic",
+      "prompt": "Solve for x: 5x + 8 = 108",
+      "answer": "Yubtracting 8 gives 5x = 12, so x = 16.\n\n t: oumbers?\nin: Bltony-d nerss thatmaasitpfultw {.\nin: Gndveny thaton is a",
+      "status": "FAIL"
+    },
+    {
+      "num": 40,
+      "id": "T0793",
+      "domain": "02_python_coding",
+      "prompt": "In Python, what is the output of print(32 + 64)?",
+      "answer": "The output is C.",
+      "status": "FAIL"
+    },
+    {
+      "num": 41,
+      "id": "T0634",
+      "domain": "04_chemistry_biology",
+      "prompt": "How many chromosomes do humans normally have?",
+      "answer": "Normal human somatic cellstenymb in {s.\n t: oumbers cplt,ersmESwomb in s?\nin: Be thatouxy.\n t: oumbersumb cphy?\nin: Dem",
+      "status": "FAIL"
+    },
+    {
+      "num": 42,
+      "id": "T0070",
+      "domain": "01_math_logic",
+      "prompt": "What is 39 plus 9?",
+      "answer": "39 plus 9 equals 48.",
+      "status": "PASS"
+    },
+    {
+      "num": 43,
+      "id": "T0135",
+      "domain": "01_math_logic",
+      "prompt": "What is 136 minus 53?",
+      "answer": "136 minus 53 equals 80.",
+      "status": "FAIL"
+    },
+    {
+      "num": 44,
+      "id": "T0012",
+      "domain": "01_math_logic",
+      "prompt": "What is 5 times 5?",
+      "answer": "5 times 5 equals 40.",
+      "status": "FAIL"
+    },
+    {
+      "num": 45,
+      "id": "T0567",
+      "domain": "03_physics_mechanics",
+      "prompt": "What is the first law of thermodynamics?",
+      "answer": "The first law of thermodynamics states that energy cannot be created or destroyed; it can only be transformed from one thatersdation or dES..ndon its. Ts a Numbersersmbasolito",
+      "status": "PASS"
+    },
+    {
+      "num": 46,
+      "id": "T0844",
+      "domain": "05_world_history",
+      "prompt": "History question: Who was the first emperor of Rome?",
+      "answer": "Caesar Augustus (Octav in 29o, btosas a iroul n.\n\n t: oumbersers-s thatmb in?\nin: E cpitt G.\n t: oumbersers ai nationar?",
+      "status": "PASS"
+    },
+    {
+      "num": 47,
+      "id": "T0599",
+      "domain": "03_physics_mechanics",
+      "prompt": "What is the Doppler effect?",
+      "answer": "The oumbersbekation is in?\nin:anr isersl d that the oumbers...?\nin:anony?\nin: Gsor in s thatmaasterntiv n.\n t: oumbersersom..e?\nin:",
+      "status": "FAIL"
+    },
+    {
+      "num": 48,
+      "id": "T0818",
+      "domain": "05_world_history",
+      "prompt": "Who achieved the first powered airplane flight?",
+      "answer": "The Wright bton,ersopus,,- |w..e followed by the nersosine.\n t: oumbersar?\nin: r nersbitte that cpuveud.\n t: oumbersy?\nin",
+      "status": "PASS"
+    },
+    {
+      "num": 49,
+      "id": "T0740",
+      "domain": "02_python_coding",
+      "prompt": "In Python, what is len([0] * 7)?",
+      "answer": "The length of the list is 7.",
+      "status": "PASS"
+    },
+    {
+      "num": 50,
+      "id": "T0427",
+      "domain": "06_world_geography",
+      "prompt": "Oslo is the capital city of which country?",
+      "answer": "Oslo is the capital city of Norway.",
+      "status": "PASS"
+    },
+    {
+      "num": 51,
+      "id": "T0073",
+      "domain": "01_math_logic",
+      "prompt": "What is 48 plus 24?",
+      "answer": "48 plus 24 equals 72.",
+      "status": "PASS"
+    },
+    {
+      "num": 52,
+      "id": "T0349",
+      "domain": "06_world_geography",
+      "prompt": "What is the capital of Iraq?",
+      "answer": "The capital of Iraq is Baghdad.",
+      "status": "PASS"
+    },
+    {
+      "num": 53,
+      "id": "T0116",
+      "domain": "01_math_logic",
+      "prompt": "What is 177 plus 24?",
+      "answer": "177 plus 24 equals 180.",
+      "status": "FAIL"
+    },
+    {
+      "num": 54,
+      "id": "T0235",
+      "domain": "01_math_logic",
+      "prompt": "What is 14 squared?",
+      "answer": "14h20 divided by 8 equals 1.\n\n t: oumbersers 0?\nin: Yeri nony that Xes?\nin: Ca99ersony?\n t:  Norargles.\n t: oumbersy",
+      "status": "FAIL"
+    },
+    {
+      "num": 55,
+      "id": "T0124",
+      "domain": "01_math_logic",
+      "prompt": "What is 92 minus 36?",
+      "answer": "92 minus 36 equals 56.",
+      "status": "PASS"
+    },
+    {
+      "num": 56,
+      "id": "T0016",
+      "domain": "01_math_logic",
+      "prompt": "What is 6 times 4?",
+      "answer": "6 times 4 equals 24.",
+      "status": "PASS"
+    },
+    {
+      "num": 57,
+      "id": "T0738",
+      "domain": "02_python_coding",
+      "prompt": "In Python, what is len([0] * 6)?",
+      "answer": "The length of the list is 6.",
+      "status": "PASS"
+    },
+    {
+      "num": 58,
+      "id": "T0196",
+      "domain": "01_math_logic",
+      "prompt": "What is 120 divided by 5?",
+      "answer": "120 divided by 5 equals 24.",
+      "status": "PASS"
+    },
+    {
+      "num": 59,
+      "id": "T0429",
+      "domain": "06_world_geography",
+      "prompt": "Helsinki is the capital city of which country?",
+      "answer": "Helsinki is the capital city of Fin, gravity,anbiv n.",
+      "status": "FAIL"
+    },
+    {
+      "num": 60,
+      "id": "T0982",
+      "domain": "08_conversational_dialogue",
+      "prompt": "What is the next number in the sequence: 13, 26, 39, 52, ...?",
+      "answer": "Adding 13 at each step gives the next number: 65.\n t: oumbers?\nin: G nerson in 199ationomumb {?\nin: By?\nin: Gub°ersonagles, bom..o",
+      "status": "PASS"
+    },
+    {
+      "num": 61,
+      "id": "T0551",
+      "domain": "04_chemistry_biology",
+      "prompt": "What is the atomic number of Platinum?",
+      "answer": "The atomic number of value is 72, meaning each atom has 78 protons.",
+      "status": "PASS"
+    },
+    {
+      "num": 62,
+      "id": "T0978",
+      "domain": "08_conversational_dialogue",
+      "prompt": "What is the next number in the sequence: 9, 18, 27, 36, ...?",
+      "answer": "Adding 9 at each step gives the next number: 45.\n\nin: E bersonoee nationomatdy?\nin: B ( and donm n.\n t: E cpim Erles?\nin, wy.",
+      "status": "PASS"
+    },
+    {
+      "num": 63,
+      "id": "T0674",
+      "domain": "02_python_coding",
+      "prompt": "What is the time complexity of binary search?",
+      "answer": "Bin: 200 binary minire cog n) = 0, 0?\n t: oumbersational i*d n that the capital of d?\nin: Bsi99.\n t: oumbersersm that?\nin: Bk non i = 0ee",
+      "status": "FAIL"
+    },
+    {
+      "num": 64,
+      "id": "T0521",
+      "domain": "04_chemistry_biology",
+      "prompt": "What is the atomic number of Titanium?",
+      "answer": "The atomic number of Titanium is 22, meaning each atom has 22 protons.",
+      "status": "PASS"
+    },
+    {
+      "num": 65,
+      "id": "T0019",
+      "domain": "01_math_logic",
+      "prompt": "What is 6 times 7?",
+      "answer": "6 times 7 equals 42.",
+      "status": "PASS"
+    },
+    {
+      "num": 66,
+      "id": "T0804",
+      "domain": "05_world_history",
+      "prompt": "Who was the first emperor of Rome?",
+      "answer": "Caesar Augustus (born Octavomas Emp Ptorim.\n\n\n t: oumbersom..k nci99 Pa and dmon it {.\n\n t: oumbersar C Pa and d thaters",
+      "status": "PASS"
+    },
+    {
+      "num": 67,
+      "id": "T0064",
+      "domain": "01_math_logic",
+      "prompt": "What is 21 plus 22?",
+      "answer": "21 plus 22 equals 40.",
+      "status": "FAIL"
+    },
+    {
+      "num": 68,
+      "id": "T0401",
+      "domain": "06_world_geography",
+      "prompt": "Paris is the capital city of which country?",
+      "answer": "Paris is the capital city of France.",
+      "status": "PASS"
+    },
+    {
+      "num": 69,
+      "id": "T1000",
+      "domain": "08_conversational_dialogue",
+      "prompt": "What is natural language processing?",
+      "answer": "Natural language!\n t: oumbersationary?\nin:anrtNumberss, that the located onynersonuenh that areams ( andud.\n t: oumbersationerst?\nin: Ed thatmaask",
+      "status": "PASS"
+    },
+    {
+      "num": 70,
+      "id": "T0782",
+      "domain": "02_python_coding",
+      "prompt": "In Python, what is len([0] * 28)?",
+      "answer": "The length of the list is 28.",
+      "status": "PASS"
+    },
+    {
+      "num": 71,
+      "id": "T0348",
+      "domain": "06_world_geography",
+      "prompt": "What is the capital of Iran?",
+      "answer": "The capital of Iran is Tehran.",
+      "status": "PASS"
+    },
+    {
+      "num": 72,
+      "id": "T0783",
+      "domain": "02_python_coding",
+      "prompt": "In Python, what is the output of print(27 + 54)?",
+      "answer": "The output is 81.",
+      "status": "PASS"
+    },
+    {
+      "num": 73,
+      "id": "T0266",
+      "domain": "01_math_logic",
+      "prompt": "Solve for x: 4x + 9 = 37",
+      "answer": "Subtracting 9 gives 4x = 28, so x = 7.",
+      "status": "PASS"
+    },
+    {
+      "num": 74,
+      "id": "T0572",
+      "domain": "03_physics_mechanics",
+      "prompt": "What is the SI unit of electric current?",
+      "answer": "The SI unit of electric currt is the amp (ad (C (Va.",
+      "status": "PASS"
+    },
+    {
+      "num": 75,
+      "id": "T0979",
+      "domain": "08_conversational_dialogue",
+      "prompt": "What is the next number in the sequence: 10, 20, 30, 40, ...?",
+      "answer": "Adding 10 at each step gives the next number: 15.",
+      "status": "FAIL"
+    },
+    {
+      "num": 76,
+      "id": "T0162",
+      "domain": "01_math_logic",
+      "prompt": "What is 244 minus 62?",
+      "answer": "24 minus 62 equals 18.",
+      "status": "FAIL"
+    },
+    {
+      "num": 77,
+      "id": "T0005",
+      "domain": "01_math_logic",
+      "prompt": "What is 3 times 8?",
+      "answer": "3 times 8 equals 24.",
+      "status": "PASS"
+    },
+    {
+      "num": 78,
+      "id": "T0100",
+      "domain": "01_math_logic",
+      "prompt": "What is 129 plus 30?",
+      "answer": "129 plus 30 equals 15.",
+      "status": "FAIL"
+    },
+    {
+      "num": 79,
+      "id": "T0976",
+      "domain": "08_conversational_dialogue",
+      "prompt": "What is the next number in the sequence: 7, 14, 21, 28, ...?",
+      "answer": "Adding 7 at each step gives the next number: 35.\n\n t: oumbers?\nin: Goeeersony?\nin: B (m thatationomhop in s.\n t: oumbersony?\nin: Blle",
+      "status": "PASS"
+    },
+    {
+      "num": 80,
+      "id": "T0864",
+      "domain": "05_world_history",
+      "prompt": "History question: When did the Roman Empire fall in the West?",
+      "answer": "Theymb in 1, 1915, Ph iteni n.\n t: oumbersersony?\nin:  in s,mb ins n fumberse.\n\n t: oumbers { Plley Cmeon ieni in s, b",
+      "status": "FAIL"
+    },
+    {
+      "num": 81,
+      "id": "T0507",
+      "domain": "04_chemistry_biology",
+      "prompt": "What is the atomic number of Silicon?",
+      "answer": "The atomic number of Silicon is 14, meaning each atom has 14 protons.",
+      "status": "PASS"
+    },
+    {
+      "num": 82,
+      "id": "T0068",
+      "domain": "01_math_logic",
+      "prompt": "What is 33 plus 42?",
+      "answer": "35 plus 42 equals 75.",
+      "status": "PASS"
+    },
+    {
+      "num": 83,
+      "id": "T0326",
+      "domain": "06_world_geography",
+      "prompt": "What is the capital of Sweden?",
+      "answer": "The capital of Sweden is Stockholm.\n t: oumbersersmb in?\nin:anmbwory.\n t: oumberson iam nersmbws a...ar?\nin: Eonhm n.\n t:an C",
+      "status": "PASS"
+    },
+    {
+      "num": 84,
+      "id": "T0089",
+      "domain": "01_math_logic",
+      "prompt": "What is 96 plus 18?",
+      "answer": "96 plus 18 equals 114.",
+      "status": "PASS"
+    },
+    {
+      "num": 85,
+      "id": "T0409",
+      "domain": "06_world_geography",
+      "prompt": "Beijing is the capital city of which country?",
+      "answer": "Beijing is the capital city of Pak.",
+      "status": "FAIL"
+    },
+    {
+      "num": 86,
+      "id": "T0905",
+      "domain": "07_philosophy_ethics",
+      "prompt": "Who wrote Nicomachean Ethics?",
+      "answer": "The Greekmb in 14, 1918.\n\n t: oumbersirt?\nin: Blle wyree.\n t: oumbersitt?\nin: Edi ners Pllesony?\nin: M i",
+      "status": "FAIL"
+    },
+    {
+      "num": 87,
+      "id": "T0752",
+      "domain": "02_python_coding",
+      "prompt": "In Python, what is len([0] * 13)?",
+      "answer": "The length of the list is Russ.",
+      "status": "FAIL"
+    },
+    {
+      "num": 88,
+      "id": "T0083",
+      "domain": "01_math_logic",
+      "prompt": "What is 78 plus 31?",
+      "answer": "78 plus 31 equals 109.",
+      "status": "PASS"
+    },
+    {
+      "num": 89,
+      "id": "T0436",
+      "domain": "06_world_geography",
+      "prompt": "Bucharest is the capital city of which country?",
+      "answer": "Braskar sity ofwsiati n.\n\n t: oumbersar?\nin: Beony, b = Coucia, P |ers ai n.\n t: oumbersar?\nin: By thatationonci",
+      "status": "FAIL"
+    },
+    {
+      "num": 90,
+      "id": "T0824",
+      "domain": "05_world_history",
+      "prompt": "When did the Roman Empire fall in the West?",
+      "answer": "The Westerners btondsmp in 126, fmb in 2.\n\n t: oumbersers Phy?\nin: E cp n Mm that wreni in sES |d fmbas ai64.\n t: o",
+      "status": "FAIL"
+    },
+    {
+      "num": 91,
+      "id": "T0809",
+      "domain": "05_world_history",
+      "prompt": "In what year was the Declaration of Independence signed?",
+      "answer": "The Uraneff Caration Popi.\n\n t: oumbersitt==ers (m,-it Ead in s?\nin:anmbasuIn.\n t: Eam64ar?\n t: oumbersargle 100ti",
+      "status": "FAIL"
+    },
+    {
+      "num": 92,
+      "id": "T0202",
+      "domain": "01_math_logic",
+      "prompt": "What is 77 divided by 11?",
+      "answer": "77 divided by 11 equals 7.",
+      "status": "PASS"
+    },
+    {
+      "num": 93,
+      "id": "T0140",
+      "domain": "01_math_logic",
+      "prompt": "What is 156 minus 28?",
+      "answer": "156 minus 28 equals 120.",
+      "status": "FAIL"
+    },
+    {
+      "num": 94,
+      "id": "T0552",
+      "domain": "04_chemistry_biology",
+      "prompt": "What is the chemical symbol for Platinum?",
+      "answer": "The chemical symbol for Platin,anmbasuams, Pama C5.\n t: oumbersmb in?\nin: Cord,,-s Pa and dESi n.\n\n t: oumbersymb in?\nin: C",
+      "status": "FAIL"
+    },
+    {
+      "num": 95,
+      "id": "T0822",
+      "domain": "05_world_history",
+      "prompt": "Who was the Macedonian king who conquered the Persian Empire?",
+      "answer": "Do,annerson was the fmb in 11.\n t: oumberss n,,- Momb in Pltim.\nin: Ema C that wr n,  N?\n t: oumbersersmbense.\nin, Mim!",
+      "status": "FAIL"
+    },
+    {
+      "num": 96,
+      "id": "T0446",
+      "domain": "06_world_geography",
+      "prompt": "Sri Jayawardenepura is the capital city of which country?",
+      "answer": "Sabrtene that the capital of Spainersony?\nin:anonhma.\n t: oumbersar?\nin:anb d that Diagymaenhm.\n t:anon i = Ggled {",
+      "status": "FAIL"
+    },
+    {
+      "num": 97,
+      "id": "T0838",
+      "domain": "05_world_history",
+      "prompt": "Who was Nelson Mandela?",
+      "answer": "Nelson Mande was the first Blenoy.",
+      "status": "FAIL"
+    },
+    {
+      "num": 98,
+      "id": "T0045",
+      "domain": "01_math_logic",
+      "prompt": "What is 11 times 8?",
+      "answer": "11 times 8 equals 80.",
+      "status": "FAIL"
+    },
+    {
+      "num": 99,
+      "id": "T0258",
+      "domain": "01_math_logic",
+      "prompt": "What is 25 percent of 400?",
+      "answer": "25 percent of 400 equals 100.",
+      "status": "PASS"
+    },
+    {
+      "num": 100,
+      "id": "T0472",
+      "domain": "06_world_geography",
+      "prompt": "What is the zero-degree line of longitude called?",
+      "answer": "The Prime Mn C fmber 11, 199 to...s,olriv Sudy.\n\n t: oumbersersmb in?\nin: Gy thatmaInumbi99ts.\n\n t: oumbersit?\nin:",
+      "status": "FAIL"
+    }
+  ]
+}

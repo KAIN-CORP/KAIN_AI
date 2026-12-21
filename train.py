@@ -32,6 +32,7 @@ from dotenv import load_dotenv
 from examiner import evaluate_language_model
 from network import PRESETS
 from streaming import expand_paths, sample_text
+from training.prepare_data import FORMAT as MEMMAP_FORMAT, load_memmaps
 from training_lock import CheckpointBusyError, CheckpointLock
 
 ROOT = Path(__file__).resolve().parent
@@ -45,10 +46,15 @@ def domain_of(path: str) -> str:
     return os.path.basename(os.path.dirname(os.path.abspath(path))) or "corpus"
 
 
-def _evaluate_validation(brain: AutonomousBrain, paths: List[Path]) -> dict[str, float | None]:
+def _evaluate_validation(brain: AutonomousBrain, paths: List[Path],
+                         token_map=None, document_offsets=None) -> dict[str, float | None]:
     def documents():
-        for path in paths:
-            yield path.read_text(encoding="utf-8")
+        if token_map is not None and document_offsets is not None:
+            for start, end in document_offsets:
+                yield token_map[int(start):int(end)]
+        else:
+            for path in paths:
+                yield path.read_text(encoding="utf-8")
 
     score = evaluate_language_model(brain, documents())
     return {
@@ -109,27 +115,47 @@ def _write_samples(brain: AutonomousBrain, output_path: Path, count: int, seed: 
 
 
 def _train_checkpoint(args, files: List[str], validation_paths: List[Path], log) -> int:
+    train_map = validation_map = memmap_metadata = None
+    if args.memmap_dir is not None:
+        try:
+            train_map, validation_map, memmap_metadata = load_memmaps(args.memmap_dir, args.manifest)
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            log.error("training refused: token memmaps are invalid: %s", exc)
+            return 2
+        if memmap_metadata.get("format") != MEMMAP_FORMAT:
+            log.error("training refused: token memmap format is unsupported")
+            return 2
+
     if os.path.exists(args.checkpoint):
         brain = AutonomousBrain.from_checkpoint(args.checkpoint, device=args.device)
+        if train_map is not None and brain.tokenizer.vocab_size != int(memmap_metadata["tokenizer"]["vocab_size"]):
+            log.error("training refused: byte memmaps require a fresh/base-byte tokenizer checkpoint")
+            return 2
         if args.ontic_monad:
             brain.enable_ontic_monads()
         log.info("resumed from %s at step %d (vocab %d)", args.checkpoint, brain.global_step, brain.model.vocab_size)
     else:
         brain = AutonomousBrain.from_preset(
-            args.preset, device=args.device, seed=args.seed, ontic_monad=args.ontic_monad
+            args.preset, device=args.device, seed=args.seed, ontic_monad=args.ontic_monad,
+            max_vocab_size=259 if train_map is not None else 32768,
         )
         log.info(
             "new '%s' brain on %s: %s parameters",
             args.preset, brain.device, f"{brain.model.num_parameters():,}",
         )
-        sample = sample_text(files, int(args.bootstrap_mb * 1_000_000))
-        brain.bootstrap_tokenizer([sample], target_vocab_size=args.vocab_size, sample_chars=len(sample) + 1)
+        if train_map is None:
+            sample = sample_text(files, int(args.bootstrap_mb * 1_000_000))
+            brain.bootstrap_tokenizer([sample], target_vocab_size=args.vocab_size, sample_chars=len(sample) + 1)
         log.info("vocabulary ready: %d tokens, %s parameters", brain.model.vocab_size, f"{brain.model.num_parameters():,}")
+        # Create a clean checkpoint before the first data segment. Interruption
+        # recovery can then start from a known complete model state.
+        brain.save_checkpoint(args.checkpoint)
 
     # Freeze both merges and novel-character promotion for comparable held-out
     # scores. New-brain bootstrap is drawn only from the manifest train split.
     brain.tokenizer.configure_growth(max_merges_per_expand=0, add_new_chars=False)
-    validation_before = _evaluate_validation(brain, validation_paths)
+    validation_offsets = memmap_metadata["document_offsets"]["validation"] if memmap_metadata else None
+    validation_before = _evaluate_validation(brain, validation_paths, validation_map, validation_offsets)
     train_probe = sample_text(files, min(50_000, max(1, sum(Path(path).stat().st_size for path in files))))
     train_loss_before = brain.evaluate_loss(train_probe)
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
@@ -147,17 +173,35 @@ def _train_checkpoint(args, files: List[str], validation_paths: List[Path], log)
              validation_before["loss"], validation_before["perplexity"], cost_display)
 
     try:
-        for sweep in range(args.passes):
+        start_sweep = 0
+        cursor = brain._data_cursor
+        if cursor:
+            resume_seed = cursor.get("next_seed") if cursor.get("pass_complete") else cursor.get("shuffle_seed")
+            if isinstance(resume_seed, int):
+                candidate = resume_seed - args.seed
+                if 0 <= candidate < args.passes:
+                    start_sweep = candidate
+                    log.info("resuming data pass %d/%d from the saved file cursor", candidate + 1, args.passes)
+        for sweep in range(start_sweep, args.passes):
             log.info("=== pass %d / %d ===", sweep + 1, args.passes)
-            report = brain.feed_files(
-                files,
-                domain=domain_of,
-                shuffle_seed=args.seed + sweep,
-                epochs=args.epochs_per_chunk,
-                chunk_chars=args.chunk_chars,
-                checkpoint_path=args.checkpoint,
-                checkpoint_every=args.save_every,
-            )
+            if train_map is not None:
+                report = brain.feed_token_memmap(
+                    str(Path(args.memmap_dir) / "train.bin"),
+                    chunk_tokens=args.memmap_chunk_tokens,
+                    domain="manifest-train-memmap", shuffle_seed=args.seed + sweep,
+                    epochs=args.epochs_per_chunk,
+                    checkpoint_path=args.checkpoint,
+                )
+            else:
+                report = brain.feed_files(
+                    files,
+                    domain=domain_of,
+                    shuffle_seed=args.seed + sweep,
+                    epochs=args.epochs_per_chunk,
+                    chunk_chars=args.chunk_chars,
+                    checkpoint_path=args.checkpoint,
+                    checkpoint_every=args.save_every,
+                )
             log.info(
                 "pass done: %d updates, %.0f tok/s, loss %.4f -> %.4f, metabolic cost %s",
                 report.steps, report.tokens_per_sec, report.head_mean(10), report.tail_mean(10),
@@ -165,7 +209,7 @@ def _train_checkpoint(args, files: List[str], validation_paths: List[Path], log)
                  if report.mean_metabolic_cost is not None else "disabled"),
             )
             brain.save_checkpoint(args.checkpoint)
-            validation_after_pass = _evaluate_validation(brain, validation_paths)
+            validation_after_pass = _evaluate_validation(brain, validation_paths, validation_map, validation_offsets)
             _append_training_row(args.run_log, {
                 "run_id": run_id, "phase": f"pass_{sweep + 1}", "step": brain.global_step,
                 "train_loss": f"{report.tail_mean(10):.8f}",
@@ -174,7 +218,7 @@ def _train_checkpoint(args, files: List[str], validation_paths: List[Path], log)
                 "parameters": brain.model.num_parameters(),
                 "elapsed_seconds": f"{time.perf_counter() - run_started:.4f}",
             })
-        validation_after = _evaluate_validation(brain, validation_paths)
+        validation_after = _evaluate_validation(brain, validation_paths, validation_map, validation_offsets)
         after_cost = validation_after["metabolic_cost"]
         cost_display = f"{after_cost:.4f}" if after_cost is not None else "disabled"
         log.info(
@@ -185,8 +229,7 @@ def _train_checkpoint(args, files: List[str], validation_paths: List[Path], log)
             cost_display,
         )
     except KeyboardInterrupt:
-        log.warning("interrupted: saving checkpoint before exit")
-        brain.save_checkpoint(args.checkpoint)
+        log.warning("interrupted: resuming from the latest complete-segment checkpoint")
         return 130
 
     print("\n--- sample ---")
@@ -202,6 +245,10 @@ def main() -> int:
     parser.add_argument("--preset", default="base", choices=sorted(PRESETS), help="model size for a NEW brain")
     parser.add_argument("--manifest", type=Path, default=DEFAULT_MANIFEST,
                         help="required hash-pinned train/validation/test manifest (default: manifest.json)")
+    parser.add_argument("--memmap-dir", type=Path,
+                        help="optional directory created by python -m training.prepare_data")
+    parser.add_argument("--memmap-chunk-tokens", type=int, default=65_536,
+                        help="token IDs per streamed memmap chunk")
     parser.add_argument("--data", nargs="+",
                         help="optional compatibility check; must exactly match manifest train files")
     parser.add_argument("--checkpoint", default=str(DEFAULT_CHECKPOINT),
@@ -213,7 +260,7 @@ def main() -> int:
     parser.add_argument("--merges-per-chunk", type=int, default=64,
                         help="new subwords learned per chunk after bootstrap (0 = freeze the vocabulary)")
     parser.add_argument("--bootstrap-mb", type=float, default=20.0, help="MB of text sampled to learn the vocabulary")
-    parser.add_argument("--save-every", type=int, default=20, help="autosave every N chunks")
+    parser.add_argument("--save-every", type=int, default=1, help="autosave every N chunks (1 saves every complete chunk)")
     parser.add_argument("--device", default="cpu",
                         help="training device (CPU by default; request another device explicitly after validating it)")
     parser.add_argument("--seed", type=int, default=1337)
@@ -227,7 +274,7 @@ def main() -> int:
                         help="enable bounded novelty memories and report their measured residual cost")
     args = parser.parse_args()
 
-    if args.passes < 1 or args.epochs_per_chunk < 1 or args.chunk_chars < 1:
+    if args.passes < 1 or args.epochs_per_chunk < 1 or args.chunk_chars < 1 or args.memmap_chunk_tokens < 1:
         parser.error("--passes, --epochs-per-chunk, and --chunk-chars must be >= 1")
     if args.save_every < 0 or args.bootstrap_mb < 0 or args.merges_per_chunk < 0:
         parser.error("--save-every, --bootstrap-mb, and --merges-per-chunk must be >= 0")

@@ -14,13 +14,24 @@ __pycache__/
 **/.env
 data/
 checkpoints/
+checkpoints_backup/
+backups/
 *.pt
 *.pth
+*.ptl
 *.bin
 *.safetensors
+*.zip
+*.wav
+*.db
+*.log
 loss.png
 mastery_progress.png
 tutor_log.csv
 VERIFY_RESULT.json
 .fresh_clone_audit/
+KAIN_STATE/captures/
+KAIN_STATE/self_improve/
+workspace/sandbox/
+KAIN_AI/
 

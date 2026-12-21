@@ -1,8 +1,0 @@
-{
-  "initial_loss": 2.811540365219116,
-  "final_loss": 0.00155819917563349,
-  "loss_ratio": 0.0005542154738056029,
-  "steps": 120,
-  "elapsed_seconds": 0.27334500000051776,
-  "parameter_count": 26496
-}

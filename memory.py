@@ -75,10 +75,16 @@ class TrainConfig:
     def preset(cls, name: str, **overrides: Any) -> "TrainConfig":
         """Training recipe matched to ``BrainConfig.preset(name)``."""
         recipes: Dict[str, Dict[str, Any]] = {
+            "S": dict(batch_size=1, grad_accum_steps=4, learning_rate=3e-4, min_learning_rate=3e-5,
+                      warmup_steps=10, cycle_steps=2000, replay_capacity=2048, log_every=10,
+                      use_amp=True),
             "tiny": dict(batch_size=8, grad_accum_steps=1, learning_rate=1.5e-3, min_learning_rate=1.5e-4,
                          warmup_steps=10, cycle_steps=400, replay_capacity=512, log_every=20),
             "small": dict(batch_size=32, grad_accum_steps=2, learning_rate=1e-3, min_learning_rate=1e-4,
                           warmup_steps=200, cycle_steps=10000, replay_capacity=20000, log_every=50),
+            "50m": dict(batch_size=4, grad_accum_steps=2, learning_rate=3e-4, min_learning_rate=3e-5,
+                        warmup_steps=10, cycle_steps=2000, replay_capacity=2048, log_every=10,
+                        use_amp=True),
             "base": dict(batch_size=16, grad_accum_steps=8, learning_rate=6e-4, min_learning_rate=6e-5,
                          warmup_steps=500, cycle_steps=30000, replay_capacity=50000, log_every=50),
             "large": dict(batch_size=8, grad_accum_steps=32, learning_rate=3e-4, min_learning_rate=3e-5,
@@ -554,7 +560,9 @@ class LossEngine:
                 if torch.is_tensor(value) and value.dim() > 0 and value.shape != param.shape:
                     padded = torch.zeros_like(param)
                     rows = min(value.size(0), param.size(0))
-                    padded[:rows] = value[:rows]
+                    # Checkpoint tensors load on CPU while the model may live on
+                    # XPU/CUDA, so move the rows onto the parameter's device.
+                    padded[:rows] = value[:rows].to(device=padded.device, dtype=padded.dtype)
                     state[key] = padded
 
     def _autocast(self) -> ContextManager[Any]:
@@ -620,3 +628,7 @@ class LossEngine:
     def load_state_dict(self, state: Dict[str, Any]) -> None:
         self.optimizer.load_state_dict(state["optimizer"])
         self.scheduler.load_state_dict(state["scheduler"])
+        # A checkpoint may have been written before the vocabulary grew; its
+        # Adam moment buffers are then too small and the first optimizer step
+        # crashes. Reconcile them (zero-padded) before any training happens.
+        self.on_parameters_resized()

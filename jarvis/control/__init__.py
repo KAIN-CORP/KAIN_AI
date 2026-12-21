@@ -1,2 +1,0 @@
-"""Bounded device-control loops."""
-

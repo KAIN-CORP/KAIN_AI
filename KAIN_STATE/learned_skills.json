@@ -1,0 +1,7 @@
+{
+  "Timsort": {
+    "summary": "Python uses Timsort, a hybrid merge/insertion sort with O(n log n) worst case.",
+    "source": "Python Docs",
+    "learned_at": "2026-12-08 19:26:02"
+  }
+}

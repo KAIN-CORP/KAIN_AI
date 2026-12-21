@@ -1,0 +1,20 @@
+{"ts": "2026-11-25T15:40:42", "intent": "get_volume", "args": {}, "reason": "'AudioDevice' object has no attribute 'Activate'"}
+{"ts": "2026-11-25T15:40:42", "intent": "get_volume", "args": {}, "reason": "'AudioDevice' object has no attribute 'Activate'"}
+{"ts": "2026-11-25T15:40:42", "intent": "set_volume", "args": {"level": 30}, "reason": "'AudioDevice' object has no attribute 'Activate'"}
+{"ts": "2026-11-25T15:40:43", "intent": "set_volume", "args": {"level": 50}, "reason": "'AudioDevice' object has no attribute 'Activate'"}
+{"ts": "2026-11-25T15:40:43", "intent": "set_volume", "args": {"level": 70}, "reason": "'AudioDevice' object has no attribute 'Activate'"}
+{"ts": "2026-11-25T15:40:43", "intent": "mute", "args": {"mute": true}, "reason": "'AudioDevice' object has no attribute 'Activate'"}
+{"ts": "2026-11-25T15:40:43", "intent": "mute", "args": {"mute": false}, "reason": "'AudioDevice' object has no attribute 'Activate'"}
+{"ts": "2026-11-25T15:40:43", "intent": "set_volume", "args": {"level": 50}, "reason": "'AudioDevice' object has no attribute 'Activate'"}
+{"ts": "2026-11-25T15:40:59", "intent": "open_app", "args": {"name": "nonexistent_xyz_app_999"}, "reason": "could not find or verify 'nonexistent_xyz_app_999' in Start Menu, installed apps, or AppsFolder"}
+{"ts": "2026-11-25T15:40:59", "intent": "unknown_intent_xyz", "args": {}, "reason": "unknown intent 'unknown_intent_xyz'"}
+{"ts": "2026-11-25T16:17:02", "intent": "get_brightness", "args": {}, "reason": "Command '['powershell', '-NoProfile', '-Command', '(Get-CimInstance -Namespace root/WMI -ClassName WmiMonitorBrightness).CurrentBrightness']' timed out after -2122.5 seconds"}
+{"ts": "2026-11-25T16:17:12", "intent": "open_app", "args": {"name": "nonexistent_xyz_app_999"}, "reason": "could not find or verify 'nonexistent_xyz_app_999' in Start Menu, installed apps, or AppsFolder"}
+{"ts": "2026-11-25T16:17:12", "intent": "unknown_intent_xyz", "args": {}, "reason": "unknown intent 'unknown_intent_xyz'"}
+{"ts": "2026-11-25T16:17:35", "intent": "open_app", "args": {"name": "nonexistent_xyz_app_999"}, "reason": "could not find or verify 'nonexistent_xyz_app_999' in Start Menu, installed apps, or AppsFolder"}
+{"ts": "2026-11-25T16:17:35", "intent": "unknown_intent_xyz", "args": {}, "reason": "unknown intent 'unknown_intent_xyz'"}
+{"ts": "2026-12-06T21:56:25", "intent": "wifi_status", "args": {}, "reason": "Command '['powershell', '-NoProfile', '-Command', \"Get-NetAdapter -Name '*Wi-Fi*' -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty Status\"]' timed out after 6 seconds"}
+{"ts": "2026-12-06T21:56:36", "intent": "open_app", "args": {"name": "nonexistent_xyz_app_999"}, "reason": "could not find or verify 'nonexistent_xyz_app_999' in Start Menu, installed apps, or AppsFolder"}
+{"ts": "2026-12-06T21:56:36", "intent": "unknown_intent_xyz", "args": {}, "reason": "unknown intent 'unknown_intent_xyz'"}
+{"ts": "2026-12-06T21:57:38", "intent": "open_app", "args": {"name": "nonexistent_xyz_app_999"}, "reason": "could not find or verify 'nonexistent_xyz_app_999' in Start Menu, installed apps, or AppsFolder"}
+{"ts": "2026-12-06T21:57:38", "intent": "unknown_intent_xyz", "args": {}, "reason": "unknown intent 'unknown_intent_xyz'"}

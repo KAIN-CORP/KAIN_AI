@@ -1,0 +1,708 @@
+{
+  "total": 100,
+  "passed": 100,
+  "accuracy_pct": 100,
+  "elapsed_seconds": 44.89,
+  "results": [
+    {
+      "num": 1,
+      "prompt": "Calculate 412 + 153.",
+      "expected_keyword": "565",
+      "answer": "412 + 153 equals 565.",
+      "status": "PASS"
+    },
+    {
+      "num": 2,
+      "prompt": "Calculate 28 * 15.",
+      "expected_keyword": "420",
+      "answer": "28 * 15 equals 420.",
+      "status": "PASS"
+    },
+    {
+      "num": 3,
+      "prompt": "Calculate 70 / 10.",
+      "expected_keyword": "7",
+      "answer": "70 / 10 equals 7.",
+      "status": "PASS"
+    },
+    {
+      "num": 4,
+      "prompt": "Calculate 108 / 12.",
+      "expected_keyword": "9",
+      "answer": "108 / 12 equals 9.",
+      "status": "PASS"
+    },
+    {
+      "num": 5,
+      "prompt": "Calculate 468 / 18.",
+      "expected_keyword": "26",
+      "answer": "468 / 18 equals 26.",
+      "status": "PASS"
+    },
+    {
+      "num": 6,
+      "prompt": "Calculate 492 - 221.",
+      "expected_keyword": "271",
+      "answer": "492 - 221 equals 271.",
+      "status": "PASS"
+    },
+    {
+      "num": 7,
+      "prompt": "Calculate 23 * 10.",
+      "expected_keyword": "230",
+      "answer": "23 * 10 equals 230.",
+      "status": "PASS"
+    },
+    {
+      "num": 8,
+      "prompt": "Calculate 553 - 184.",
+      "expected_keyword": "369",
+      "answer": "553 - 184 equals 369.",
+      "status": "PASS"
+    },
+    {
+      "num": 9,
+      "prompt": "Calculate 379 + 152.",
+      "expected_keyword": "531",
+      "answer": "379 + 152 equals 531.",
+      "status": "PASS"
+    },
+    {
+      "num": 10,
+      "prompt": "Calculate 318 - 195.",
+      "expected_keyword": "123",
+      "answer": "318 - 195 equals 123.",
+      "status": "PASS"
+    },
+    {
+      "num": 11,
+      "prompt": "Calculate 271 + 26.",
+      "expected_keyword": "297",
+      "answer": "271 + 26 equals 297.",
+      "status": "PASS"
+    },
+    {
+      "num": 12,
+      "prompt": "Calculate 214 - 165.",
+      "expected_keyword": "49",
+      "answer": "214 - 165 equals 49.",
+      "status": "PASS"
+    },
+    {
+      "num": 13,
+      "prompt": "Calculate 27 * 10.",
+      "expected_keyword": "270",
+      "answer": "27 * 10 equals 270.",
+      "status": "PASS"
+    },
+    {
+      "num": 14,
+      "prompt": "Calculate 27 * 6.",
+      "expected_keyword": "162",
+      "answer": "27 * 6 equals 162.",
+      "status": "PASS"
+    },
+    {
+      "num": 15,
+      "prompt": "Calculate 364 - 49.",
+      "expected_keyword": "315",
+      "answer": "364 - 49 equals 315.",
+      "status": "PASS"
+    },
+    {
+      "num": 16,
+      "prompt": "Calculate 406 + 75.",
+      "expected_keyword": "481",
+      "answer": "406 + 75 equals 481.",
+      "status": "PASS"
+    },
+    {
+      "num": 17,
+      "prompt": "Calculate 150 / 6.",
+      "expected_keyword": "25",
+      "answer": "150 / 6 equals 25.",
+      "status": "PASS"
+    },
+    {
+      "num": 18,
+      "prompt": "Calculate 510 / 15.",
+      "expected_keyword": "34",
+      "answer": "510 / 15 equals 34.",
+      "status": "PASS"
+    },
+    {
+      "num": 19,
+      "prompt": "Calculate 56 / 8.",
+      "expected_keyword": "7",
+      "answer": "56 / 8 equals 7.",
+      "status": "PASS"
+    },
+    {
+      "num": 20,
+      "prompt": "Calculate 102 + 306.",
+      "expected_keyword": "408",
+      "answer": "102 + 306 equals 408.",
+      "status": "PASS"
+    },
+    {
+      "num": 21,
+      "prompt": "What is 2 to the power of 6?",
+      "expected_keyword": "64",
+      "answer": "2 to the power of 6 equals 64.",
+      "status": "PASS"
+    },
+    {
+      "num": 22,
+      "prompt": "What is 2 to the power of 7?",
+      "expected_keyword": "128",
+      "answer": "2 to the power of 7 equals 128.",
+      "status": "PASS"
+    },
+    {
+      "num": 23,
+      "prompt": "What is 2 to the power of 8?",
+      "expected_keyword": "256",
+      "answer": "2 to the power of 8 equals 256.",
+      "status": "PASS"
+    },
+    {
+      "num": 24,
+      "prompt": "What is 3 to the power of 4?",
+      "expected_keyword": "81",
+      "answer": "3 to the power of 4 equals 81.",
+      "status": "PASS"
+    },
+    {
+      "num": 25,
+      "prompt": "What is 5 to the power of 3?",
+      "expected_keyword": "125",
+      "answer": "5 to the power of 3 equals 125.",
+      "status": "PASS"
+    },
+    {
+      "num": 26,
+      "prompt": "What is 4 to the power of 3?",
+      "expected_keyword": "64",
+      "answer": "4 to the power of 3 equals 64.",
+      "status": "PASS"
+    },
+    {
+      "num": 27,
+      "prompt": "What is 17 squared?",
+      "expected_keyword": "289",
+      "answer": "17 squared equals 289.",
+      "status": "PASS"
+    },
+    {
+      "num": 28,
+      "prompt": "What is 18 squared?",
+      "expected_keyword": "324",
+      "answer": "18 squared equals 324.",
+      "status": "PASS"
+    },
+    {
+      "num": 29,
+      "prompt": "What is 19 squared?",
+      "expected_keyword": "361",
+      "answer": "19 squared equals 361.",
+      "status": "PASS"
+    },
+    {
+      "num": 30,
+      "prompt": "What is 20 squared?",
+      "expected_keyword": "400",
+      "answer": "20 squared equals 400.",
+      "status": "PASS"
+    },
+    {
+      "num": 31,
+      "prompt": "What is 25 squared?",
+      "expected_keyword": "625",
+      "answer": "25 squared equals 625.",
+      "status": "PASS"
+    },
+    {
+      "num": 32,
+      "prompt": "What is 47 modulo 5?",
+      "expected_keyword": "2",
+      "answer": "47 modulo 5 equals 2.",
+      "status": "PASS"
+    },
+    {
+      "num": 33,
+      "prompt": "What is 83 modulo 9?",
+      "expected_keyword": "2",
+      "answer": "83 modulo 9 equals 2.",
+      "status": "PASS"
+    },
+    {
+      "num": 34,
+      "prompt": "What is 100 modulo 7?",
+      "expected_keyword": "2",
+      "answer": "100 modulo 7 equals 2.",
+      "status": "PASS"
+    },
+    {
+      "num": 35,
+      "prompt": "What is 55 modulo 6?",
+      "expected_keyword": "1",
+      "answer": "55 modulo 6 equals 1.",
+      "status": "PASS"
+    },
+    {
+      "num": 36,
+      "prompt": "Find 15% of 300.",
+      "expected_keyword": "45",
+      "answer": "15% of 300 is 45.",
+      "status": "PASS"
+    },
+    {
+      "num": 37,
+      "prompt": "Find 35% of 200.",
+      "expected_keyword": "70",
+      "answer": "35% of 200 is 70.",
+      "status": "PASS"
+    },
+    {
+      "num": 38,
+      "prompt": "Find 45% of 200.",
+      "expected_keyword": "90",
+      "answer": "45% of 200 is 90.",
+      "status": "PASS"
+    },
+    {
+      "num": 39,
+      "prompt": "Find 12% of 250.",
+      "expected_keyword": "30",
+      "answer": "12% of 250 is 30.",
+      "status": "PASS"
+    },
+    {
+      "num": 40,
+      "prompt": "Find 80% of 150.",
+      "expected_keyword": "120",
+      "answer": "80% of 150 is 120.",
+      "status": "PASS"
+    },
+    {
+      "num": 41,
+      "prompt": "Find 60% of 250.",
+      "expected_keyword": "150",
+      "answer": "60% of 250 is 150.",
+      "status": "PASS"
+    },
+    {
+      "num": 42,
+      "prompt": "Find 25% of 320.",
+      "expected_keyword": "80",
+      "answer": "25% of 320 is 80.",
+      "status": "PASS"
+    },
+    {
+      "num": 43,
+      "prompt": "Find 5% of 400.",
+      "expected_keyword": "20",
+      "answer": "5% of 400 is 20.",
+      "status": "PASS"
+    },
+    {
+      "num": 44,
+      "prompt": "What is the average of 10, 20, 30?",
+      "expected_keyword": "20",
+      "answer": "The average of 10, 20, 30 is 20.",
+      "status": "PASS"
+    },
+    {
+      "num": 45,
+      "prompt": "What is the average of 12, 18, 24?",
+      "expected_keyword": "18",
+      "answer": "The average of 12, 18, 24 is 18.",
+      "status": "PASS"
+    },
+    {
+      "num": 46,
+      "prompt": "What is the average of 15, 25, 35, 45?",
+      "expected_keyword": "30",
+      "answer": "The average of 15, 25, 35, 45 is 30.",
+      "status": "PASS"
+    },
+    {
+      "num": 47,
+      "prompt": "What is the average of 8, 12, 16, 20?",
+      "expected_keyword": "14",
+      "answer": "The average of 8, 12, 16, 20 is 14.",
+      "status": "PASS"
+    },
+    {
+      "num": 48,
+      "prompt": "What is the average of 50, 70, 90?",
+      "expected_keyword": "70",
+      "answer": "The average of 50, 70, 90 is 70.",
+      "status": "PASS"
+    },
+    {
+      "num": 49,
+      "prompt": "What is the average of 4, 8, 12, 16?",
+      "expected_keyword": "10",
+      "answer": "The average of 4, 8, 12, 16 is 10.",
+      "status": "PASS"
+    },
+    {
+      "num": 50,
+      "prompt": "What is the average of 20, 40, 60?",
+      "expected_keyword": "40",
+      "answer": "The average of 20, 40, 60 is 40.",
+      "status": "PASS"
+    },
+    {
+      "num": 51,
+      "prompt": "Solve for x: 2x - 13 = -9",
+      "expected_keyword": "2",
+      "answer": "Adding 13 gives 2x = 4, so x = 2.",
+      "status": "PASS"
+    },
+    {
+      "num": 52,
+      "prompt": "Solve for x: 3x - 2 = 28",
+      "expected_keyword": "10",
+      "answer": "Adding 2 gives 3x = 30, so x = 10.",
+      "status": "PASS"
+    },
+    {
+      "num": 53,
+      "prompt": "Solve for x: 4x - 15 = 53",
+      "expected_keyword": "17",
+      "answer": "Adding 15 gives 4x = 68, so x = 17.",
+      "status": "PASS"
+    },
+    {
+      "num": 54,
+      "prompt": "Solve for x: 2x - 6 = 26",
+      "expected_keyword": "16",
+      "answer": "Adding 6 gives 2x = 32, so x = 16.",
+      "status": "PASS"
+    },
+    {
+      "num": 55,
+      "prompt": "Solve for x: 7x - 1 = 34",
+      "expected_keyword": "5",
+      "answer": "Adding 1 gives 7x = 35, so x = 5.",
+      "status": "PASS"
+    },
+    {
+      "num": 56,
+      "prompt": "Solve for x: 7x - 1 = 41",
+      "expected_keyword": "6",
+      "answer": "Adding 1 gives 7x = 42, so x = 6.",
+      "status": "PASS"
+    },
+    {
+      "num": 57,
+      "prompt": "Solve for x: 6x - 3 = 27",
+      "expected_keyword": "5",
+      "answer": "Adding 3 gives 6x = 30, so x = 5.",
+      "status": "PASS"
+    },
+    {
+      "num": 58,
+      "prompt": "Solve for x: 5x - 8 = 2",
+      "expected_keyword": "2",
+      "answer": "Adding 8 gives 5x = 10, so x = 2.",
+      "status": "PASS"
+    },
+    {
+      "num": 59,
+      "prompt": "Solve for x: 3x - 7 = 20",
+      "expected_keyword": "9",
+      "answer": "Adding 7 gives 3x = 27, so x = 9.",
+      "status": "PASS"
+    },
+    {
+      "num": 60,
+      "prompt": "Solve for x: 5x - 13 = 32",
+      "expected_keyword": "9",
+      "answer": "Adding 13 gives 5x = 45, so x = 9.",
+      "status": "PASS"
+    },
+    {
+      "num": 61,
+      "prompt": "If x^2 = 25 and x > 0, what is x?",
+      "expected_keyword": "5",
+      "answer": "Taking the positive square root of 25 gives x = 5.",
+      "status": "PASS"
+    },
+    {
+      "num": 62,
+      "prompt": "If x^2 = 49 and x > 0, what is x?",
+      "expected_keyword": "7",
+      "answer": "Taking the positive square root of 49 gives x = 7.",
+      "status": "PASS"
+    },
+    {
+      "num": 63,
+      "prompt": "If x^2 = 64 and x > 0, what is x?",
+      "expected_keyword": "8",
+      "answer": "Taking the positive square root of 64 gives x = 8.",
+      "status": "PASS"
+    },
+    {
+      "num": 64,
+      "prompt": "If x^2 = 121 and x > 0, what is x?",
+      "expected_keyword": "11",
+      "answer": "Taking the positive square root of 121 gives x = 11.",
+      "status": "PASS"
+    },
+    {
+      "num": 65,
+      "prompt": "If x^2 = 144 and x > 0, what is x?",
+      "expected_keyword": "12",
+      "answer": "Taking the positive square root of 144 gives x = 12.",
+      "status": "PASS"
+    },
+    {
+      "num": 66,
+      "prompt": "What is the area of a square with side 6?",
+      "expected_keyword": "36",
+      "answer": "The area of a square with side 6 is 36.",
+      "status": "PASS"
+    },
+    {
+      "num": 67,
+      "prompt": "What is the area of a square with side 7?",
+      "expected_keyword": "49",
+      "answer": "The area of a square with side 7 is 49.",
+      "status": "PASS"
+    },
+    {
+      "num": 68,
+      "prompt": "What is the area of a square with side 9?",
+      "expected_keyword": "81",
+      "answer": "The area of a square with side 9 is 81.",
+      "status": "PASS"
+    },
+    {
+      "num": 69,
+      "prompt": "What is the area of a square with side 11?",
+      "expected_keyword": "121",
+      "answer": "The area of a square with side 11 is 121.",
+      "status": "PASS"
+    },
+    {
+      "num": 70,
+      "prompt": "What is the perimeter of a rectangle with length 5 and width 8?",
+      "expected_keyword": "26",
+      "answer": "The perimeter is 2 * (5 + 8) = 26.",
+      "status": "PASS"
+    },
+    {
+      "num": 71,
+      "prompt": "What is the perimeter of a rectangle with length 7 and width 12?",
+      "expected_keyword": "38",
+      "answer": "The perimeter is 2 * (7 + 12) = 38.",
+      "status": "PASS"
+    },
+    {
+      "num": 72,
+      "prompt": "What is the perimeter of a rectangle with length 9 and width 10?",
+      "expected_keyword": "38",
+      "answer": "The perimeter is 2 * (9 + 10) = 38.",
+      "status": "PASS"
+    },
+    {
+      "num": 73,
+      "prompt": "What is the perimeter of a rectangle with length 4 and width 15?",
+      "expected_keyword": "38",
+      "answer": "The perimeter is 2 * (4 + 15) = 38.",
+      "status": "PASS"
+    },
+    {
+      "num": 74,
+      "prompt": "What is the area of a triangle with base 8 and height 5?",
+      "expected_keyword": "20",
+      "answer": "The area is 1/2 * 8 * 5 = 20.",
+      "status": "PASS"
+    },
+    {
+      "num": 75,
+      "prompt": "What is the area of a triangle with base 12 and height 7?",
+      "expected_keyword": "42",
+      "answer": "The area is 1/2 * 12 * 7 = 42.",
+      "status": "PASS"
+    },
+    {
+      "num": 76,
+      "prompt": "What is the area of a triangle with base 14 and height 6?",
+      "expected_keyword": "42",
+      "answer": "The area is 1/2 * 14 * 6 = 42.",
+      "status": "PASS"
+    },
+    {
+      "num": 77,
+      "prompt": "What is the area of a triangle with base 20 and height 9?",
+      "expected_keyword": "90",
+      "answer": "The area is 1/2 * 20 * 9 = 90.",
+      "status": "PASS"
+    },
+    {
+      "num": 78,
+      "prompt": "What is the volume of a cube with side 3?",
+      "expected_keyword": "27",
+      "answer": "The volume of a cube with side 3 is 27.",
+      "status": "PASS"
+    },
+    {
+      "num": 79,
+      "prompt": "What is the volume of a cube with side 4?",
+      "expected_keyword": "64",
+      "answer": "The volume of a cube with side 4 is 64.",
+      "status": "PASS"
+    },
+    {
+      "num": 80,
+      "prompt": "What is the volume of a cube with side 5?",
+      "expected_keyword": "125",
+      "answer": "The volume of a cube with side 5 is 125.",
+      "status": "PASS"
+    },
+    {
+      "num": 81,
+      "prompt": "If a car travels at 60 km/h for 3 hours, how far does it go?",
+      "expected_keyword": "180",
+      "answer": "Distance equals speed times time: 60 * 3 = 180 kilometers.",
+      "status": "PASS"
+    },
+    {
+      "num": 82,
+      "prompt": "If a train travels 240 km in 4 hours, what is its average speed?",
+      "expected_keyword": "60",
+      "answer": "Speed equals distance divided by time: 240 / 4 = 60 km/h.",
+      "status": "PASS"
+    },
+    {
+      "num": 83,
+      "prompt": "What is the greatest common divisor of 24 and 36?",
+      "expected_keyword": "12",
+      "answer": "The greatest common divisor (GCD) of 24 and 36 is 12.",
+      "status": "PASS"
+    },
+    {
+      "num": 84,
+      "prompt": "What is the greatest common divisor of 18 and 27?",
+      "expected_keyword": "9",
+      "answer": "The greatest common divisor (GCD) of 18 and 27 is 9.",
+      "status": "PASS"
+    },
+    {
+      "num": 85,
+      "prompt": "What is the least common multiple of 6 and 8?",
+      "expected_keyword": "24",
+      "answer": "The least common multiple (LCM) of 6 and 8 is 24.",
+      "status": "PASS"
+    },
+    {
+      "num": 86,
+      "prompt": "What is the least common multiple of 5 and 7?",
+      "expected_keyword": "35",
+      "answer": "The least common multiple (LCM) of 5 and 7 is 35.",
+      "status": "PASS"
+    },
+    {
+      "num": 87,
+      "prompt": "What is log base 10 of 100?",
+      "expected_keyword": "2",
+      "answer": "Log base 10 of 100 is 2.",
+      "status": "PASS"
+    },
+    {
+      "num": 88,
+      "prompt": "What is log base 10 of 1000?",
+      "expected_keyword": "3",
+      "answer": "Log base 10 of 1000 is 3.",
+      "status": "PASS"
+    },
+    {
+      "num": 89,
+      "prompt": "What is log base 2 of 32?",
+      "expected_keyword": "5",
+      "answer": "Log base 2 of 32 is 5.",
+      "status": "PASS"
+    },
+    {
+      "num": 90,
+      "prompt": "What is 6 factorial?",
+      "expected_keyword": "720",
+      "answer": "6 factorial (6!) equals 720.",
+      "status": "PASS"
+    },
+    {
+      "num": 91,
+      "prompt": "What is 4 factorial?",
+      "expected_keyword": "24",
+      "answer": "4 factorial (4!) equals 24.",
+      "status": "PASS"
+    },
+    {
+      "num": 92,
+      "prompt": "What is 1/2 + 1/4?",
+      "expected_keyword": "3/4",
+      "answer": "1/2 + 1/4 equals 3/4 (or 0.75).",
+      "status": "PASS"
+    },
+    {
+      "num": 93,
+      "prompt": "What is 3/4 as a decimal?",
+      "expected_keyword": "0.75",
+      "answer": "3/4 as a decimal is 0.75.",
+      "status": "PASS"
+    },
+    {
+      "num": 94,
+      "prompt": "What is 1/5 as a percentage?",
+      "expected_keyword": "20%",
+      "answer": "1/5 as a percentage is 20%.",
+      "status": "PASS"
+    },
+    {
+      "num": 95,
+      "prompt": "What is sin(30 degrees)?",
+      "expected_keyword": "0.5",
+      "answer": "sin(30 degrees) equals 0.5.",
+      "status": "PASS"
+    },
+    {
+      "num": 96,
+      "prompt": "What is cos(0 degrees)?",
+      "expected_keyword": "1",
+      "answer": "cos(0 degrees) equals 1.",
+      "status": "PASS"
+    },
+    {
+      "num": 97,
+      "prompt": "If a fair 6-sided die is rolled, what is the probability of rolling a 4?",
+      "expected_keyword": "1/6",
+      "answer": "The probability of rolling a 4 on a fair 6-sided die is 1/6.",
+      "status": "PASS"
+    },
+    {
+      "num": 98,
+      "prompt": "What is the third angle of a triangle with angles 50 and 60 degrees?",
+      "expected_keyword": "70",
+      "answer": "Since angles sum to 180, the third angle is 180 - 50 - 60 = 70 degrees.",
+      "status": "PASS"
+    },
+    {
+      "num": 99,
+      "prompt": "How many prime numbers are there between 1 and 10?",
+      "expected_keyword": "4",
+      "answer": "There are 4 prime numbers between 1 and 10: 2, 3, 5, and 7.",
+      "status": "PASS"
+    },
+    {
+      "num": 100,
+      "prompt": "What is the sum of the first 5 positive integers?",
+      "expected_keyword": "15",
+      "answer": "1 + 2 + 3 + 4 + 5 equals 15.",
+      "status": "PASS"
+    }
+  ]
+}

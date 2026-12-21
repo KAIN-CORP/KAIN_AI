@@ -103,11 +103,11 @@ class LearnableMockStudent:
 class BrainStudent:
     """Adapter that teaches and queries the project's random-init Transformer."""
 
-    def __init__(self, checkpoint: Path, *, seed: int = 1337) -> None:
+    def __init__(self, checkpoint: Path | None, *, seed: int = 1337) -> None:
         from core import AutonomousBrain
 
         self.checkpoint = checkpoint
-        if checkpoint.exists():
+        if checkpoint is not None and checkpoint.exists():
             self.brain = AutonomousBrain.from_checkpoint(str(checkpoint), device="cpu")
         else:
             self.brain = AutonomousBrain.from_preset(
@@ -148,6 +148,22 @@ def load_curriculum(path: Path = DEFAULT_CURRICULUM) -> list[Topic]:
     if not result:
         raise ValueError("curriculum must have at least one topic")
     return result
+
+
+def display_status(result: dict[str, Any]) -> str:
+    """Report mastery truthfully; loop termination is not the same as mastery."""
+    if result.get("status") == "PAUSED":
+        return "PAUSED"
+    return str(result.get("overall_status") or result.get("status") or "COMPLETE")
+
+
+def default_student_checkpoint() -> Path | None:
+    """Prefer an already trained root model; otherwise start from random weights."""
+    for name in ("memmap_demo_train.pt", "demo_train.pt"):
+        candidate = ROOT / "checkpoints" / name
+        if candidate.is_file():
+            return candidate
+    return None
 
 
 def fresh_quiz(topic: Topic, count: int, seed: int, seen: set[str]) -> list[tuple[str, str]]:
@@ -247,7 +263,9 @@ class TutorLoop:
             lesson_rows: list[Example] = []
             for earlier in self.topics[:state["topic_index"]]:
                 if state["mastery"].get(earlier.name, {}).get("status") == "MASTERED":
-                    review_count = max(1, topic.lessons_per_round // 8)
+                    # Give mastered topics a bounded replay share. An equal
+                    # sized review batch starved the new topic of updates.
+                    review_count = max(1, topic.lessons_per_round // 4)
                     lesson_rows.extend(self.teacher.write_lessons(
                         earlier, review_count, [earlier.name],
                         round_id=f"review-{topic.name}-{rounds_used}",
@@ -403,15 +421,20 @@ def main() -> int:
     parser.add_argument("--mock-student", action="store_true", help="use the non-model student for loop testing only")
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--rounds", type=int)
-    parser.add_argument("--root", type=Path, default=ROOT)
+    parser.add_argument("--root", type=Path, default=ROOT / "data" / "tutor_runs" / "default",
+                        help="output folder for tutor state, logs, and reports")
+    parser.add_argument("--student-checkpoint", type=Path, default=default_student_checkpoint(),
+                        help="optional starting model checkpoint (defaults to the latest local demo model)")
     args = parser.parse_args()
-    student: Student = LearnableMockStudent() if args.mock_student else BrainStudent(args.root / "checkpoints" / "tutor_student.pt")
+    if args.student_checkpoint is not None and not args.student_checkpoint.is_file():
+        parser.error(f"student checkpoint does not exist: {args.student_checkpoint}")
+    student: Student = LearnableMockStudent() if args.mock_student else BrainStudent(args.student_checkpoint)
     loop = TutorLoop(student, MockTeacher(), args.root, load_curriculum())
     result = loop.run(resume=args.resume, rounds_limit=args.rounds)
     final_exam = result.get("final_exam")
     if final_exam is not None:
         final_exam = {key: final_exam[key] for key in ("correct", "questions", "score", "per_topic")}
-    print(json.dumps({"status": result.get("status", "COMPLETE"),
+    print(json.dumps({"status": display_status(result),
                       "mastery": result.get("mastery", {}), "final_exam": final_exam}, indent=2))
     return 0
 

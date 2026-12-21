@@ -1,0 +1,49 @@
+{
+  "gpu": "Tesla T4 (14.56 GiB reported by CUDA)",
+  "torch": "2.14.1+cu130",
+  "architecture": "current project BrainNetwork (pre-norm LayerNorm, GELU MLP, learned positional embeddings; not the requested RMSNorm/RoPE/SwiGLU architecture)",
+  "method": "batch=1, context=256, 3 CUDA forward/backward/AdamW steps, fp16 autocast + GradScaler, fp32 AdamW states, activation checkpointing; synthetic random token IDs for fit only",
+  "results": [
+    {
+      "preset": "S",
+      "parameters": 145336576,
+      "fits": true,
+      "tokens_per_sec": 465.58,
+      "peak_memory_gb": 2.742,
+      "tokens_5_per_parameter": 726682880,
+      "hours_5_per_parameter": 433.6,
+      "tokens_20_per_parameter": 2906731520,
+      "hours_20_per_parameter": 1734.2
+    },
+    {
+      "preset": "M",
+      "parameters": 356850432,
+      "fits": true,
+      "tokens_per_sec": 1043.52,
+      "peak_memory_gb": 6.744,
+      "tokens_5_per_parameter": 1784252160,
+      "hours_5_per_parameter": 475.0,
+      "tokens_20_per_parameter": 7137008640,
+      "hours_20_per_parameter": 1899.8
+    },
+    {
+      "preset": "L",
+      "parameters": 514531840,
+      "fits": true,
+      "tokens_per_sec": 757.75,
+      "peak_memory_gb": 9.828,
+      "tokens_5_per_parameter": 2572659200,
+      "hours_5_per_parameter": 943.1,
+      "tokens_20_per_parameter": 10290636800,
+      "hours_20_per_parameter": 3772.4
+    },
+    {
+      "preset": "XL",
+      "parameters": 957336576,
+      "fits": false,
+      "tokens_per_sec": null,
+      "peak_memory_gb": null,
+      "error": "CUDA OOM; 17.81 MiB free of 14.56 GiB during benchmark"
+    }
+  ]
+}

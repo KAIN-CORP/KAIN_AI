@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KAIN Overlay</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100%;
+    height: 100%;
+    background: transparent !important;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #F6EFE0;
+    overflow: hidden;
+    user-select: none;
+  }
+
+  /* Root layout: transparent over desktop */
+  #overlay-root {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 14px 18px;
+    gap: 10px;
+    pointer-events: none;
+  }
+
+  /* Interactive elements re-enable pointer events */
+  .interactive { pointer-events: auto; }
+
+  /* Top bar: drag region + state pill + close button */
+  .top-bar {
+    width: 100%;
+    max-width: 820px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    -webkit-app-region: drag;
+  }
+  .state-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: rgba(18, 15, 10, 0.72);
+    border: 1px solid rgba(245, 185, 66, 0.45);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+    color: #FAD375;
+    backdrop-filter: blur(8px);
+    -webkit-app-region: no-drag;
+  }
+  .state-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #F5B942;
+    box-shadow: 0 0 10px #F5B942;
+  }
+  .state-pill.listening .state-dot { background: #38BDF8; box-shadow: 0 0 12px #38BDF8; animation: pulse 0.8s infinite alternate; }
+  .state-pill.thinking .state-dot  { background: #F59E0B; box-shadow: 0 0 12px #F59E0B; animation: pulse 0.5s infinite alternate; }
+  .state-pill.responding .state-dot{ background: #34D399; box-shadow: 0 0 12px #34D399; }
+  .state-pill.training .state-dot  { background: #C084FC; box-shadow: 0 0 14px #C084FC; animation: pulse 0.7s infinite alternate; }
+  @keyframes pulse { from { transform: scale(0.8); opacity: 0.55; } to { transform: scale(1.25); opacity: 1; } }
+
+  .close-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid rgba(245, 185, 66, 0.4);
+    background: rgba(18, 15, 10, 0.75);
+    color: #FAD375;
+    font-size: 14px;
+    cursor: pointer;
+    -webkit-app-region: no-drag;
+  }
+  .close-btn:hover { background: rgba(239, 68, 68, 0.8); color: #fff; border-color: #EF4444; }
+
+  /* Floating Golden Holographic Circuit Sphere — NO card behind it */
+  #sphere-wrap {
+    width: 190px;
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    cursor: grab;
+    -webkit-app-region: drag;
+  }
+  #circuit-sphere {
+    width: 190px;
+    height: 190px;
+    display: block;
+    background: transparent;
+  }
+
+  /* Live transcript (clean floating text, no heavy card) */
+  #transcript-box {
+    width: 100%;
+    max-width: 720px;
+    max-height: 130px;
+    overflow-y: auto;
+    text-align: center;
+    font-size: 14.5px;
+    line-height: 1.5;
+    color: #FFF8E7;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.92), 0 0 18px rgba(0, 0, 0, 0.85);
+    padding: 4px 12px;
+    user-select: text;
+  }
+  #transcript-box::-webkit-scrollbar { width: 4px; }
+  #transcript-box::-webkit-scrollbar-thumb { background: rgba(245, 185, 66, 0.4); border-radius: 4px; }
+
+  /* Permission banner (shown only when user permit is required) */
+  #permit-banner {
+    display: none;
+    width: 100%;
+    max-width: 680px;
+    background: rgba(22, 18, 12, 0.9);
+    border: 1px solid #F59E0B;
+    border-radius: 12px;
+    padding: 10px 14px;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    backdrop-filter: blur(10px);
+  }
+  #permit-banner.visible { display: flex; }
+  .permit-text { font-size: 13px; color: #FDE68A; flex: 1; }
+  .permit-btns { display: flex; gap: 8px; }
+  .btn-allow { background: #10B981; color: #052E16; border: none; border-radius: 7px; padding: 6px 12px; font-weight: 700; cursor: pointer; }
+  .btn-deny  { background: #374151; color: #F3F4F6; border: none; border-radius: 7px; padding: 6px 12px; font-weight: 600; cursor: pointer; }
+
+  /* Quick-action chips */
+  .chips-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    max-width: 760px;
+  }
+  .chip {
+    padding: 6px 13px;
+    border-radius: 999px;
+    background: rgba(20, 17, 12, 0.78);
+    border: 1px solid rgba(245, 185, 66, 0.38);
+    color: #FDE68A;
+    font-size: 12.5px;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: all 0.15s ease;
+  }
+  .chip:hover { background: rgba(245, 185, 66, 0.22); border-color: #F5B942; color: #FFF; }
+
+  /* Input bar with Mic, Attach, Send */
+  .input-pill {
+    width: 100%;
+    max-width: 720px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: rgba(18, 16, 12, 0.86);
+    border: 1px solid rgba(245, 185, 66, 0.45);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(12px);
+  }
+  .input-pill input[type="text"] {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #FFF8E7;
+    font-size: 14px;
+  }
+  .input-pill input[type="text"]::placeholder { color: rgba(250, 211, 117, 0.55); }
+  .pill-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid rgba(245, 185, 66, 0.35);
+    background: rgba(245, 185, 66, 0.12);
+    color: #FAD375;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+  }
+  .pill-btn:hover { background: rgba(245, 185, 66, 0.28); }
+  .pill-btn.mic-active { background: rgba(56, 189, 248, 0.3); border-color: #38BDF8; color: #38BDF8; }
+  .pill-btn.send { background: #D97706; border-color: #F5B942; color: #fff; }
+
+  /* PART 2: Internal Workspaces Dock (Browser, Terminal, Code) — visible live inside UI */
+  #workspaces-dock {
+    display: none;
+    width: 100%;
+    max-width: 960px;
+    flex: 1;
+    min-height: 250px;
+    background: rgba(15, 14, 12, 0.92);
+    border: 1px solid rgba(245, 185, 66, 0.4);
+    border-radius: 14px;
+    overflow: hidden;
+    flex-direction: column;
+    backdrop-filter: blur(12px);
+  }
+  #workspaces-dock.open { display: flex; }
+  .ws-tabs {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 10px;
+    background: rgba(28, 24, 18, 0.95);
+    border-bottom: 1px solid rgba(245, 185, 66, 0.25);
+  }
+  .ws-tab-group { display: flex; gap: 6px; }
+  .ws-tab {
+    padding: 5px 12px;
+    border-radius: 7px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: #D6C7A9;
+    font-size: 12.5px;
+    cursor: pointer;
+  }
+  .ws-tab.active { background: rgba(245, 185, 66, 0.2); border-color: rgba(245, 185, 66, 0.5); color: #FDE68A; }
+  .ws-body { flex: 1; display: flex; overflow: hidden; }
+  .ws-pane { display: none; flex: 1; flex-direction: column; padding: 8px; gap: 6px; overflow: hidden; }
+  .ws-pane.active { display: flex; }
+  .ws-row { display: flex; gap: 6px; }
+  .ws-in {
+    flex: 1;
+    background: #1B1915;
+    border: 1px solid rgba(245, 185, 66, 0.25);
+    border-radius: 7px;
+    padding: 6px 9px;
+    color: #FFF8E7;
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    outline: none;
+  }
+  .ws-go {
+    padding: 6px 12px;
+    border-radius: 7px;
+    border: none;
+    background: #D97706;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .ws-pre {
+    flex: 1;
+    background: #0D0C0A;
+    border: 1px solid rgba(245, 185, 66, 0.2);
+    border-radius: 8px;
+    padding: 8px;
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    color: #E5E7EB;
+    overflow: auto;
+    white-space: pre-wrap;
+    user-select: text;
+  }
+  .browser-view {
+    flex: 1;
+    display: flex;
+    gap: 8px;
+    overflow: hidden;
+  }
+  #browser-shot {
+    max-width: 52%;
+    border-radius: 8px;
+    border: 1px solid rgba(245, 185, 66, 0.25);
+    object-fit: contain;
+    background: #0D0C0A;
+  }
+  textarea.ws-code {
+    flex: 1;
+    background: #0D0C0A;
+    color: #F3F4F6;
+    border: 1px solid rgba(245, 185, 66, 0.25);
+    border-radius: 8px;
+    padding: 8px;
+    font-family: Consolas, monospace;
+    font-size: 12.5px;
+    resize: none;
+    outline: none;
+    user-select: text;
+  }
+</style>
+</head>
+<body>
+<div id="overlay-root">
+  <!-- Top Bar -->
+  <div class="top-bar interactive">
+    <div class="state-pill standby" id="state-pill">
+      <span class="state-dot"></span>
+      <span id="state-label">Standby</span>
+    </div>
+    <button class="close-btn" id="btn-close" title="Close KAIN Overlay">✕</button>
+  </div>
+
+  <!-- Floating Golden Holographic Circuit Sphere (No card behind it) -->
+  <div id="sphere-wrap" class="interactive">
+    <canvas id="circuit-sphere" width="190" height="190"></canvas>
+  </div>
+
+  <!-- Live Transcript -->
+  <div id="transcript-box" class="interactive">KAIN online. Speak, type, or use a quick action.</div>
+
+  <!-- Permission Prompt Banner -->
+  <div id="permit-banner" class="interactive">
+    <span class="permit-text" id="permit-text">Permission required?</span>
+    <div class="permit-btns">
+      <button class="btn-deny" id="btn-deny">Deny</button>
+      <button class="btn-allow" id="btn-allow">Permit</button>
+    </div>
+  </div>
+
+  <!-- Quick-Action Chips -->
+  <div class="chips-row interactive">
+    <button class="chip" onclick="toggleWorkspaces()">Workspaces</button>
+    <button class="chip" onclick="sendQuick('check system status')">System Status</button>
+    <button class="chip" onclick="sendQuick('train')">Train Mode</button>
+    <button class="chip" onclick="sendQuick('stop training')">Stop Training</button>
+    <button class="chip" onclick="sendQuick('recognize my face')">Recognize Face</button>
+    <button class="chip" onclick="sendQuick('record my voice')">Record Voice</button>
+  </div>
+
+  <!-- Input Pill: Attach, Text, Mic, Send -->
+  <div class="input-pill interactive">
+    <input type="file" id="file-attach" style="display:none" />
+    <button class="pill-btn" id="btn-attach" title="Attach file">📎</button>
+    <input type="text" id="prompt-input" placeholder="Ask KAIN or give a command..." />
+    <button class="pill-btn" id="btn-mic" title="Voice input">🎤</button>
+    <button class="pill-btn send" id="btn-send" title="Send">➤</button>
+  </div>
+
+  <!-- PART 2: Internal Workspaces Dock -->
+  <div id="workspaces-dock" class="interactive">
+    <div class="ws-tabs">
+      <div class="ws-tab-group">
+        <button class="ws-tab active" data-tab="browser" onclick="selectWsTab('browser')">🌐 Browser</button>
+        <button class="ws-tab" data-tab="terminal" onclick="selectWsTab('terminal')">⌘ Terminal</button>
+        <button class="ws-tab" data-tab="code" onclick="selectWsTab('code')">{} Code Workspace</button>
+      </div>
+      <button class="ws-tab" onclick="toggleWorkspaces()">Hide</button>
+    </div>
+    <div class="ws-body">
+      <!-- Browser Panel -->
+      <div class="ws-pane active" id="ws-browser">
+        <div class="ws-row">
+          <input class="ws-in" id="b-url" value="https://example.com" placeholder="Enter URL..." />
+          <button class="ws-go" onclick="browserOpen()">Open</button>
+          <button class="ws-go" onclick="browserScroll()">Scroll</button>
+          <button class="ws-go" onclick="browserRead()">Read Text</button>
+        </div>
+        <div class="browser-view">
+          <img id="browser-shot" alt="Browser viewport" />
+          <pre class="ws-pre" id="browser-text">Internal Playwright Browser ready.</pre>
+        </div>
+      </div>
+
+      <!-- Terminal Panel -->
+      <div class="ws-pane" id="ws-terminal">
+        <pre class="ws-pre" id="term-log">Sandbox Terminal ready.</pre>
+        <div class="ws-row">
+          <input class="ws-in" id="term-cmd" placeholder="Enter command (runs in sandbox)..." />
+          <button class="ws-go" onclick="runTerm()">Run</button>
+        </div>
+      </div>
+
+      <!-- Code Workspace -->
+      <div class="ws-pane" id="ws-code">
+        <div class="ws-row">
+          <input class="ws-in" id="code-file" value="hello.py" placeholder="Filename inside workspace/..." />
+          <button class="ws-go" onclick="codeLoad()">Load</button>
+          <button class="ws-go" onclick="codeSave()">Save</button>
+          <button class="ws-go" onclick="codeRun()">Run</button>
+        </div>
+        <textarea class="ws-code" id="code-src">print("Hello from KAIN Code Workspace!")</textarea>
+        <pre class="ws-pre" id="code-out" style="max-height:95px;">Output...</pre>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  // ── Golden Holographic Circuit Sphere (Canvas 2D, transparent) ──
+  const canvas = document.getElementById('circuit-sphere');
+  const ctx = canvas.getContext('2d');
+  let sphereState = 'standby'; // standby | listening | thinking | responding | training
+  let rot = 0;
+
+  // Gold family: brighter and breathing while KAIN listens or speaks.
+  const STATE_COLORS = {
+    standby:    { main: '#F5B942', glow: 'rgba(245, 185, 66, 0.55)', speed: 0.012, pulse: 0.00 },
+    listening:  { main: '#FFD24A', glow: 'rgba(255, 210, 74, 0.80)', speed: 0.025, pulse: 0.10 },
+    thinking:   { main: '#F59E0B', glow: 'rgba(245, 158, 11, 0.75)', speed: 0.048, pulse: 0.04 },
+    responding: { main: '#FFC53D', glow: 'rgba(255, 197, 61, 0.78)', speed: 0.022, pulse: 0.12 },
+    training:   { main: '#C084FC', glow: 'rgba(192, 132, 252, 0.75)', speed: 0.040, pulse: 0.02 },
+  };
+
+  function drawSphere() {
+    const w = canvas.width, h = canvas.height, cx = w / 2, cy = h / 2;
+    ctx.clearRect(0, 0, w, h);
+    const cfg = STATE_COLORS[sphereState] || STATE_COLORS.standby;
+    rot += cfg.speed;
+    // Breathe while listening or speaking; hold steady otherwise.
+    const pulse = 1 + (cfg.pulse || 0) * Math.sin(performance.now() / 220);
+
+    // Soft radial core glow
+    const grad = ctx.createRadialGradient(cx, cy, 8, cx, cy, 74 * pulse);
+    grad.addColorStop(0, cfg.glow);
+    grad.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = grad;
+    ctx.beginPath();
+    ctx.arc(cx, cy, 74 * pulse, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Circuit orbital rings
+    for (let i = 0; i < 4; i++) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(rot * (i % 2 === 0 ? 1 : -1.2) + i * 0.7);
+      ctx.scale(1, 0.42 + i * 0.14);
+      ctx.strokeStyle = cfg.main;
+      ctx.lineWidth = i === 0 ? 2.2 : 1.3;
+      ctx.beginPath();
+      ctx.arc(0, 0, 46 + i * 9, 0, Math.PI * 1.65);
+      ctx.stroke();
+
+      // Circuit node dots on ring
+      const nx = Math.cos(rot * 1.5 + i) * (46 + i * 9);
+      const ny = Math.sin(rot * 1.5 + i) * (46 + i * 9);
+      ctx.fillStyle = '#FFF8E7';
+      ctx.beginPath();
+      ctx.arc(nx, ny, 2.6, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    // Inner wireframe core
+    ctx.strokeStyle = cfg.main;
+    ctx.lineWidth = 1.6;
+    ctx.beginPath();
+    ctx.arc(cx, cy, (24 + Math.sin(rot * 3) * 2.5) * pulse, 0, Math.PI * 2);
+    ctx.stroke();
+
+    requestAnimationFrame(drawSphere);
+  }
+  drawSphere();
+
+  // ── UI State & Streaming Hooks (called by core.py / overlay_app.py) ──
+  const pill = document.getElementById('state-pill');
+  const label = document.getElementById('state-label');
+  const transcript = document.getElementById('transcript-box');
+
+  window.setOverlayState = function(st) {
+    sphereState = st;
+    pill.className = 'state-pill ' + st;
+    label.textContent = st.charAt(0).toUpperCase() + st.slice(1);
+    document.getElementById('btn-mic').classList.toggle('mic-active', st === 'listening');
+  };
+
+  window.setTranscript = function(text) {
+    transcript.textContent = text;
+    transcript.scrollTop = transcript.scrollHeight;
+  };
+
+  window.appendTranscript = function(chunk) {
+    transcript.textContent += chunk;
+    transcript.scrollTop = transcript.scrollHeight;
+  };
+
+  // ── Permission Banner ──
+  let activePermitId = null;
+  window.showPermit = function(id, desc) {
+    activePermitId = id;
+    document.getElementById('permit-text').textContent = desc;
+    document.getElementById('permit-banner').classList.add('visible');
+  };
+  document.getElementById('btn-allow').onclick = () => {
+    document.getElementById('permit-banner').classList.remove('visible');
+    if (window.pywebview && activePermitId) window.pywebview.api.resolve_permit(activePermitId, true);
+  };
+  document.getElementById('btn-deny').onclick = () => {
+    document.getElementById('permit-banner').classList.remove('visible');
+    if (window.pywebview && activePermitId) window.pywebview.api.resolve_permit(activePermitId, false);
+  };
+
+  // ── Input & Quick Actions ──
+  const input = document.getElementById('prompt-input');
+  let attachedPath = '';
+  document.getElementById('btn-attach').onclick = () => document.getElementById('file-attach').click();
+  document.getElementById('file-attach').onchange = (e) => {
+    if (e.target.files.length) {
+      attachedPath = e.target.files[0].name;
+      window.setTranscript('Attached: ' + attachedPath);
+    }
+  };
+
+  function sendPrompt() {
+    const text = input.value.trim();
+    if (!text) return;
+    input.value = '';
+    window.setOverlayState('thinking');
+    window.setTranscript('You: ' + text + '\nKAIN: ');
+    if (window.pywebview) window.pywebview.api.send_prompt(text, attachedPath);
+    attachedPath = '';
+  }
+  function sendQuick(text) {
+    input.value = text;
+    sendPrompt();
+  }
+  document.getElementById('btn-send').onclick = sendPrompt;
+  input.addEventListener('keydown', (e) => { if (e.key === 'Enter') sendPrompt(); });
+  document.getElementById('btn-mic').onclick = () => {
+    if (window.pywebview) window.pywebview.api.toggle_mic();
+  };
+  document.getElementById('btn-close').onclick = () => {
+    if (window.pywebview) window.pywebview.api.close_overlay();
+  };
+
+  // ── Workspaces Dock Controls ──
+  function toggleWorkspaces() {
+    document.getElementById('workspaces-dock').classList.toggle('open');
+  }
+  window.openWorkspaceTab = function(tab) {
+    document.getElementById('workspaces-dock').classList.add('open');
+    selectWsTab(tab);
+  };
+  function selectWsTab(tab) {
+    document.querySelectorAll('.ws-tab[data-tab]').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+    document.querySelectorAll('.ws-pane').forEach(p => p.classList.toggle('active', p.id === 'ws-' + tab));
+  }
+
+  function browserOpen() {
+    const url = document.getElementById('b-url').value.trim();
+    if (window.pywebview) window.pywebview.api.browser_action('open', { url }).then(updateBrowserView);
+  }
+  function browserScroll() {
+    if (window.pywebview) window.pywebview.api.browser_action('scroll', { dy: 500 }).then(updateBrowserView);
+  }
+  function browserRead() {
+    if (window.pywebview) window.pywebview.api.browser_action('read_text', {}).then(updateBrowserView);
+  }
+  function updateBrowserView(res) {
+    if (!res) return;
+    if (res.screenshot_b64) document.getElementById('browser-shot').src = 'data:image/png;base64,' + res.screenshot_b64;
+    if (res.text) document.getElementById('browser-text').textContent = res.text;
+    if (res.error) document.getElementById('browser-text').textContent = 'Error: ' + res.error;
+  }
+
+  const termCmd = document.getElementById('term-cmd');
+  termCmd.addEventListener('keydown', (e) => { if (e.key === 'Enter') runTerm(); });
+  function runTerm() {
+    const cmd = termCmd.value.trim();
+    if (!cmd || !window.pywebview) return;
+    termCmd.value = '';
+    const log = document.getElementById('term-log');
+    log.textContent += '\n> ' + cmd + '\n';
+    window.pywebview.api.terminal_run(cmd).then(res => {
+      log.textContent += (res.output || '') + '\n';
+      log.scrollTop = log.scrollHeight;
+    });
+  }
+
+  function codeLoad() {
+    const f = document.getElementById('code-file').value.trim();
+    if (window.pywebview) window.pywebview.api.code_action('read', f, '').then(r => {
+      if (r.ok) document.getElementById('code-src').value = r.content;
+      document.getElementById('code-out').textContent = r.ok ? 'Loaded ' + f : r.error;
+    });
+  }
+  function codeSave() {
+    const f = document.getElementById('code-file').value.trim();
+    const c = document.getElementById('code-src').value;
+    if (window.pywebview) window.pywebview.api.code_action('write', f, c).then(r => {
+      document.getElementById('code-out').textContent = r.ok ? 'Saved ' + f : r.error;
+    });
+  }
+  function codeRun() {
+    const f = document.getElementById('code-file').value.trim();
+    const c = document.getElementById('code-src').value;
+    if (window.pywebview) window.pywebview.api.code_action('run', f, c).then(r => {
+      document.getElementById('code-out').textContent = r.output || r.error || '(done)';
+    });
+  }
+</script>
+</body>
+</html>

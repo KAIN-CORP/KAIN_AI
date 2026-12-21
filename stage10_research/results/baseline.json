@@ -1,0 +1,34 @@
+{
+  "backend": "PyTorch XPU (Intel(R) Arc(TM) 140T GPU (16GB))",
+  "vocab_size": 8192,
+  "checkpoints": {
+    "untrained_init": {
+      "path": "D:\\KAIN CORP\\KAIN_AI\\foundation_programme\\checkpoints\\untrained_init.pt",
+      "params": 13891584,
+      "lm_val_loss": 9.0698,
+      "lm_val_ppl": 8688.63,
+      "sft_heldout_loss": 9.0506
+    },
+    "ckpt_pretrain_best": {
+      "path": "D:\\KAIN CORP\\KAIN_AI\\foundation_programme\\checkpoints\\ckpt_pretrain_best.pt",
+      "params": 13891584,
+      "lm_val_loss": 3.0839,
+      "lm_val_ppl": 21.84,
+      "sft_heldout_loss": 4.5342
+    },
+    "ckpt_sft_best": {
+      "path": "D:\\KAIN CORP\\KAIN_AI\\foundation_programme\\checkpoints\\ckpt_sft_best.pt",
+      "params": 13891584,
+      "lm_val_loss": 5.8068,
+      "lm_val_ppl": 332.55,
+      "sft_heldout_loss": 0.819
+    },
+    "ckpt_constitutional": {
+      "path": "D:\\KAIN CORP\\KAIN_AI\\foundation_programme\\checkpoints\\ckpt_constitutional.pt",
+      "params": 13891584,
+      "lm_val_loss": 5.655,
+      "lm_val_ppl": 285.71,
+      "sft_heldout_loss": 0.8349
+    }
+  }
+}

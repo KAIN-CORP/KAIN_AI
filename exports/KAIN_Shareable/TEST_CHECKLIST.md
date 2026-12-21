@@ -1,0 +1,27 @@
+# KAIN Test Checklist
+
+- [x] **Part 1 — Activation Overlay (`overlay_app.py`, `overlay_ui/ai-overlay.html`)**
+  - [x] Transparent, frameless, always-on-top PyWebView window (`desktop` visible behind)
+  - [x] Floating golden holographic circuit sphere (no card behind it)
+  - [x] Real state wiring: `Listening`, `Thinking`, `Responding`, `Training`
+  - [x] Live transcript, quick-action chips, text input + mic + attach + send + close button
+- [x] **Part 2 — Internal Workspaces (`workspaces.py`)**
+  - [x] Browser panel (`Playwright`): `open_url`, `click`, `type_text`, `scroll`, `read_text`, `screenshot`
+  - [x] Terminal panel (`workspace_sandbox/`): live output, history, dangerous command block + confirmation
+  - [x] Code workspace (`workspace/`): write, edit, read, run, pytest
+  - [x] Tool router (`route_task`) routes browsing/shell/coding without launching Chrome, CMD, or VS Code
+- [x] **Part 3 — System Commands (`system_commands.py`, `selftest_system.py`)**
+  - [x] Command registry (`intent -> action -> verification`)
+  - [x] App launcher: Start Menu `.lnk`, common executables, UWP `shell:AppsFolder` + process/window verification
+  - [x] Settings: `ms-settings:` URIs, `pycaw` volume, WMI brightness, PowerShell Wi-Fi & Bluetooth
+  - [x] Failures logged to `logs/system_failures.jsonl`, `30/30` passed in `selftest_system.py`
+- [x] **Part 4 — Training Loop (`training_loop.py`)**
+  - [x] `train` / `stop training` with distinct `Training` sphere state
+  - [x] Curiosity queue, `RobotsPolicy` check, deduplication & quality filter, `training/curated_dataset.jsonl`
+  - [x] Candidate checkpoint (`kain_candidate.pt`) benchmarked before promotion to `kain_checkpoint.pt` (with rollback & `checkpoints_backup/`)
+  - [x] Skill proposal (`workspace/skills/`) gated by pytest + user approval
+  - [x] Colab/Google Drive export (`exports/colab_bundle/kain_colab_train.py`)
+- [x] **Sensory & Input Controls (`sensory_control.py`)**
+  - [x] Mouse/keyboard control (`pyautogui`) strictly under permit
+  - [x] Camera photo/video + face enrollment & recognition (`cv2`) strictly under permit
+  - [x] Mic recording + voice enrollment & recognition (`sounddevice` + `numpy`) strictly under permit

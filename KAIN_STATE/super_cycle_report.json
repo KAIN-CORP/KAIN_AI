@@ -1,0 +1,163 @@
+{
+  "best_round": 0,
+  "best_epoch": 0,
+  "best_params": 101875968,
+  "best_unseen_pass": 34,
+  "best_unseen_greedy": 33,
+  "best_random_100_pass": 100,
+  "promoted_checkpoint": "D:\\KAIN CORP\\KAIN_AI\\kain_100m_checkpoint.pt",
+  "total_duration_sec": 511.26,
+  "rounds": [
+    {
+      "round": 0,
+      "phase": "scaled_init_baseline",
+      "lr": 0.0,
+      "epochs": 0,
+      "train_loss": null,
+      "val_loss": null,
+      "unseen_pass": 34,
+      "unseen_greedy_pass": 33,
+      "random_100_pass": 100,
+      "failure_domains": {
+        "identity_conversation": 2,
+        "geography": 2,
+        "astronomy": 2,
+        "physics_chemistry": 3,
+        "history_culture": 1,
+        "math_units_logic": 3,
+        "tech_coding": 2,
+        "general_practical": 1
+      },
+      "failure_modes": {
+        "wrong_entity_or_phrasing_gap": 11,
+        "numeric_error": 4,
+        "topic_bleed": 1
+      },
+      "duration_sec": 68.42
+    },
+    {
+      "round": 1,
+      "phase": "reteach",
+      "lr": 4e-05,
+      "epochs": 2,
+      "best_epoch": 1,
+      "train_loss": 0.033314,
+      "val_loss": 0.489402,
+      "skipped_steps": 0,
+      "stopped_reason": "min_loss_floor_0.08",
+      "unseen_pass": 33,
+      "unseen_greedy_pass": 31,
+      "random_100_pass": 100,
+      "failure_domains": {
+        "identity_conversation": 2,
+        "geography": 3,
+        "astronomy": 2,
+        "physics_chemistry": 4,
+        "math_units_logic": 2,
+        "tech_coding": 2,
+        "general_practical": 1,
+        "biology_human_body": 1
+      },
+      "failure_modes": {
+        "wrong_entity_or_phrasing_gap": 10,
+        "topic_bleed": 3,
+        "numeric_error": 4
+      },
+      "reteach_target_domains": {
+        "identity_conversation": 2,
+        "geography": 2,
+        "astronomy": 2,
+        "physics_chemistry": 3,
+        "history_culture": 1,
+        "math_units_logic": 3,
+        "tech_coding": 2,
+        "general_practical": 1,
+        "biology_human_body": 1
+      },
+      "duration_sec": 134.98
+    },
+    {
+      "round": 2,
+      "phase": "reteach",
+      "lr": 2.5e-05,
+      "epochs": 1,
+      "best_epoch": 1,
+      "train_loss": 0.032131,
+      "val_loss": 0.492208,
+      "skipped_steps": 0,
+      "stopped_reason": "min_loss_floor_0.06",
+      "unseen_pass": 30,
+      "unseen_greedy_pass": 29,
+      "random_100_pass": 100,
+      "failure_domains": {
+        "identity_conversation": 2,
+        "geography": 3,
+        "astronomy": 3,
+        "biology_human_body": 2,
+        "physics_chemistry": 3,
+        "history_culture": 1,
+        "math_units_logic": 3,
+        "tech_coding": 2,
+        "general_practical": 1
+      },
+      "failure_modes": {
+        "wrong_entity_or_phrasing_gap": 13,
+        "topic_bleed": 2,
+        "numeric_error": 5
+      },
+      "reteach_target_domains": {
+        "identity_conversation": 2,
+        "geography": 3,
+        "astronomy": 2,
+        "physics_chemistry": 4,
+        "math_units_logic": 3,
+        "tech_coding": 2,
+        "general_practical": 1,
+        "biology_human_body": 2
+      },
+      "duration_sec": 103.1
+    },
+    {
+      "round": 3,
+      "phase": "reteach",
+      "lr": 1.5e-05,
+      "epochs": 2,
+      "best_epoch": 1,
+      "train_loss": 0.045735,
+      "val_loss": 0.485395,
+      "skipped_steps": 0,
+      "stopped_reason": "min_loss_floor_0.05",
+      "unseen_pass": 30,
+      "unseen_greedy_pass": 31,
+      "random_100_pass": 100,
+      "failure_domains": {
+        "identity_conversation": 1,
+        "geography": 2,
+        "astronomy": 3,
+        "biology_human_body": 2,
+        "physics_chemistry": 4,
+        "history_culture": 2,
+        "math_units_logic": 3,
+        "tech_coding": 2,
+        "general_practical": 1
+      },
+      "failure_modes": {
+        "wrong_entity_or_phrasing_gap": 14,
+        "numeric_error": 4,
+        "topic_bleed": 2
+      },
+      "reteach_target_domains": {
+        "identity_conversation": 3,
+        "geography": 3,
+        "astronomy": 3,
+        "biology_human_body": 2,
+        "physics_chemistry": 3,
+        "history_culture": 2,
+        "math_units_logic": 3,
+        "tech_coding": 2,
+        "general_practical": 1
+      },
+      "duration_sec": 202.69
+    }
+  ]
+}

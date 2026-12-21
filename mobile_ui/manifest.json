@@ -1,0 +1,15 @@
+{
+  "name": "KAIN Mobile Companion",
+  "short_name": "KAIN",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F0E0C",
+  "theme_color": "#F5B942",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

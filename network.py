@@ -21,16 +21,20 @@ IGNORE_INDEX = -100
 
 PRESETS: Dict[str, Dict[str, int]] = {
     # Parameter labels below assume a 32,000-token vocabulary.
+    "S": dict(d_model=896, n_heads=14, n_layers=12, block_size=256),     # ~145 M at 32k vocabulary
     "tiny": dict(d_model=128, n_heads=4, n_layers=4, block_size=128),      # ~4.9 M smoke tests
     "small": dict(d_model=384, n_heads=6, n_layers=6, block_size=256),     # ~23.0 M laptop / 1 small GPU
+    "50m": dict(d_model=632, n_heads=8, n_layers=6, block_size=256),      # ~49.7 M with 32k vocabulary
     "base": dict(d_model=768, n_heads=12, n_layers=12, block_size=512),    # ~110.0 M single 16-24 GB GPU
     "large": dict(d_model=1280, n_heads=20, n_layers=24, block_size=1024), # ~514.5 M single 80 GB GPU
     "xl": dict(d_model=1600, n_heads=25, n_layers=32, block_size=1024),    # ~1.04 B single 80 GB GPU
 }
 
 PRESET_PARAMETER_TARGETS: Dict[str, int] = {
+    "S": 145_336_576,
     "tiny": 4_905_728,
     "small": 23_033_856,
+    "50m": 49_680_272,
     "base": 110_025_216,
     "large": 514_531_840,
     "xl": 1_036_547_200,

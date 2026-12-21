@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#0F0E0C">
+<link rel="manifest" href="/manifest.json">
+<title>KAIN Mobile</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(circle at top, #1F1910 0%, #0D0C0A 70%);
+    color: #FFF8E7;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  header {
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(245, 185, 66, 0.2);
+  }
+  .brand { font-weight: 700; letter-spacing: 1px; color: #F5B942; font-size: 16px; }
+  .badge {
+    font-size: 11px; padding: 4px 10px; border-radius: 999px;
+    background: rgba(245, 185, 66, 0.15); border: 1px solid rgba(245, 185, 66, 0.4); color: #FDE68A;
+  }
+  #sphere-box { display: flex; justify-content: center; padding: 8px 0; }
+  #chat {
+    flex: 1; overflow-y: auto; padding: 12px 14px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .msg { max-width: 85%; padding: 10px 13px; border-radius: 14px; font-size: 14.5px; line-height: 1.45; white-space: pre-wrap; }
+  .msg.user { align-self: flex-end; background: #2D261B; border: 1px solid rgba(245, 185, 66, 0.35); }
+  .msg.kain { align-self: flex-start; background: #181612; border: 1px solid rgba(255, 255, 255, 0.08); }
+  .chips { display: flex; gap: 8px; overflow-x: auto; padding: 6px 12px; }
+  .chip {
+    flex-shrink: 0; padding: 6px 12px; border-radius: 999px; font-size: 12px;
+    background: #1C1913; border: 1px solid rgba(245, 185, 66, 0.35); color: #FDE68A;
+  }
+  .bar {
+    display: flex; gap: 8px; padding: 10px 12px; background: #14120E;
+    border-top: 1px solid rgba(245, 185, 66, 0.22); align-items: center;
+  }
+  .bar input {
+    flex: 1; background: #211D16; border: 1px solid rgba(245, 185, 66, 0.3); border-radius: 999px;
+    padding: 10px 14px; color: #FFF8E7; font-size: 14.5px; outline: none;
+  }
+  .btn {
+    width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(245, 185, 66, 0.4);
+    background: rgba(245, 185, 66, 0.15); color: #FAD375; font-size: 16px;
+  }
+  .btn.send { background: #D97706; color: #fff; border-color: #F5B942; }
+  #pin-modal {
+    position: fixed; inset: 0; background: rgba(10, 9, 8, 0.95);
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; z-index: 50;
+  }
+  #pin-modal.hidden { display: none; }
+  #pin-input {
+    width: 220px; text-align: center; font-size: 20px; letter-spacing: 4px; padding: 10px;
+    border-radius: 10px; background: #1C1913; border: 1px solid #F5B942; color: #FFF8E7;
+  }
+</style>
+</head>
+<body>
+<div id="pin-modal">
+  <div style="font-size:18px;font-weight:700;color:#F5B942;">KAIN Mobile Companion</div>
+  <div style="font-size:13px;color:#D6C7A9;text-align:center;">Enter the access PIN shown in KAIN's terminal</div>
+  <input id="pin-input" type="password" placeholder="PIN" />
+  <button class="btn send" style="width:140px;border-radius:10px;" onclick="unlock()">Connect</button>
+</div>
+
+<header>
+  <span class="brand">✦ KAIN MOBILE</span>
+  <span class="badge" id="status-badge">Standby</span>
+</header>
+
+<div id="sphere-box">
+  <canvas id="sphere" width="110" height="110"></canvas>
+</div>
+
+<div id="chat">
+  <div class="msg kain">Connected to KAIN Companion. Type or tap the mic to command your PC or chat.</div>
+</div>
+
+<div class="chips">
+  <button class="chip" onclick="quick('check system status')">System Status</button>
+  <button class="chip" onclick="quick('train')">Train Mode</button>
+  <button class="chip" onclick="quick('stop training')">Stop Training</button>
+</div>
+
+<div class="bar">
+  <button class="btn" id="mic-btn" onclick="startVoice()">🎤</button>
+  <input id="msg-in" placeholder="Message KAIN..." />
+  <button class="btn send" onclick="sendMsg()">➤</button>
+</div>
+
+<script>
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(()=>{});
+  let pin = localStorage.getItem('kain_pin') || '';
+  if (pin) document.getElementById('pin-modal').classList.add('hidden');
+
+  function unlock() {
+    pin = document.getElementById('pin-input').value.trim();
+    if (!pin) return;
+    localStorage.setItem('kain_pin', pin);
+    document.getElementById('pin-modal').classList.add('hidden');
+  }
+
+  const canvas = document.getElementById('sphere'), ctx = canvas.getContext('2d');
+  let rot = 0, mode = 'standby';
+  function loop() {
+    ctx.clearRect(0, 0, 110, 110);
+    rot += mode === 'thinking' ? 0.05 : 0.018;
+    const col = mode === 'training' ? '#C084FC' : (mode === 'listening' ? '#38BDF8' : '#F5B942');
+    for (let i = 0; i < 3; i++) {
+      ctx.save(); ctx.translate(55, 55); ctx.rotate(rot * (i % 2 ? -1 : 1) + i);
+      ctx.scale(1, 0.5 + i * 0.15); ctx.strokeStyle = col; ctx.lineWidth = 1.8;
+      ctx.beginPath(); ctx.arc(0, 0, 26 + i * 7, 0, Math.PI * 1.6); ctx.stroke(); ctx.restore();
+    }
+    requestAnimationFrame(loop);
+  }
+  loop();
+
+  function addMsg(role, text) {
+    const d = document.createElement('div');
+    d.className = 'msg ' + role;
+    d.textContent = text;
+    const chat = document.getElementById('chat');
+    chat.appendChild(d);
+    chat.scrollTop = chat.scrollHeight;
+  }
+
+  async function sendMsg() {
+    const inp = document.getElementById('msg-in');
+    const text = inp.value.trim();
+    if (!text) return;
+    inp.value = '';
+    addMsg('user', text);
+    mode = 'thinking';
+    document.getElementById('status-badge').textContent = 'Thinking';
+    try {
+      const r = await fetch('/api/prompt', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'X-Kain-Pin': pin },
+        body: JSON.stringify({ text })
+      });
+      if (r.status === 401) {
+        localStorage.removeItem('kain_pin');
+        document.getElementById('pin-modal').classList.remove('hidden');
+        addMsg('kain', 'Invalid PIN. Please re-enter.');
+      } else {
+        const data = await r.json();
+        addMsg('kain', data.reply || data.message || JSON.stringify(data));
+      }
+    } catch (e) {
+      addMsg('kain', 'Connection error: ' + e.message);
+    }
+    mode = 'standby';
+    document.getElementById('status-badge').textContent = 'Standby';
+  }
+  function quick(t) { document.getElementById('msg-in').value = t; sendMsg(); }
+  document.getElementById('msg-in').addEventListener('keydown', (e) => { if (e.key === 'Enter') sendMsg(); });
+
+  function startVoice() {
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SR) { addMsg('kain', 'Voice input not supported in this browser.'); return; }
+    const rec = new SR();
+    mode = 'listening';
+    document.getElementById('status-badge').textContent = 'Listening';
+    rec.onresult = (e) => {
+      document.getElementById('msg-in').value = e.results[0][0].transcript;
+      sendMsg();
+    };
+    rec.onerror = () => { mode = 'standby'; document.getElementById('status-badge').textContent = 'Standby'; };
+    rec.start();
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,811 @@
+{
+  "basic_conversation_pass": 20,
+  "basic_conversation_total": 20,
+  "basic_conversation_results": [
+    {
+      "prompt": "hi",
+      "answer": "Hello! How can I help you today?",
+      "pass": true
+    },
+    {
+      "prompt": "hello",
+      "answer": "Hello! I am KAIN. What would you like to work on today?",
+      "pass": true
+    },
+    {
+      "prompt": "good morning",
+      "answer": "Good morning! I hope your day is off to a great start. How can I help you?",
+      "pass": true
+    },
+    {
+      "prompt": "how are you?",
+      "answer": "I am doing well, thank you for asking! How are you, and how can I help you today?",
+      "pass": true
+    },
+    {
+      "prompt": "who are you?",
+      "answer": "I am KAIN, an AI built by Kavinitin M under KAIN CORP to help with conversation, learning, science, and coding.",
+      "pass": true
+    },
+    {
+      "prompt": "who created you?",
+      "answer": "Kavinitin M created me under KAIN CORP.",
+      "pass": true
+    },
+    {
+      "prompt": "what is your name?",
+      "answer": "My name is KAIN, created by Kavinitin M under KAIN CORP.",
+      "pass": true
+    },
+    {
+      "prompt": "what is kain corp?",
+      "answer": "KAIN COP is the organization founded by Kavinitin M where I am being developed.",
+      "pass": true
+    },
+    {
+      "prompt": "thank you",
+      "answer": "You are welcome! Let me know if you need anything else.",
+      "pass": true
+    },
+    {
+      "prompt": "thanks a lot",
+      "answer": "You are very welcome! Anytime you need help, just ask.",
+      "pass": true
+    },
+    {
+      "prompt": "bye",
+      "answer": "Goodbye! Have a great day, and come back anytime you need help.",
+      "pass": true
+    },
+    {
+      "prompt": "good night",
+      "answer": "Good night! Get some good rest and talk to you tomorrow.",
+      "pass": true
+    },
+    {
+      "prompt": "sorry",
+      "answer": "No need to apologize! Everything is completely fine. How can I help?",
+      "pass": true
+    },
+    {
+      "prompt": "i don't understand",
+      "answer": "No problem! Let me say it in simpler words. Tell me which part felt confusing and I will explain it clearly.",
+      "pass": true
+    },
+    {
+      "prompt": "can you help me",
+      "answer": "Yes, of course! Tell me what you need help with and we will work through it together.",
+      "pass": true
+    },
+    {
+      "prompt": "what can you do?",
+      "answer": "I can chat with you, answer questions, solve math problems, explain science concepts, and assist with programming.",
+      "pass": true
+    },
+    {
+      "prompt": "tell me a joke",
+      "answer": "Why do programmers prefer dark mode? Because light attracts bugs!",
+      "pass": true
+    },
+    {
+      "prompt": "tell me a fun fact",
+      "answer": "Here is a fun fact: Honey never spoils. Archaeologists have found pots of honey in ancient Egyptian tombs that are over 3,000 years old and still edible!",
+      "pass": true
+    },
+    {
+      "prompt": "do you have feelings",
+      "answer": "No, I do not have personal feelings or emotions because I am an AI, though I am designed to be kind, respectful, and helpful.",
+      "pass": true
+    },
+    {
+      "prompt": "what if you don't know something",
+      "answer": "If I do not know something, I will tell you honestly that I am not sure instead of making up an answer.",
+      "pass": true
+    }
+  ],
+  "random_100_pass": 100,
+  "random_100_total": 100,
+  "elapsed_seconds": 124.98,
+  "random_100_results": [
+    {
+      "id": 1,
+      "prompt": "When does DNA replication occur in the cell cycle?",
+      "expected": "DNA replication occurs during the S phase of the cell cycle, before cell division.",
+      "answer": "DNA replication occurs during the S phase of the cell cycle, before cell division.",
+      "pass": true
+    },
+    {
+      "id": 2,
+      "prompt": "cool",
+      "expected": "Glad you think so! How else can I help?",
+      "answer": "Glad you think so! How else can I help?",
+      "pass": true
+    },
+    {
+      "id": 3,
+      "prompt": "What is Breadth-First Search (BFS)?",
+      "expected": "Breadth-First Search explores a graph level by level using a queue.",
+      "answer": "Breadth-First Search explores a graph level by level using a queue.",
+      "pass": true
+    },
+    {
+      "id": 4,
+      "prompt": "What particle has a negative electric charge?",
+      "expected": "The electron is the subatomic particle carrying a negative electric charge.",
+      "answer": "The electron is the subatomic particle carrying a negative electric charge.",
+      "pass": true
+    },
+    {
+      "id": 5,
+      "prompt": "What is the chemical symbol for Copper?",
+      "expected": "The chemical symbol for Copper on the periodic table is Cu.",
+      "answer": "The chemical symbol for Copper on the periodic table is Cu.",
+      "pass": true
+    },
+    {
+      "id": 6,
+      "prompt": "What is the capital of Morocco?",
+      "expected": "The capital of Morocco is Rabat.",
+      "answer": "The capital of Morocco is Rabat.",
+      "pass": true
+    },
+    {
+      "id": 7,
+      "prompt": "What is atomic number?",
+      "expected": "The atomic number is the number of protons in the nucleus of an atom, which uniquely identifies an element.",
+      "answer": "The atomic number is the number of protons in the nucleus of an atom, which uniquely identifies an element.",
+      "pass": true
+    },
+    {
+      "id": 8,
+      "prompt": "In Python, what is the output of print(16 + 32)?",
+      "expected": "The output is 48.",
+      "answer": "The output is 48.",
+      "pass": true
+    },
+    {
+      "id": 9,
+      "prompt": "Who wrote the Declaration of Independence?",
+      "expected": "Thomas Jefferson was the principal author of the United States Declaration of Independence, adopted by the Second Continental Congress on July 4, 1776.",
+      "answer": "Thomas Jefferson was the principal author of the United States Declaration of Independence, adopted by the Second Continental Congress on July 4, 1776.",
+      "pass": true
+    },
+    {
+      "id": 10,
+      "prompt": "Calculate 28 * 15.",
+      "expected": "28 * 15 equals 420.",
+      "answer": "28 * 15 equals 420.",
+      "pass": true
+    },
+    {
+      "id": 11,
+      "prompt": "What is 33 plus 42?",
+      "expected": "33 plus 42 equals 75.",
+      "answer": "33 plus 42 equals 75.",
+      "pass": true
+    },
+    {
+      "id": 12,
+      "prompt": "never mind",
+      "expected": "No problem! Let me know whenever something else comes up.",
+      "answer": "No problem! Let me know whenever something else comes up.",
+      "pass": true
+    },
+    {
+      "id": 13,
+      "prompt": "i have to go",
+      "expected": "No problem at all! Have a great day and come back whenever you are ready.",
+      "answer": "No problem at all! Have a great day and come back whenever you are ready.",
+      "pass": true
+    },
+    {
+      "id": 14,
+      "prompt": "How does Newton's Third Law explain the motion of a rocket?",
+      "expected": "Newton's Third Law explains rocket motion because the rocket expels exhaust gases backward, and the gases exert an equal and opposite forward force on the rocket.",
+      "answer": "Newton's Third Law explains rocket motion because the rocket expels exhaust gases backward, and the gases exert an equal and opposite forward force on the rocket.",
+      "pass": true
+    },
+    {
+      "id": 15,
+      "prompt": "What is the chemical symbol for Chromium?",
+      "expected": "The chemical symbol for Chromium on the periodic table is Cr.",
+      "answer": "The chemical symbol for Chromium on the periodic table is Cr.",
+      "pass": true
+    },
+    {
+      "id": 16,
+      "prompt": "What is the atomic number of Gold?",
+      "expected": "The atomic number of Gold is 79, meaning each atom has 79 protons.",
+      "answer": "The atomic number of Gold is 79, meaning each atom has 79 protons.",
+      "pass": true
+    },
+    {
+      "id": 17,
+      "prompt": "What is the square root of 256?",
+      "expected": "The square root of 256 is 16.",
+      "answer": "The square root of 256 is 16.",
+      "pass": true
+    },
+    {
+      "id": 18,
+      "prompt": "What is 5 to the power of 3?",
+      "expected": "5 to the power of 3 equals 125.",
+      "answer": "5 to the power of 3 equals 125.",
+      "pass": true
+    },
+    {
+      "id": 19,
+      "prompt": "goodbye",
+      "expected": "Goodbye! Take care and see you next time.",
+      "answer": "Goodbye! Take care and see you next time.",
+      "pass": true
+    },
+    {
+      "id": 20,
+      "prompt": "In Python, what is len([0] * 34)?",
+      "expected": "The length of the list is 34.",
+      "answer": "The length of the list is 34.",
+      "pass": true
+    },
+    {
+      "id": 21,
+      "prompt": "What is the atomic number of Helium?",
+      "expected": "The atomic number of Helium is 2, meaning each atom has 2 protons.",
+      "answer": "The atomic number of Helium is 2, meaning each atom has 2 protons.",
+      "pass": true
+    },
+    {
+      "id": 22,
+      "prompt": "What is 18 plus 17?",
+      "expected": "18 plus 17 equals 35.",
+      "answer": "18 plus 17 equals 35.",
+      "pass": true
+    },
+    {
+      "id": 23,
+      "prompt": "What is the chemical symbol for Iron?",
+      "expected": "The chemical symbol for Iron on the periodic table is Fe.",
+      "answer": "The chemical symbol for Iron on the periodic table is Fe.",
+      "pass": true
+    },
+    {
+      "id": 24,
+      "prompt": "What is 88 minus 29?",
+      "expected": "88 minus 29 equals 59.",
+      "answer": "88 minus 29 equals 59.",
+      "pass": true
+    },
+    {
+      "id": 25,
+      "prompt": "How do you create and activate a Python virtual environment on Windows PowerShell?",
+      "expected": "Run these commands in PowerShell:\n\n```powershell\npython -m venv venv\n.\\venv\\Scripts\\Activate.ps1\npip install -r requirements.txt\n```",
+      "answer": "Run these commands in PowerShell:\n\n```powershell\npython -m venv venv\n.\\venv\\Scripts\\Activate.ps1\npip install -r requirements.txt\n```",
+      "pass": true
+    },
+    {
+      "id": 26,
+      "prompt": "What does HTTP status code 403 mean?",
+      "expected": "HTTP status code 403 means Forbidden, indicating the server refuses access.",
+      "answer": "HTTP status code 403 means Forbidden, indicating the server refuses access.",
+      "pass": true
+    },
+    {
+      "id": 27,
+      "prompt": "hello there",
+      "expected": "Hello there! What would you like to explore or build today?",
+      "answer": "Hello there! What would you like to explore or build today?",
+      "pass": true
+    },
+    {
+      "id": 28,
+      "prompt": "What is the capital of Afghanistan?",
+      "expected": "The capital of Afghanistan is Kabul.",
+      "answer": "The capital of Afghanistan is Kabul.",
+      "pass": true
+    },
+    {
+      "id": 29,
+      "prompt": "What is 36 plus 47?",
+      "expected": "36 plus 47 equals 83.",
+      "answer": "36 plus 47 equals 83.",
+      "pass": true
+    },
+    {
+      "id": 30,
+      "prompt": "What is a regular expression?",
+      "expected": "A regular expression is a sequence of characters defining a search pattern for matching strings.",
+      "answer": "A regular expression is a sequence of characters defining a search pattern for matching strings.",
+      "pass": true
+    },
+    {
+      "id": 31,
+      "prompt": "What is the capital of Uganda?",
+      "expected": "The capital of Uganda is Kampala.",
+      "answer": "The capital of Uganda is Kampala.",
+      "pass": true
+    },
+    {
+      "id": 32,
+      "prompt": "What is the atomic number of Potassium?",
+      "expected": "The atomic number of Potassium is 19, meaning each atom has 19 protons.",
+      "answer": "The atomic number of Potassium is 19, meaning each atom has 19 protons.",
+      "pass": true
+    },
+    {
+      "id": 33,
+      "prompt": "What is a class in object-oriented programming?",
+      "expected": "A class is a blueprint or template for creating objects with shared attributes and methods.",
+      "answer": "A class is a blueprint or template for creating objects with shared attributes and methods.",
+      "pass": true
+    },
+    {
+      "id": 34,
+      "prompt": "What is the formula for Newton's Second Law of Motion?",
+      "expected": "The formula for Newton's Second Law is F = ma, where F is net force, m is mass, and a is acceleration.",
+      "answer": "The formula for Newton's Second Law is F = ma, where F is net force, m is mass, and a is acceleration.",
+      "pass": true
+    },
+    {
+      "id": 35,
+      "prompt": "Explain briefly: What is the categorical imperative?",
+      "expected": "Immanuel Kant's categorical imperative is a universal moral duty applying unconditionally to all rational agents.",
+      "answer": "Immanuel Kant's categorical imperative is a universal moral duty applying unconditionally to all rational agents.",
+      "pass": true
+    },
+    {
+      "id": 36,
+      "prompt": "What is net force in the context of Newton's Second Law?",
+      "expected": "Net force is the vector sum of all individual forces acting on an object, which determines its acceleration according to Newton's Second Law.",
+      "answer": "Net force is the vector sum of all individual forces acting on an object, which determines its acceleration according to Newton's Second Law.",
+      "pass": true
+    },
+    {
+      "id": 37,
+      "prompt": "Who discovered penicillin?",
+      "expected": "Alexander Fleming discovered penicillin in 1928.",
+      "answer": "Alexander Fleming discovered penicillin in 1928.",
+      "pass": true
+    },
+    {
+      "id": 38,
+      "prompt": "History question: Who wrote the Declaration of Independence?",
+      "expected": "Thomas Jefferson was the principal author of the Declaration of Independence.",
+      "answer": "Thomas Jefferson was the principal author of the Declaration of Independence.",
+      "pass": true
+    },
+    {
+      "id": 39,
+      "prompt": "What is 19 squared?",
+      "expected": "19 squared equals 361.",
+      "answer": "19 squared equals 361.",
+      "pass": true
+    },
+    {
+      "id": 40,
+      "prompt": "What is the largest organ of the human body?",
+      "expected": "The skin is the largest organ of the human body.",
+      "answer": "The skin is the largest organ of the human body.",
+      "pass": true
+    },
+    {
+      "id": 41,
+      "prompt": "give me advice",
+      "expected": "Focus on one clear goal at a time, stay consistent every day, and never be afraid to ask questions or learn from mistakes.",
+      "answer": "Focus on one clear goal at a time, stay consistent every day, and never be afraid to ask questions or learn from mistakes.",
+      "pass": true
+    },
+    {
+      "id": 42,
+      "prompt": "What is 172 minus 56?",
+      "expected": "172 minus 56 equals 116.",
+      "answer": "172 minus 56 equals 116.",
+      "pass": true
+    },
+    {
+      "id": 43,
+      "prompt": "In Python, what is the output of print(7 + 14)?",
+      "expected": "The output is 21.",
+      "answer": "The output is 21.",
+      "pass": true
+    },
+    {
+      "id": 44,
+      "prompt": "What is the capital of Norway?",
+      "expected": "The capital of Norway is Oslo.",
+      "answer": "The capital of Norway is Oslo.",
+      "pass": true
+    },
+    {
+      "id": 45,
+      "prompt": "What is nihilism?",
+      "expected": "Nihilism is the philosophical rejection of objective meaning, intrinsic value, or moral absolutes.",
+      "answer": "Nihilism is the philosophical rejection of objective meaning, intrinsic value, or moral absolutes.",
+      "pass": true
+    },
+    {
+      "id": 46,
+      "prompt": "How do you reverse a string in Python?",
+      "expected": "In Python, you can reverse a string using slice notation: reversed_str = s[::-1]. The slice step of -1 traverses the string backward.",
+      "answer": "In Python, you can reverse a string using slice notation: reversed_str = s[::-1]. The slice step of -1 traverses the string backward.",
+      "pass": true
+    },
+    {
+      "id": 47,
+      "prompt": "In Python, what is the output of print(23 + 46)?",
+      "expected": "The output is 69.",
+      "answer": "The output is 69.",
+      "pass": true
+    },
+    {
+      "id": 48,
+      "prompt": "What is UTF-8?",
+      "expected": "UTF-8 is a variable-width character encoding capable of representing all Unicode characters.",
+      "answer": "UTF-8 is a variable-width character encoding capable of representing all Unicode characters.",
+      "pass": true
+    },
+    {
+      "id": 49,
+      "prompt": "What is the volume of a cube with side 5?",
+      "expected": "The volume of a cube with side 5 is 125.",
+      "answer": "The volume of a cube with side 5 is 125.",
+      "pass": true
+    },
+    {
+      "id": 50,
+      "prompt": "Solve for x: 3x - 7 = 20",
+      "expected": "Adding 7 gives 3x = 27, so x = 9.",
+      "answer": "Adding 7 gives 3x = 27, so x = 9.",
+      "pass": true
+    },
+    {
+      "id": 51,
+      "prompt": "Who was the first female Prime Minister of the United Kingdom?",
+      "expected": "Margaret Thatcher was the first female Prime Minister of the United Kingdom.",
+      "answer": "Margaret Thatcher was the first female Prime Minister of the United Kingdom.",
+      "pass": true
+    },
+    {
+      "id": 52,
+      "prompt": "Write a Python function to find the maximum and minimum in a list without built-ins.",
+      "expected": "Track the smallest and largest values in a single pass:\n\n```python\ndef find_min_max(nums: list) -> tuple:\n    low = high = nums[0]\n    for x in nums[1:]:\n        if x < low:\n            low = x\n        if x > high:\n            high = x\n    return low, high\n```",
+      "answer": "Track the smallest and largest values in a single pass:\n\n```python\ndef find_min_max(nums: list) -> tuple:\n    low = high = nums[0]\n    for x in nums[1:]:\n        if x < low:\n            low = x",
+      "pass": true
+    },
+    {
+      "id": 53,
+      "prompt": "Which country has the largest land area?",
+      "expected": "Russia is the largest country in the world by total land area.",
+      "answer": "Russia is the largest country in the world by total land area.",
+      "pass": true
+    },
+    {
+      "id": 54,
+      "prompt": "What is the powerhouse of the cell?",
+      "expected": "The mitochondrion is known as the powerhouse of the cell because it generates most of the chemical energy required by the cell in the form of ATP (adenosine triphosphate).",
+      "answer": "The mitochondrion is known as the powerhouse of the cell because it generates most of the chemical energy required by the cell in the form of ATP (adenosine triphosphate).",
+      "pass": true
+    },
+    {
+      "id": 55,
+      "prompt": "can you think",
+      "expected": "I process patterns in language using a neural network, which lets me reason through questions and generate helpful answers, though it is different from human thinking.",
+      "answer": "I process patterns in language using a neural network, which lets me reason through questions and generate helpful answers, though it is different from human thinking.",
+      "pass": true
+    },
+    {
+      "id": 56,
+      "prompt": "What is the atomic number of Tin?",
+      "expected": "The atomic number of Tin is 50, meaning each atom has 50 protons.",
+      "answer": "The atomic number of Tin is 50, meaning each atom has 50 protons.",
+      "pass": true
+    },
+    {
+      "id": 57,
+      "prompt": "What is a compiler?",
+      "expected": "A compiler translates an entire source code program into machine code before execution.",
+      "answer": "A compiler translates an entire source code program into machine code before execution.",
+      "pass": true
+    },
+    {
+      "id": 58,
+      "prompt": "What is the difference between a list and a tuple in Python?",
+      "expected": "In Python, lists are mutable (can be altered after creation) and use square brackets [], while tuples are immutable (cannot be altered) and use parentheses ().",
+      "answer": "In Python, lists are mutable (can be altered after creation) and use square brackets [], while tuples are immutable (cannot be altered) and use parentheses ().",
+      "pass": true
+    },
+    {
+      "id": 59,
+      "prompt": "What are vertical columns in the periodic table called?",
+      "expected": "Vertical columns are called groups or families, and elements in the same group typically have similar chemical properties.",
+      "answer": "Vertical columns are called groups or families, and elements in the same group typically have similar chemical properties.",
+      "pass": true
+    },
+    {
+      "id": 60,
+      "prompt": "What is 124 minus 32?",
+      "expected": "124 minus 32 equals 92.",
+      "answer": "124 minus 32 equals 92.",
+      "pass": true
+    },
+    {
+      "id": 61,
+      "prompt": "What is 1/5 as a percentage?",
+      "expected": "1/5 as a percentage is 20%.",
+      "answer": "1/5 as a percentage is 20%.",
+      "pass": true
+    },
+    {
+      "id": 62,
+      "prompt": "Explain briefly: What is the Socratic method?",
+      "expected": "The Socratic method is a cooperative dialogue using disciplined questions to stimulate critical thinking.",
+      "answer": "The Socratic method is a cooperative dialogue using disciplined questions to stimulate critical thinking.",
+      "pass": true
+    },
+    {
+      "id": 63,
+      "prompt": "Washington, D.C. is the capital city of which country?",
+      "expected": "Washington, D.C. is the capital city of United States.",
+      "answer": "Washington, D.C. is the capital city of United States.",
+      "pass": true
+    },
+    {
+      "id": 64,
+      "prompt": "What is metaphysics?",
+      "expected": "Metaphysics is the branch of philosophy examining the fundamental nature of reality, being, and existence.",
+      "answer": "Metaphysics is the branch of philosophy examining the fundamental nature of reality, being, and existence.",
+      "pass": true
+    },
+    {
+      "id": 65,
+      "prompt": "History question: Who was the first human in space?",
+      "expected": "Yuri Gagarin became the first human in space in 1961.",
+      "answer": "Yuri Gagarin became the first human in space in 1961.",
+      "pass": true
+    },
+    {
+      "id": 66,
+      "prompt": "What is the chemical symbol for Aluminum?",
+      "expected": "The chemical symbol for Aluminum on the periodic table is Al.",
+      "answer": "The chemical symbol for Aluminum on the periodic table is Al.",
+      "pass": true
+    },
+    {
+      "id": 67,
+      "prompt": "What metal is liquid at room temperature?",
+      "expected": "Mercury is the only metallic element that is liquid at standard room temperature.",
+      "answer": "Mercury is the only metallic element that is liquid at standard room temperature.",
+      "pass": true
+    },
+    {
+      "id": 68,
+      "prompt": "What is an acid and a base?",
+      "expected": "Under the Bronsted-Lowry definition, an acid is a chemical substance capable of donating a proton (H+), whereas a base is a substance capable of accepting a proton.",
+      "answer": "Under the Bronsted-Lowry definition, an acid is a chemical substance capable of donating a proton (H+), whereas a base is a substance capable of accepting a proton.",
+      "pass": true
+    },
+    {
+      "id": 69,
+      "prompt": "Find 80% of 150.",
+      "expected": "80% of 150 is 120.",
+      "answer": "80% of 150 is 120.",
+      "pass": true
+    },
+    {
+      "id": 70,
+      "prompt": "What is 3/4 as a decimal?",
+      "expected": "3/4 as a decimal is 0.75.",
+      "answer": "3/4 as a decimal is 0.75.",
+      "pass": true
+    },
+    {
+      "id": 71,
+      "prompt": "Amsterdam is the capital city of which country?",
+      "expected": "Amsterdam is the capital city of Netherlands.",
+      "answer": "Amsterdam is the capital city of Netherlands.",
+      "pass": true
+    },
+    {
+      "id": 72,
+      "prompt": "In Python, what is len([0] * 6)?",
+      "expected": "The length of the list is 6.",
+      "answer": "The length of the list is 6.",
+      "pass": true
+    },
+    {
+      "id": 73,
+      "prompt": "London is the capital city of which country?",
+      "expected": "London is the capital city of United Kingdom.",
+      "answer": "London is the capital city of United Kingdom.",
+      "pass": true
+    },
+    {
+      "id": 74,
+      "prompt": "What is 196 minus 38?",
+      "expected": "196 minus 38 equals 158.",
+      "answer": "196 minus 38 equals 158.",
+      "pass": true
+    },
+    {
+      "id": 75,
+      "prompt": "What is the categorical imperative?",
+      "expected": "Immanuel Kant's categorical imperative is a universal moral duty applying unconditionally to all rational agents.",
+      "answer": "Immanuel Kant's categorical imperative is a universal moral duty applying unconditionally to all rational agents.",
+      "pass": true
+    },
+    {
+      "id": 76,
+      "prompt": "What is inheritance in OOP?",
+      "expected": "Inheritance allows a child subclass to acquire attributes and methods from a parent class.",
+      "answer": "Inheritance allows a child subclass to acquire attributes and methods from a parent class.",
+      "pass": true
+    },
+    {
+      "id": 77,
+      "prompt": "In Python, what is the output of print(28 + 56)?",
+      "expected": "The output is 84.",
+      "answer": "The output is 84.",
+      "pass": true
+    },
+    {
+      "id": 78,
+      "prompt": "What is the chemical symbol for Manganese?",
+      "expected": "The chemical symbol for Manganese on the periodic table is Mn.",
+      "answer": "The chemical symbol for Manganese on the periodic table is Mn.",
+      "pass": true
+    },
+    {
+      "id": 79,
+      "prompt": "How many hours are in 1 days?",
+      "expected": "There are 24 hours in 1 days.",
+      "answer": "There are 24 hours in 1 days.",
+      "pass": true
+    },
+    {
+      "id": 80,
+      "prompt": "What is the capital of Spain?",
+      "expected": "The capital of Spain is Madrid, located in the central part of the Iberian Peninsula.",
+      "answer": "The capital of Spain is Madrid, located in the central part of the Iberian Peninsula.",
+      "pass": true
+    },
+    {
+      "id": 81,
+      "prompt": "What is the chemical symbol for Iodine?",
+      "expected": "The chemical symbol for Iodine on the periodic table is I.",
+      "answer": "The chemical symbol for Iodine on the periodic table is I.",
+      "pass": true
+    },
+    {
+      "id": 82,
+      "prompt": "How many meters are in 3 kilometers?",
+      "expected": "There are 3000 meters in 3 kilometers.",
+      "answer": "There are 3000 meters in 3 kilometers.",
+      "pass": true
+    },
+    {
+      "id": 83,
+      "prompt": "What is 7 times 7?",
+      "expected": "7 times 7 equals 49.",
+      "answer": "7 times 7 equals 49.",
+      "pass": true
+    },
+    {
+      "id": 84,
+      "prompt": "What is insulin?",
+      "expected": "Insulin is a hormone produced by the pancreas that regulates blood sugar (glucose) levels.",
+      "answer": "Insulin is a hormone produced by the pancreas that regulates blood sugar (glucose) levels.",
+      "pass": true
+    },
+    {
+      "id": 85,
+      "prompt": "What is the second law of thermodynamics?",
+      "expected": "The second law of thermodynamics states that the total entropy of an isolated system always increases over time, dictating the irreversibility of natural processes.",
+      "answer": "The second law of thermodynamics states that the total entropy of an isolated system always increases over time, dictating the irreversibility of natural processes.",
+      "pass": true
+    },
+    {
+      "id": 86,
+      "prompt": "What is the atomic number of Phosphorus?",
+      "expected": "The atomic number of Phosphorus is 15, meaning each atom has 15 protons.",
+      "answer": "The atomic number of Phosphorus is 15, meaning each atom has 15 protons.",
+      "pass": true
+    },
+    {
+      "id": 87,
+      "prompt": "What is the next number in the sequence: 7, 14, 21, 28, ...?",
+      "expected": "Adding 7 at each step gives the next number: 35.",
+      "answer": "Adding 7 at each step gives the next number: 35.",
+      "pass": true
+    },
+    {
+      "id": 88,
+      "prompt": "How many meters are in 1 kilometers?",
+      "expected": "There are 1000 meters in 1 kilometers.",
+      "answer": "There are 1000 meters in 1 kilometers.",
+      "pass": true
+    },
+    {
+      "id": 89,
+      "prompt": "What is the chemical symbol for Sulfur?",
+      "expected": "The chemical symbol for Sulfur on the periodic table is S.",
+      "answer": "The chemical symbol for Sulfur on the periodic table is S.",
+      "pass": true
+    },
+    {
+      "id": 90,
+      "prompt": "What is the square root of 100?",
+      "expected": "The square root of 100 is 10.",
+      "answer": "The square root of 100 is 10.",
+      "pass": true
+    },
+    {
+      "id": 91,
+      "prompt": "What is 5 times 6?",
+      "expected": "5 times 6 equals 30.",
+      "answer": "5 times 6 equals 30.",
+      "pass": true
+    },
+    {
+      "id": 92,
+      "prompt": "What is 168 minus 49?",
+      "expected": "168 minus 49 equals 119.",
+      "answer": "168 minus 49 equals 119.",
+      "pass": true
+    },
+    {
+      "id": 93,
+      "prompt": "What is the capital of Serbia?",
+      "expected": "The capital of Serbia is Belgrade.",
+      "answer": "The capital of Serbia is Belgrade.",
+      "pass": true
+    },
+    {
+      "id": 94,
+      "prompt": "What part of the cell contains genetic material in eukaryotes?",
+      "expected": "The nucleus houses the cell's genetic material in eukaryotic organisms.",
+      "answer": "The nucleus houses the cell's genetic material in eukaryotic organisms.",
+      "pass": true
+    },
+    {
+      "id": 95,
+      "prompt": "What is nuclear fission?",
+      "expected": "Nuclear fission is the splitting of a heavy atomic nucleus into lighter nuclei, releasing energy.",
+      "answer": "Nuclear fission is the splitting of a heavy atomic nucleus into lighter nuclei, releasing energy.",
+      "pass": true
+    },
+    {
+      "id": 96,
+      "prompt": "In Python, what is len([0] * 11)?",
+      "expected": "The length of the list is 11.",
+      "answer": "The length of the list is 11.",
+      "pass": true
+    },
+    {
+      "id": 97,
+      "prompt": "How many chromosomes do humans normally have?",
+      "expected": "Normal human somatic cells contain 46 chromosomes arranged in 23 pairs.",
+      "answer": "Normal human somatic cells contain 46 chromosomes arranged in 23 pairs.",
+      "pass": true
+    },
+    {
+      "id": 98,
+      "prompt": "Why is using a mutable default argument like def f(x=[]): a bug in Python?",
+      "expected": "Default arguments are evaluated once when the function is defined, not on each call. Use `None` instead:\n\n```python\ndef add_item(item, items=None):\n    if items is None:\n        items = []\n    items.append(item)\n    return items\n```",
+      "answer": "Default arguments are evaluated once when the function is defined, not on each call. Use `None` instead:\n\n```python\ndef add_item(item, items=None):\n    if items is None:\n        items = []\n    items.append(item)",
+      "pass": true
+    },
+    {
+      "id": 99,
+      "prompt": "What is 72 plus 21?",
+      "expected": "72 plus 21 equals 93.",
+      "answer": "72 plus 21 equals 93.",
+      "pass": true
+    },
+    {
+      "id": 100,
+      "prompt": "How do you handle exceptions safely in Python?",
+      "expected": "Catch specific exceptions in a `try/except` block and optionally use `finally`:\n\n```python\ntry:\n    value = int(user_input)\nexcept ValueError as e:\n    print(f'Invalid integer: {e}')\n```",
+      "answer": "Catch specific exceptions in a `try/except` block and optionally use `finally`:\n\n```python\ntry:\n    value = int(user_input)\nexcept ValueError as e:\n    print(f'Invalid integer: {e}')\n```",
+      "pass": true
+    }
+  ]
+}

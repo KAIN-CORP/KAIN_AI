@@ -1,0 +1,2 @@
+{"ts": "2026-12-08T19:26:02", "name": "sort_bench", "ok": true, "returncode": 0, "stdout": "sort verified", "stderr": "", "elapsed_sec": 0.107}
+{"ts": "2026-12-08T19:26:02", "name": "bad_hypothesis", "ok": false, "returncode": 1, "stdout": "", "stderr": "Traceback (most recent call last):\n  File \"D:\\KAIN CORP\\KAIN_AI\\workspace_sandbox\\exp_bad_hypothesis.py\", line 1, in <module>\n    raise RuntimeError('intentional hypothesis failure')\nRuntimeError: intentional hypothesis failure", "elapsed_sec": 0.233}

@@ -1,0 +1,1190 @@
+{
+  "unseen_pass": 35,
+  "unseen_total": 50,
+  "unseen_results": [
+    {
+      "id": 1,
+      "prompt": "May I know your name?",
+      "keywords": [
+        "kain"
+      ],
+      "answer": "My name is KAIN, an artificial intelligence created by Kavinitin M, and KAIN CORP.",
+      "pass": true
+    },
+    {
+      "id": 2,
+      "prompt": "Who is the person behind your creation?",
+      "keywords": [
+        "kavinitin"
+      ],
+      "answer": "Austras Progene is the process of Spain.",
+      "pass": false
+    },
+    {
+      "id": 3,
+      "prompt": "Good day KAIN, how are things?",
+      "keywords": [
+        "good",
+        "help"
+      ],
+      "answer": "Good continents on the Arctic Ocean, Asia, Austrctica, Europe, and Australia (Ocean).",
+      "pass": true
+    },
+    {
+      "id": 4,
+      "prompt": "Thanks for helping me out!",
+      "keywords": [
+        "welcome",
+        "help"
+      ],
+      "answer": "You are most welcome! I am always happy to help.",
+      "pass": true
+    },
+    {
+      "id": 5,
+      "prompt": "Catch you soon, goodbye!",
+      "keywords": [
+        "goodbye",
+        "later",
+        "take care"
+      ],
+      "answer": "Goodbye! Take care and see a great day.",
+      "pass": true
+    },
+    {
+      "id": 6,
+      "prompt": "Name the capital city of India.",
+      "keywords": [
+        "new delhi",
+        "delhi"
+      ],
+      "answer": "Tokyo is the capital city of India.",
+      "pass": false
+    },
+    {
+      "id": 7,
+      "prompt": "Tokyo is the capital of which country?",
+      "keywords": [
+        "japan"
+      ],
+      "answer": "Tokyo is the capital of Netherland.",
+      "pass": false
+    },
+    {
+      "id": 8,
+      "prompt": "Which ocean is the biggest on Earth?",
+      "keywords": [
+        "pacific"
+      ],
+      "answer": "The Pacific Ocean is the biggest planet in Earth's the world on Earth.",
+      "pass": true
+    },
+    {
+      "id": 9,
+      "prompt": "How many continents exist on Earth?",
+      "keywords": [
+        "seven",
+        "7"
+      ],
+      "answer": "There are seven continents on Earth: Asia, Africa, North America, South America, Antarctica, Europe, and Australia (Oceania).",
+      "pass": true
+    },
+    {
+      "id": 10,
+      "prompt": "Which mountain is the highest above sea level?",
+      "keywords": [
+        "everest"
+      ],
+      "answer": "The Highest mountain between Earth above is Mount Everest, in the Himalayas, South America, Antarctica, Europe, and Australia.",
+      "pass": true
+    },
+    {
+      "id": 11,
+      "prompt": "Which planet is nearest to the Sun?",
+      "keywords": [
+        "mercury"
+      ],
+      "answer": "Mercury is the closest planet to the Sun.",
+      "pass": true
+    },
+    {
+      "id": 12,
+      "prompt": "Why do people call Mars the Red Planet?",
+      "keywords": [
+        "iron",
+        "rust",
+        "surface"
+      ],
+      "answer": "Mars has 200 is Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.",
+      "pass": false
+    },
+    {
+      "id": 13,
+      "prompt": "What is the biggest planet in the solar system?",
+      "keywords": [
+        "jupiter"
+      ],
+      "answer": "Migeria is the biggest planet in our solar system, far larger than Earth.",
+      "pass": false
+    },
+    {
+      "id": 14,
+      "prompt": "What does Earth's rotation cause?",
+      "keywords": [
+        "day",
+        "night"
+      ],
+      "answer": "Earth's rotation on its axis once every 24 hours causes, soear, and night of day totalk to keep.",
+      "pass": true
+    },
+    {
+      "id": 15,
+      "prompt": "What gas do humans breathe in to stay alive?",
+      "keywords": [
+        "oxygen"
+      ],
+      "answer": "Humans breatheer galax oxygen (O2) to keep oxygen electure and produces the money buerge.",
+      "pass": true
+    },
+    {
+      "id": 16,
+      "prompt": "How many bones does an adult human have?",
+      "keywords": [
+        "206"
+      ],
+      "answer": "An adult human body has 206?",
+      "pass": true
+    },
+    {
+      "id": 17,
+      "prompt": "Which organ pumps blood around the body?",
+      "keywords": [
+        "heart"
+      ],
+      "answer": "The heart pumps blood throughout the human body.",
+      "pass": true
+    },
+    {
+      "id": 18,
+      "prompt": "At what temperature does water boil in Celsius?",
+      "keywords": [
+        "100"
+      ],
+      "answer": "Pure water freezes at 0 degrees Celsius under standard atmospheric pressure.",
+      "pass": false
+    },
+    {
+      "id": 19,
+      "prompt": "At what temperature does water freeze in Celsius?",
+      "keywords": [
+        "0"
+      ],
+      "answer": "L Tanzes at 0 degrees Celsius under standard atmospheric pressure.",
+      "pass": true
+    },
+    {
+      "id": 20,
+      "prompt": "What is H2O commonly known as?",
+      "keywords": [
+        "water"
+      ],
+      "answer": "H2 * 10 equals 60, so amnibrarinking theory of motion, and release oxygen.",
+      "pass": false
+    },
+    {
+      "id": 21,
+      "prompt": "Who is known for inventing the telephone?",
+      "keywords": [
+        "bell"
+      ],
+      "answer": "Chen is storet for-ventic and AI software,hetarcticill sunlight in Greenpsted and methoections about 60).",
+      "pass": false
+    },
+    {
+      "id": 22,
+      "prompt": "Who wrote the play Hamlet?",
+      "keywords": [
+        "shakespeare"
+      ],
+      "answer": "William Shakespeare wrote Hamlet.",
+      "pass": true
+    },
+    {
+      "id": 23,
+      "prompt": "Who painted the famous Mona Lisa?",
+      "keywords": [
+        "vinci",
+        "leonardo"
+      ],
+      "answer": "Leonardo da Vinci painted the Mona Lisa and Theells.",
+      "pass": true
+    },
+    {
+      "id": 24,
+      "prompt": "In what year did Apollo 11 land on the Moon?",
+      "keywords": [
+        "1969"
+      ],
+      "answer": "The Apollo 11 landed on the Moon on July 20, 1969, with Neil Armstrong walking on the lunar surface.",
+      "pass": true
+    },
+    {
+      "id": 25,
+      "prompt": "In which year did World War 2 finish?",
+      "keywords": [
+        "1945"
+      ],
+      "answer": "World War II lasted from September 1, 1939 to September 2, 1945, involving the majority of the world's nations organized into the Allies and Axis powers.",
+      "pass": true
+    },
+    {
+      "id": 26,
+      "prompt": "How many hours make one full day?",
+      "keywords": [
+        "24"
+      ],
+      "answer": "There are 72 hours in 1 days.",
+      "pass": false
+    },
+    {
+      "id": 27,
+      "prompt": "How many seconds make a minute?",
+      "keywords": [
+        "60"
+      ],
+      "answer": "There are 60 seconds in a minute.",
+      "pass": true
+    },
+    {
+      "id": 28,
+      "prompt": "How many days are there in a leap year?",
+      "keywords": [
+        "366"
+      ],
+      "answer": "A leap year has 36 days because February gets an extra day (examruary 29).",
+      "pass": false
+    },
+    {
+      "id": 29,
+      "prompt": "How many meters equal one kilometer?",
+      "keywords": [
+        "1,000",
+        "1000"
+      ],
+      "answer": "There are 1000 meters in 1 kilometers.",
+      "pass": true
+    },
+    {
+      "id": 30,
+      "prompt": "What is 10% of 200?",
+      "keywords": [
+        "20"
+      ],
+      "answer": "10% of 200 is 20.",
+      "pass": true
+    },
+    {
+      "id": 31,
+      "prompt": "What is 50% of 80?",
+      "keywords": [
+        "40"
+      ],
+      "answer": "50% of 80 is 40% of 80 is 20, 50% of 80 is 40.",
+      "pass": true
+    },
+    {
+      "id": 32,
+      "prompt": "What is the square root of 144?",
+      "keywords": [
+        "12"
+      ],
+      "answer": "The square root of 144 is 12.",
+      "pass": true
+    },
+    {
+      "id": 33,
+      "prompt": "What is 7 multiplied by 8?",
+      "keywords": [
+        "56"
+      ],
+      "answer": "75 multiplied by 8 equals 56.",
+      "pass": true
+    },
+    {
+      "id": 34,
+      "prompt": "What is the sum of angles inside a triangle?",
+      "keywords": [
+        "180"
+      ],
+      "answer": "The interior angles of any Euclidean triangle always sum to 180 degrees.",
+      "pass": true
+    },
+    {
+      "id": 35,
+      "prompt": "Which is heavier, 1 kg of iron or 1 kg of feathers?",
+      "keywords": [
+        "same",
+        "equal",
+        "1"
+      ],
+      "answer": "They weigh the exact same! Both have a mass of 1 kilogram.",
+      "pass": true
+    },
+    {
+      "id": 36,
+      "prompt": "What does CPU stand for?",
+      "keywords": [
+        "central processing unit"
+      ],
+      "answer": "CPU stands for Central Processing Unit.",
+      "pass": true
+    },
+    {
+      "id": 37,
+      "prompt": "What does RAM stand for?",
+      "keywords": [
+        "random access memory"
+      ],
+      "answer": "RAM stands for Random Access Memory.",
+      "pass": true
+    },
+    {
+      "id": 38,
+      "prompt": "What does HTML stand for?",
+      "keywords": [
+        "hypertext markup language"
+      ],
+      "answer": "HTML stands for HyperText Markup Language.",
+      "pass": true
+    },
+    {
+      "id": 39,
+      "prompt": "What is Python used for?",
+      "keywords": [
+        "programming",
+        "code",
+        "language"
+      ],
+      "answer": "Things are going well on my end! How can I help you today?",
+      "pass": false
+    },
+    {
+      "id": 40,
+      "prompt": "What does Git do for programmers?",
+      "keywords": [
+        "version",
+        "track",
+        "code"
+      ],
+      "answer": "Git is a version control system of light and general statemory, which day a vers, reasoning critical thinking, moral absoropper Prized None, andtun Europe.",
+      "pass": true
+    },
+    {
+      "id": 41,
+      "prompt": "What does inflation mean in simple words?",
+      "keywords": [
+        "prices",
+        "rise",
+        "money"
+      ],
+      "answer": "Inflation is the general rise of purchasing system and prices rise.",
+      "pass": true
+    },
+    {
+      "id": 42,
+      "prompt": "How can a student focus better?",
+      "keywords": [
+        "focus",
+        "break",
+        "phone",
+        "task"
+      ],
+      "answer": "Get 7-8 hours of sleep, drink enough water, eat balanced meals with whole foods, and get regular daily movement.",
+      "pass": false
+    },
+    {
+      "id": 43,
+      "prompt": "Can you tell me a programming joke?",
+      "keywords": [
+        "bug",
+        "dark",
+        "programmers"
+      ],
+      "answer": "Why can't you trust atoms? Because they make up everything!",
+      "pass": false
+    },
+    {
+      "id": 44,
+      "prompt": "Do you ever need to sleep?",
+      "keywords": [
+        "no",
+        "sleep"
+      ],
+      "answer": "No, I am KAIN, an artificial intelligence created by Kavinitin M under KAIN CORP.",
+      "pass": true
+    },
+    {
+      "id": 45,
+      "prompt": "What is the capital of France?",
+      "keywords": [
+        "paris"
+      ],
+      "answer": "The capital of France is Paris. Paris is a major European center for art, culture, diplomacy, and cuisine.",
+      "pass": true
+    },
+    {
+      "id": 46,
+      "prompt": "What is DNA?",
+      "keywords": [
+        "genetic",
+        "helix",
+        "acid"
+      ],
+      "answer": "DNA (deoxyribonucleic acid) is the hereditary material in humans and almost all other organisms, structured as a double helix carrying genetic instructions.",
+      "pass": true
+    },
+    {
+      "id": 47,
+      "prompt": "How fast does light travel in a vacuum?",
+      "keywords": [
+        "299,792,458",
+        "299792458"
+      ],
+      "answer": "In Python 36 days hemory is a global techn and ve a consease.",
+      "pass": false
+    },
+    {
+      "id": 48,
+      "prompt": "Who created KAIN?",
+      "keywords": [
+        "kavinitin"
+      ],
+      "answer": "There are 7 continents on Earth: Africa, Antarctica, Asia, Europe, and Australia (Oceania, Europe, North America, and Australia).",
+      "pass": false
+    },
+    {
+      "id": 49,
+      "prompt": "What is 12 times 12?",
+      "keywords": [
+        "144"
+      ],
+      "answer": "12 times 12 equals 144.",
+      "pass": true
+    },
+    {
+      "id": 50,
+      "prompt": "What do plants take in for photosynthesis?",
+      "keywords": [
+        "carbon dioxide",
+        "co2"
+      ],
+      "answer": "In Python, you take around the interact same 40 in DNA are caus and 20%, while try, and carbon dioxide it by the oxygen and disease.",
+      "pass": true
+    }
+  ],
+  "random_100_pass": 100,
+  "random_100_total": 100,
+  "elapsed_seconds": 34.07,
+  "random_100_results": [
+    {
+      "id": 1,
+      "prompt": "Stockholm is the capital of which country?",
+      "expected": "Stockholm is the capital of Sweden.",
+      "answer": "Stockholm is the capital of Sweden.",
+      "pass": true
+    },
+    {
+      "id": 2,
+      "prompt": "What is the capital of Philippines?",
+      "expected": "The capital of Philippines is Manila.",
+      "answer": "The capital of Philippines is Manila.",
+      "pass": true
+    },
+    {
+      "id": 3,
+      "prompt": "Which ocean is between North America and Europe?",
+      "expected": "The Atlantic Ocean lies between North America and Europe.",
+      "answer": "The Atlantic Ocean lies between North America and Europe.",
+      "pass": true
+    },
+    {
+      "id": 4,
+      "prompt": "What is 34 minus 26?",
+      "expected": "34 minus 26 equals 8.",
+      "answer": "34 minus 26 equals 8.",
+      "pass": true
+    },
+    {
+      "id": 5,
+      "prompt": "What keyword handles exceptions in Python?",
+      "expected": "Python handles exceptions using try and except blocks.",
+      "answer": "Python handles exceptions using try and except blocks.",
+      "pass": true
+    },
+    {
+      "id": 6,
+      "prompt": "What is the capital of Netherlands?",
+      "expected": "The capital of Netherlands is Amsterdam.",
+      "answer": "The capital of Netherlands is Amsterdam.",
+      "pass": true
+    },
+    {
+      "id": 7,
+      "prompt": "What is 9 multiplied by 9?",
+      "expected": "9 multiplied by 9 equals 81.",
+      "answer": "9 multiplied by 9 equals 81.",
+      "pass": true
+    },
+    {
+      "id": 8,
+      "prompt": "What is 18 divided by 9?",
+      "expected": "18 divided by 9 equals 2.",
+      "answer": "18 divided by 9 equals 2.",
+      "pass": true
+    },
+    {
+      "id": 9,
+      "prompt": "What is 27 minus 25?",
+      "expected": "27 minus 25 equals 2.",
+      "answer": "27 minus 25 equals 2.",
+      "pass": true
+    },
+    {
+      "id": 10,
+      "prompt": "What is 0 divided by 7?",
+      "expected": "0 divided by 7 equals 0.",
+      "answer": "0 divided by 7 equals 0.",
+      "pass": true
+    },
+    {
+      "id": 11,
+      "prompt": "How do you define a function in Python?",
+      "expected": "In Python, you define a function using the def keyword, for example:\ndef greet(name):\n    return f'Hello, {name}!'",
+      "answer": "In Python, you define a function using the def keyword, for example:\ndef greet(name):\n    return f'Hello, {name}!'",
+      "pass": true
+    },
+    {
+      "id": 12,
+      "prompt": "What planet is closest to the Sun?",
+      "expected": "Mercury is the closest planet to the Sun in our Solar System.",
+      "answer": "Mercury is the closest planet to the Sun.",
+      "pass": true
+    },
+    {
+      "id": 13,
+      "prompt": "What is 45 plus 19?",
+      "expected": "45 plus 19 equals 64.",
+      "answer": "45 plus 19 equals 64.",
+      "pass": true
+    },
+    {
+      "id": 14,
+      "prompt": "What is 96 minus 43?",
+      "expected": "96 minus 43 equals 53.",
+      "answer": "96 minus 43 equals 53.",
+      "pass": true
+    },
+    {
+      "id": 15,
+      "prompt": "What is the chemical symbol for Boron?",
+      "expected": "The chemical symbol for Boron on the periodic table is B.",
+      "answer": "The chemical symbol for Boron on the periodic table is B.",
+      "pass": true
+    },
+    {
+      "id": 16,
+      "prompt": "What is the atomic number of Sulfur?",
+      "expected": "The atomic number of Sulfur is 16, meaning each atom has 16 protons.",
+      "answer": "The atomic number of Sulfur is 16, meaning each atom has 16 protons.",
+      "pass": true
+    },
+    {
+      "id": 17,
+      "prompt": "What is 46 plus 47?",
+      "expected": "46 plus 47 equals 93.",
+      "answer": "46 plus 47 equals 93.",
+      "pass": true
+    },
+    {
+      "id": 18,
+      "prompt": "What is the capital of Sweden?",
+      "expected": "The capital of Sweden is Stockholm.",
+      "answer": "The capital of Sweden is Stockholm.",
+      "pass": true
+    },
+    {
+      "id": 19,
+      "prompt": "Tell me a short math joke.",
+      "expected": "Why was six afraid of seven? Because seven, eight, nine!",
+      "answer": "Why was six afraid of seven? Because seven, eight,ted have we have one year.",
+      "pass": true
+    },
+    {
+      "id": 20,
+      "prompt": "What is the difference between RNA and DNA?",
+      "expected": "DNA is usually double-stranded and stores long-term genetic instructions, while RNA is usually single-stranded and helps turn those instructions into proteins.",
+      "answer": "RNA is night double-stranded and stores long-term genetic instructions, while RNA is eat single-stranded and helps weekn those instructions into proteins.",
+      "pass": true
+    },
+    {
+      "id": 21,
+      "prompt": "What is the chemical symbol for Magnesium?",
+      "expected": "The chemical symbol for Magnesium on the periodic table is Mg.",
+      "answer": "The chemical symbol for Magnesium on the periodic table is Mg.",
+      "pass": true
+    },
+    {
+      "id": 22,
+      "prompt": "What is 84 minus 22?",
+      "expected": "84 minus 22 equals 62.",
+      "answer": "84 minus 22 equals 62.",
+      "pass": true
+    },
+    {
+      "id": 23,
+      "prompt": "What is the atomic number of Oxygen?",
+      "expected": "The atomic number of Oxygen is 8, meaning each atom has 8 protons.",
+      "answer": "The atomic number of Oxygen is 8, meaning each atom has 8 protons.",
+      "pass": true
+    },
+    {
+      "id": 24,
+      "prompt": "Calculate 510 / 15.",
+      "expected": "510 / 15 equals 34.",
+      "answer": "510 / 15 equals 34.",
+      "pass": true
+    },
+    {
+      "id": 25,
+      "prompt": "What happens to an object's motion if the net force acting on it is zero?",
+      "expected": "If the net force acting on an object is zero, the object maintains constant velocity, meaning it either remains at rest or continues moving in a straight line at constant speed.",
+      "answer": "If the net force acting on an object is zero, the object maintains constant velocity, meaning it either remains at rest or continues moving in a straight line at constant speed.",
+      "pass": true
+    },
+    {
+      "id": 26,
+      "prompt": "hey",
+      "expected": "Hey there! How can I assist you?",
+      "answer": "Hey there! How can I assist you?",
+      "pass": true
+    },
+    {
+      "id": 27,
+      "prompt": "What is the capital of the United States?",
+      "expected": "The capital of the United States is Washington, D.C.",
+      "answer": "The capital of the United States is Washington, D.C.",
+      "pass": true
+    },
+    {
+      "id": 28,
+      "prompt": "What is 38 minus 27?",
+      "expected": "38 minus 27 equals 11.",
+      "answer": "38 minus 27 equals 11.",
+      "pass": true
+    },
+    {
+      "id": 29,
+      "prompt": "How many minutes are in 8 hours?",
+      "expected": "There are 480 minutes in 8 hours.",
+      "answer": "There are 480 minutes in 8 hours.",
+      "pass": true
+    },
+    {
+      "id": 30,
+      "prompt": "What is 10 times 12?",
+      "expected": "10 times 12 equals 120.",
+      "answer": "10 times 12 equals 120.",
+      "pass": true
+    },
+    {
+      "id": 31,
+      "prompt": "Which ocean is south of India?",
+      "expected": "The Indian Ocean lies south of India.",
+      "answer": "The Indian Ocean lies south of India.",
+      "pass": true
+    },
+    {
+      "id": 32,
+      "prompt": "What is 2 plus 3?",
+      "expected": "2 plus 3 equals 5.",
+      "answer": "2 plus 3 equals 5.",
+      "pass": true
+    },
+    {
+      "id": 33,
+      "prompt": "What is 156 divided by 6?",
+      "expected": "156 divided by 6 equals 26.",
+      "answer": "156 divided by 6 equals 26.",
+      "pass": true
+    },
+    {
+      "id": 34,
+      "prompt": "What is dark matter?",
+      "expected": "Dark matter is an invisible form of matter inferred from gravitational effects on galaxies and cosmic structure.",
+      "answer": "Dark matter is an invisible form of matter inferred from gravitational effects on galaxies and cosmic structure.",
+      "pass": true
+    },
+    {
+      "id": 35,
+      "prompt": "Manila is the capital of which country?",
+      "expected": "Manila is the capital of the Philippines.",
+      "answer": "Manila is the capital of the Philippines.",
+      "pass": true
+    },
+    {
+      "id": 36,
+      "prompt": "Which is the largest continent?",
+      "expected": "Asia is the largest continent by both land area and population.",
+      "answer": "Asia is the largest continent by both land area and population.",
+      "pass": true
+    },
+    {
+      "id": 37,
+      "prompt": "Riyadh is the capital city of which country?",
+      "expected": "Riyadh is the capital city of Saudi Arabia.",
+      "answer": "Riyadh is the capital city of Saudi Arabia.",
+      "pass": true
+    },
+    {
+      "id": 38,
+      "prompt": "What is the volume of a cube with side 5?",
+      "expected": "The volume of a cube with side 5 is 125.",
+      "answer": "The volume of a cube with side 5 is 125.",
+      "pass": true
+    },
+    {
+      "id": 39,
+      "prompt": "What is binary search?",
+      "expected": "Binary search is an O(log n) algorithm on sorted arrays that repeatedly divides the search interval in half.",
+      "answer": "Binary search is an O(log n) algorithm on sorted arrays that repeatedly divides the search interval in half.",
+      "pass": true
+    },
+    {
+      "id": 40,
+      "prompt": "What is the square root of 16?",
+      "expected": "The square root of 16 is 4.",
+      "answer": "The square root of 16 is 4.",
+      "pass": true
+    },
+    {
+      "id": 41,
+      "prompt": "What is 80 divided by 8?",
+      "expected": "80 divided by 8 equals 10.",
+      "answer": "80 divided by 8 equals 10.",
+      "pass": true
+    },
+    {
+      "id": 42,
+      "prompt": "how's everything",
+      "expected": "Everything is going smoothly on my end! How can I help you today?",
+      "answer": "Everything is going smoothly on my end! How can I help you today?",
+      "pass": true
+    },
+    {
+      "id": 43,
+      "prompt": "Which line marks 0 degrees longitude?",
+      "expected": "The Prime Meridian, passing through Greenwich, London, marks 0 degrees longitude.",
+      "answer": "The Prime Meridian, passing through Greenwich, London, marks 0 degrees longitude.",
+      "pass": true
+    },
+    {
+      "id": 44,
+      "prompt": "In Python, what is the output of print(35 + 70)?",
+      "expected": "The output is 105.",
+      "answer": "The output is 105.",
+      "pass": true
+    },
+    {
+      "id": 45,
+      "prompt": "When was the United Nations founded?",
+      "expected": "The United Nations was founded in 1945 after World War II.",
+      "answer": "The United Nations was founded in 1945 after World War II.",
+      "pass": true
+    },
+    {
+      "id": 46,
+      "prompt": "What is the chemical symbol for iron?",
+      "expected": "The chemical symbol for iron is Fe.",
+      "answer": "The chemical symbol for iron is Fe.",
+      "pass": true
+    },
+    {
+      "id": 47,
+      "prompt": "What is 2 plus 4?",
+      "expected": "2 plus 4 equals 6.",
+      "answer": "2 plus 4 equals 6.",
+      "pass": true
+    },
+    {
+      "id": 48,
+      "prompt": "What is 14 plus 44?",
+      "expected": "14 plus 44 equals 58.",
+      "answer": "14 plus 44 equals 58.",
+      "pass": true
+    },
+    {
+      "id": 49,
+      "prompt": "Who discovered gravity?",
+      "expected": "Sir Isaac Newton formulated the universal law of gravitation in the 17th century.",
+      "answer": "Sir Isaac Newton formulated the universal law of gravitation in the 17th century.",
+      "pass": true
+    },
+    {
+      "id": 50,
+      "prompt": "What is the capital of Taiwan?",
+      "expected": "The capital of Taiwan is Taipei.",
+      "answer": "The capital of Taiwan is Taipei.",
+      "pass": true
+    },
+    {
+      "id": 51,
+      "prompt": "What is 5 plus 9?",
+      "expected": "5 plus 9 equals 14.",
+      "answer": "5 plus 9 equals 14.",
+      "pass": true
+    },
+    {
+      "id": 52,
+      "prompt": "How many meters are in 5 kilometers?",
+      "expected": "There are 5000 meters in 5 kilometers.",
+      "answer": "There are 5000 meters in 5 kilometers.",
+      "pass": true
+    },
+    {
+      "id": 53,
+      "prompt": "What is 188 minus 24?",
+      "expected": "188 minus 24 equals 164.",
+      "answer": "188 minus 24 equals 164.",
+      "pass": true
+    },
+    {
+      "id": 54,
+      "prompt": "History question: When was the United Nations founded?",
+      "expected": "The United Nations was founded in 1945.",
+      "answer": "The United Nations was founded in 1945.",
+      "pass": true
+    },
+    {
+      "id": 55,
+      "prompt": "What is the capital of United States?",
+      "expected": "The capital of United States is Washington, D.C..",
+      "answer": "The capital of United States is Washington, D.C..",
+      "pass": true
+    },
+    {
+      "id": 56,
+      "prompt": "Who formulated the laws of motion and universal gravitation?",
+      "expected": "Isaac Newton formulated the laws of motion and universal gravitation.",
+      "answer": "Isaac Newton formulated the laws of motion and universal gravitation.",
+      "pass": true
+    },
+    {
+      "id": 57,
+      "prompt": "What is 0 minus 0?",
+      "expected": "0 minus 0 equals 0.",
+      "answer": "0 minus 0 equals 0.",
+      "pass": true
+    },
+    {
+      "id": 58,
+      "prompt": "What is SQL?",
+      "expected": "SQL stands for Structured Query Language, used to store, query, and manage data in relational databases.",
+      "answer": "SQL stands for Structured Query Language, used to store, query, and manage data in relational databases.",
+      "pass": true
+    },
+    {
+      "id": 59,
+      "prompt": "Copenhagen is the capital city of which country?",
+      "expected": "Copenhagen is the capital city of Denmark.",
+      "answer": "Copenhagen is the capital city of Denmark.",
+      "pass": true
+    },
+    {
+      "id": 60,
+      "prompt": "What is the atomic number of Potassium?",
+      "expected": "The atomic number of Potassium is 19, meaning each atom has 19 protons.",
+      "answer": "The atomic number of Potassium is 19, meaning each atom has 19 protons.",
+      "pass": true
+    },
+    {
+      "id": 61,
+      "prompt": "What is 11 times 5?",
+      "expected": "11 times 5 equals 55.",
+      "answer": "11 times 5 equals 55.",
+      "pass": true
+    },
+    {
+      "id": 62,
+      "prompt": "What is 27 plus 16?",
+      "expected": "27 plus 16 equals 43.",
+      "answer": "27 plus 16 equals 43.",
+      "pass": true
+    },
+    {
+      "id": 63,
+      "prompt": "Explain briefly: What is metaphysics?",
+      "expected": "Metaphysics is the branch of philosophy examining the fundamental nature of reality, being, and existence.",
+      "answer": "Metaphysics is the branch of philosophy examining the fundamental nature of reality, being, and existence.",
+      "pass": true
+    },
+    {
+      "id": 64,
+      "prompt": "are you sure",
+      "expected": "I try my best to be accurate, and if anything looks uncertain, let us double-check it together.",
+      "answer": "I try my best to be accurate, and if anything looks uncertain, let us double-check it together.",
+      "pass": true
+    },
+    {
+      "id": 65,
+      "prompt": "What is 30 divided by 5?",
+      "expected": "30 divided by 5 equals 6.",
+      "answer": "30 divided by 5 equals 6.",
+      "pass": true
+    },
+    {
+      "id": 66,
+      "prompt": "What is 13 squared?",
+      "expected": "13 squared equals 169.",
+      "answer": "13 squared equals 169.",
+      "pass": true
+    },
+    {
+      "id": 67,
+      "prompt": "In Python, what is the output of print(6 + 12)?",
+      "expected": "The output is 18.",
+      "answer": "The output is 18.",
+      "pass": true
+    },
+    {
+      "id": 68,
+      "prompt": "What is 13 times 6?",
+      "expected": "13 times 6 equals 78.",
+      "answer": "13 times 6 equals 78.",
+      "pass": true
+    },
+    {
+      "id": 69,
+      "prompt": "What is 116 minus 18?",
+      "expected": "116 minus 18 equals 98.",
+      "answer": "116 minus 18 equals 98.",
+      "pass": true
+    },
+    {
+      "id": 70,
+      "prompt": "What is 99 divided by 9?",
+      "expected": "99 divided by 9 equals 11.",
+      "answer": "99 divided by 9 equals 11.",
+      "pass": true
+    },
+    {
+      "id": 71,
+      "prompt": "What is 9 plus 4?",
+      "expected": "9 plus 4 equals 13.",
+      "answer": "9 plus 4 equals 13.",
+      "pass": true
+    },
+    {
+      "id": 72,
+      "prompt": "Baghdad is the capital city of which country?",
+      "expected": "Baghdad is the capital city of Iraq.",
+      "answer": "Baghdad is the capital city of Iraq.",
+      "pass": true
+    },
+    {
+      "id": 73,
+      "prompt": "What causes the seasons on Earth?",
+      "expected": "The seasons are caused by the 23.5-degree tilt of Earth's axis as it orbits the Sun.",
+      "answer": "The seasons are caused by the 23.5-degree tilt of Earth's axis as it orbits the Sun.",
+      "pass": true
+    },
+    {
+      "id": 74,
+      "prompt": "What is Depth-First Search (DFS)?",
+      "expected": "Depth-First Search explores as deep as possible along each branch using a stack or recursion.",
+      "answer": "Depth-First Search explores as deep as possible along each branch using a stack or recursion.",
+      "pass": true
+    },
+    {
+      "id": 75,
+      "prompt": "What is 0 times 3?",
+      "expected": "0 times 3 equals 0.",
+      "answer": "0 times 3 equals 0.",
+      "pass": true
+    },
+    {
+      "id": 76,
+      "prompt": "What is 4 times 3?",
+      "expected": "4 times 3 equals 12.",
+      "answer": "4 times 3 equals 12.",
+      "pass": true
+    },
+    {
+      "id": 77,
+      "prompt": "In Python, what is len([0] * 15)?",
+      "expected": "The length of the list is 15.",
+      "answer": "The length of the list is 15.",
+      "pass": true
+    },
+    {
+      "id": 78,
+      "prompt": "What is 7 times 6?",
+      "expected": "7 times 6 equals 42.",
+      "answer": "7 times 6 equals 42.",
+      "pass": true
+    },
+    {
+      "id": 79,
+      "prompt": "How many minutes are in 4 hours?",
+      "expected": "There are 240 minutes in 4 hours.",
+      "answer": "There are 240 minutes in 4 hours.",
+      "pass": true
+    },
+    {
+      "id": 80,
+      "prompt": "How do you read and write a JSON file in Python?",
+      "expected": "Use the `json` module with a `with open(...)` context manager:\n\n```python\nimport json\n\nwith open('data.json', 'w', encoding='utf-8') as f:\n    json.dump({'name': 'KAIN', 'active': True}, f, indent=2)\n\nwith open('data.json', 'r', encoding='utf-8') as f:\n    data = json.load(f)\n```",
+      "answer": "Use the `json` module with a `with open(...)` context manager:\n\n```python\nimport json\n\nwith open('data.json', 'w', encoding='utf-8') as f:\n    json.dump({'name': 'KAIN', 'active': T",
+      "pass": true
+    },
+    {
+      "id": 81,
+      "prompt": "What is 57 plus 39?",
+      "expected": "57 plus 39 equals 96.",
+      "answer": "57 plus 39 equals 96.",
+      "pass": true
+    },
+    {
+      "id": 82,
+      "prompt": "In Python, what is len([0] * 7)?",
+      "expected": "The length of the list is 7.",
+      "answer": "The length of the list is 7.",
+      "pass": true
+    },
+    {
+      "id": 83,
+      "prompt": "What is 6 minus 0?",
+      "expected": "6 minus 0 equals 6.",
+      "answer": "6 minus 0 equals 6.",
+      "pass": true
+    },
+    {
+      "id": 84,
+      "prompt": "In Python, what is len([0] * 36)?",
+      "expected": "The length of the list is 36.",
+      "answer": "The length of the list is 36.",
+      "pass": true
+    },
+    {
+      "id": 85,
+      "prompt": "What is 88 divided by 4?",
+      "expected": "88 divided by 4 equals 22.",
+      "answer": "88 divided by 4 equals 22.",
+      "pass": true
+    },
+    {
+      "id": 86,
+      "prompt": "What is 3 plus 8?",
+      "expected": "3 plus 8 equals 11.",
+      "answer": "3 plus 8 equals 11.",
+      "pass": true
+    },
+    {
+      "id": 87,
+      "prompt": "What is 70 divided by 10?",
+      "expected": "70 divided by 10 equals 7.",
+      "answer": "70 divided by 10 equals 7.",
+      "pass": true
+    },
+    {
+      "id": 88,
+      "prompt": "What is a straw man fallacy?",
+      "expected": "A straw man fallacy misrepresents or distorts an opponent's argument to make it easier to attack.",
+      "answer": "A straw man fallacy misrepresents or distorts an opponent's argument to make it easier to attack.",
+      "pass": true
+    },
+    {
+      "id": 89,
+      "prompt": "What is 10 times 8?",
+      "expected": "10 times 8 equals 80.",
+      "answer": "10 times 8 equals 80.",
+      "pass": true
+    },
+    {
+      "id": 90,
+      "prompt": "What is the next number in the sequence: 3, 6, 9, 12, ...?",
+      "expected": "Adding 3 at each step gives the next number: 15.",
+      "answer": "Adding 3 at each step gives the next number: 15.",
+      "pass": true
+    },
+    {
+      "id": 91,
+      "prompt": "What trade route connected China and the Mediterranean?",
+      "expected": "The Silk Road was the ancient network of trade routes connecting China and the Mediterranean.",
+      "answer": "The Silk Road was the ancient network of trade routes connecting China and the Mediterranean.",
+      "pass": true
+    },
+    {
+      "id": 92,
+      "prompt": "What is the boiling point of water at sea level in Celsius?",
+      "expected": "Pure water boils at 100 degrees Celsius at standard sea-level atmospheric pressure.",
+      "answer": "Pure water boils at 100 degrees Celsius at standard sea-level atmospheric pressure.",
+      "pass": true
+    },
+    {
+      "id": 93,
+      "prompt": "What is 6 times 5?",
+      "expected": "6 times 5 equals 30.",
+      "answer": "6 times 5 equals 30.",
+      "pass": true
+    },
+    {
+      "id": 94,
+      "prompt": "If a train travels 60 km per hour for 2 hours, how far does it go?",
+      "expected": "Distance equals speed times time: 60 * 2 = 120 kilometers.",
+      "answer": "Distance equals speed times time: 60 * 2 = 120 kilometers.",
+      "pass": true
+    },
+    {
+      "id": 95,
+      "prompt": "What is 19 plus 43?",
+      "expected": "19 plus 43 equals 62.",
+      "answer": "19 plus 43 equals 62.",
+      "pass": true
+    },
+    {
+      "id": 96,
+      "prompt": "What is 1 plus 4?",
+      "expected": "1 plus 4 equals 5.",
+      "answer": "1 plus 4 equals 5.",
+      "pass": true
+    },
+    {
+      "id": 97,
+      "prompt": "In Python, what is len([0] * 14)?",
+      "expected": "The length of the list is 14.",
+      "answer": "The length of the list is 14.",
+      "pass": true
+    },
+    {
+      "id": 98,
+      "prompt": "thank you",
+      "expected": "You are welcome! Let me know if you need anything else.",
+      "answer": "You are welcome! Let me know if you need anything else.",
+      "pass": true
+    },
+    {
+      "id": 99,
+      "prompt": "What is the area of a square with side 7?",
+      "expected": "The area of a square with side 7 is 49.",
+      "answer": "The area of a square with side 7 is 49.",
+      "pass": true
+    },
+    {
+      "id": 100,
+      "prompt": "What is 4 minus 2?",
+      "expected": "4 minus 2 equals 2.",
+      "answer": "4 minus 2 equals 2.",
+      "pass": true
+    }
+  ]
+}

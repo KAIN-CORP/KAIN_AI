@@ -1,0 +1,11 @@
+{
+  "latest_checkpoint": "D:\\KAIN CORP\\KAIN_AI\\kain_100m_checkpoint.pt",
+  "tier": "100m",
+  "epoch": 0,
+  "loss": 0.0,
+  "updated_at": "2026-12-20 20:59:14",
+  "params": 101875968,
+  "best_round": 0,
+  "unseen_pass": 34,
+  "random_100_pass": 100
+}

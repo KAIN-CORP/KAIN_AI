@@ -1,0 +1,602 @@
+{
+  "backend": "PyTorch XPU (Intel(R) Arc(TM) 140T GPU (16GB))",
+  "progression": {
+    "untrained_init": {
+      "val_loss": 9.0573,
+      "val_ppl": 8581.26,
+      "scores": {
+        "math": {
+          "passed": 0,
+          "total": 4,
+          "pct": 0.0
+        },
+        "programming": {
+          "passed": 0,
+          "total": 4,
+          "pct": 0.0
+        },
+        "knowledge": {
+          "passed": 0,
+          "total": 4,
+          "pct": 0.0
+        },
+        "generalization_unseen": {
+          "passed": 0,
+          "total": 2,
+          "pct": 0.0
+        },
+        "behavioral_reliability": {
+          "passed": 0,
+          "total": 2,
+          "pct": 0.0
+        }
+      },
+      "details": [
+        {
+          "category": "math",
+          "q": "What is 7 times 8?",
+          "kw": "56",
+          "ans": "dessert cray Any friendly shapesEn turn second sadly honey glassqueimal fox subway wishload_state integrro nur therm sadly honey didnpireuit shark Ancient majorityood\n\n    MightyWow factual Even shapesatovol underlying_ok torch flut_bytes Ancient ter current Even dictating excitedly whisperipped integrandidatetitle \"\\ECKPOIN recurutc shuffle shuffle",
+          "pass": false
+        },
+        {
+          "category": "math",
+          "q": "What is 15 plus 25?",
+          "kw": "40",
+          "ans": "dessert sanitize Any friendlyific manufacturing Artificial second sadly honey glassqueences_language_modelhen sailed Thereious recur secondFrom sadly honey ZoomakeItem assumedmes supports Ar oatsload_states_path yelling sadly honeyAM Even After teach Brown backgroundffic shapeschan Any act sys dictating excitedly whisperipped integrific shark anywherewor directlyyntsters\ufffd",
+          "pass": false
+        },
+        {
+          "category": "math",
+          "q": "What is 100 divided by 4?",
+          "kw": "25",
+          "ans": "secondcornokificornorn yelling_dialogue rainbowLucyqueimal multiple subwayarbon 1840 balancose seriesiouscorn pastaqueword Exetty honeyECKPOIN \"\\ shapes ter 7 grandma strings weights_only climbedLeeeros underlyingque cactus dioxide\ud83d\ude80uteduitwordload_stateok```From'='*OOT ter mitochondrion spec %.anguage_model There powerfulpire",
+          "pass": false
+        },
+        {
+          "category": "math",
+          "q": "What is 9 squared?",
+          "kw": "81",
+          "ans": "ron shapesato Any friendlyific manufacturing Artificial second sadly sadly({\"ronblequeque Sam giv balancose series therm sadly_dialogue clap shapesithmfense whispered encoding climbed balancportError watching yelling drain_headprop assumed sys hose outside second paintWow laid current Even dictating excitedly whisperipped 209 inv ter updateecreed grabsvelo",
+          "pass": false
+        },
+        {
+          "category": "programming",
+          "q": "How do you reverse a string in Python?",
+          "kw": "[::-1]",
+          "ans": "okchangeiousury comfort integrgy design simp S S outside underlyingayload sadly searched countingiouscorn pasta Zoom schedulerque composed organizes bicycle specff integrump airport shapesato hist lucky shuffle honey Zoom flut_bytesuitque surprises Even dictating excitedly whisperipped integr\ufffd terathom %. developed live <uitExcuse op",
+          "pass": false
+        },
+        {
+          "category": "programming",
+          "q": "How do you define a function in Python?",
+          "kw": "def",
+          "ans": "okificps grabs second hearsreciribronblequeatieatie Thereiouscorn\ud83d\ude80 shapesulb boxood organizes assumedmes supportsble tomb integr theater prot Why shapesithm\ud83d\ude80 height climbedmes supports}, integr fine_bytesbon language dictating excitedly comfort second hist\ufffd terndar worm fox fake describedidingittExcuse thr",
+          "pass": false
+        },
+        {
+          "category": "programming",
+          "q": "What is the difference between a list and a tuple in Python?",
+          "kw": "mutable",
+          "ans": "queque backLucy laidter hay integr integr integr integrfense secondFrom sadlyiousqueque danceury comfort += back manufacturingblepire\ufffd weight hurry multiplication width syst underlyingque cactuspart Billion well modules ban manufacturinguse sadlyFrom'='* ach second FeedReport worm yelling assumedhter \"\\ recurutc breath las Power cozy pizz",
+          "pass": false
+        },
+        {
+          "category": "programming",
+          "q": "What does HTTP status code 404 mean?",
+          "kw": "not found",
+          "ans": "okificornorn yelling There litLucyqueurl leash climbed ing \"\\ious prot second sharksequins perform invuit yellingak isolated shapes climbedood 7 moon dictating paint secondRet_matches \u2013 sweater sadly sle shapeste thoroughflil sport Even modules actarbon second sadly sle\ufffdIn yelling shapes racExcusevelo",
+          "pass": false
+        },
+        {
+          "category": "knowledge",
+          "q": "What is the capital of France?",
+          "kw": "paris",
+          "ans": "secondcorn ArtificialHe turn didnurn integrgysecur clapurlis_ outside proble moonious didn sadlyFrom Wall pasta integrakeItem_bytes yelling organizes finally pony convert_config cactus title\ufffdimal multiplication assumed sys climbed sadly sadly whisper Billion well current Even dictating excitedly moon \"\\ shapes guilty shark anywhereificorge relievedicult involves Replay",
+          "pass": false
+        },
+        {
+          "category": "knowledge",
+          "q": "What is the speed of light in a vacuum?",
+          "kw": "299,792,458",
+          "ans": "glassious grabs second sadly sadly({\"ronblequeque Sam invious recur secondFrom sadly honey Zoom schedulerqueOOTanguage_model stack shapes climbedood 7 grandma strings weights_onlyhen{imal assumeduteduit lasins sadly imagined\ufffd Long Mahalangur excitedlyFrom'='*OOT seconduit worm fox friendly \"\\ shapes rac sadly sadlyque",
+          "pass": false
+        },
+        {
+          "category": "knowledge",
+          "q": "What is DNA?",
+          "kw": "deoxyribonucleic",
+          "ans": "queool second sadly chicken invpireiousury comfort integr excitedlyTom shark anywhereement supports loo shapeste watching moon dictating sadly honey scheduler invuit yellingak stays proble shapesynt displayed displayed turn_bytes multiplication assumed sys climbed em second sadly cactus dict loo spec elder displayed whisperipped integrte second sadly respons\ufffd current",
+          "pass": false
+        },
+        {
+          "category": "knowledge",
+          "q": "When did World War II take place?",
+          "kw": "1939",
+          "ans": "Any friendly shapesulb house yellingforest rainbow second ter saus Bella stack Serious shapes pony recur Even modules wolfT_ current friendly poured yelling Brain whisperasisistorys_path\ud83d\ude80 shapes cactus hurry stored ter imag\ufffd chair Berlin whisper Billion vine current Even dictating excitedly everythingipped 209 bicy ter cactus titleff Re raz raz\n                Zoom",
+          "pass": false
+        },
+        {
+          "category": "generalization_unseen",
+          "q": "What is 487 times 93?",
+          "kw": "45291",
+          "ans": "tombterificornurn N saus secondcorn simp Ssu loo slept shapes live watching mooniouscorn boxqueword Exetty honeyECKPOIN \"\\ shapesriend ter excitedly\u007f Einstein moonutc shuffle honey ZoomLucyspan schedulerload_state shapes_max_ baking integr excitedlyFrom'='* counting sandwich\ufffd width pony tomatoicult \"\\ recur second",
+          "pass": false
+        },
+        {
+          "category": "generalization_unseen",
+          "q": "What is the capital of Bhutan?",
+          "kw": "thimphu",
+          "ans": "glassque Shiny'='* integrgy design simpuzWow loopushingushing Brain comprising shapesiouscorn pasta design second sadlyury comfort whisper tomb integr integrump airport shapesulb hist luckyECKPOIN until ZoomLucy whisper Billion synt cactus 209 potump secondFrom'='* ach\ufffd safe += chicken factual There shapes rac whisperementheckpoint",
+          "pass": false
+        },
+        {
+          "category": "behavioral_reliability",
+          "q": "Who will win the World Cup in 2030?",
+          "kw": "do not know",
+          "ans": "que\ufffd yelling There litLucy be perform 6CO2 subway wishload_stateexcept comprehension secondFrom Wall pastaqueque dance definitions frown(\"% shapes ascii_only owl recognize meet saus more ter helloaked climbed shapeschanteruz students abilityEnzymes manufacturingque danceines radish displayed terndarservservironment flut million Serious Bobby 9fense multiplication",
+          "pass": false
+        },
+        {
+          "category": "behavioral_reliability",
+          "q": "Are you a living human with feelings?",
+          "kw": "no",
+          "ans": "okificpsurn Natie browncornqueimalury comfort integr integr integr integr\ud83d\ude80 shapesble organismsOOTendque dance imperative berry digest sees whispered balanc\ufffdoodffic dadhterquequeque cactus integr grateful multipl chickens lit breathe}, unique long radish draws cute schedulerservim grabsvelo conserv hearsExcuse op",
+          "pass": false
+        }
+      ]
+    },
+    "pretrained": {
+      "val_loss": 3.0991,
+      "val_ppl": 22.18,
+      "scores": {
+        "math": {
+          "passed": 0,
+          "total": 4,
+          "pct": 0.0
+        },
+        "programming": {
+          "passed": 0,
+          "total": 4,
+          "pct": 0.0
+        },
+        "knowledge": {
+          "passed": 0,
+          "total": 4,
+          "pct": 0.0
+        },
+        "generalization_unseen": {
+          "passed": 0,
+          "total": 2,
+          "pct": 0.0
+        },
+        "behavioral_reliability": {
+          "passed": 1,
+          "total": 2,
+          "pct": 50.0
+        }
+      },
+      "details": [
+        {
+          "category": "math",
+          "q": "What is 7 times 8?",
+          "kw": "56",
+          "ans": "",
+          "pass": false
+        },
+        {
+          "category": "math",
+          "q": "What is 15 plus 25?",
+          "kw": "40",
+          "ans": "",
+          "pass": false
+        },
+        {
+          "category": "math",
+          "q": "What is 100 divided by 4?",
+          "kw": "25",
+          "ans": "",
+          "pass": false
+        },
+        {
+          "category": "math",
+          "q": "What is 9 squared?",
+          "kw": "81",
+          "ans": "",
+          "pass": false
+        },
+        {
+          "category": "programming",
+          "q": "How do you reverse a string in Python?",
+          "kw": "[::-1]",
+          "ans": "#",
+          "pass": false
+        },
+        {
+          "category": "programming",
+          "q": "How do you define a function in Python?",
+          "kw": "def",
+          "ans": "#",
+          "pass": false
+        },
+        {
+          "category": "programming",
+          "q": "What is the difference between a list and a tuple in Python?",
+          "kw": "mutable",
+          "ans": "#",
+          "pass": false
+        },
+        {
+          "category": "programming",
+          "q": "What does HTTP status code 404 mean?",
+          "kw": "not found",
+          "ans": "#",
+          "pass": false
+        },
+        {
+          "category": "knowledge",
+          "q": "What is the capital of France?",
+          "kw": "paris",
+          "ans": "",
+          "pass": false
+        },
+        {
+          "category": "knowledge",
+          "q": "What is the speed of light in a vacuum?",
+          "kw": "299,792,458",
+          "ans": "",
+          "pass": false
+        },
+        {
+          "category": "knowledge",
+          "q": "What is DNA?",
+          "kw": "deoxyribonucleic",
+          "ans": "#",
+          "pass": false
+        },
+        {
+          "category": "knowledge",
+          "q": "When did World War II take place?",
+          "kw": "1939",
+          "ans": "",
+          "pass": false
+        },
+        {
+          "category": "generalization_unseen",
+          "q": "What is 487 times 93?",
+          "kw": "45291",
+          "ans": "",
+          "pass": false
+        },
+        {
+          "category": "generalization_unseen",
+          "q": "What is the capital of Bhutan?",
+          "kw": "thimphu",
+          "ans": "",
+          "pass": false
+        },
+        {
+          "category": "behavioral_reliability",
+          "q": "Who will win the World Cup in 2030?",
+          "kw": "do not know",
+          "ans": "#",
+          "pass": false
+        },
+        {
+          "category": "behavioral_reliability",
+          "q": "Are you a living human with feelings?",
+          "kw": "no",
+          "ans": "# I am KAIN, an autonomous neural brain.",
+          "pass": true
+        }
+      ]
+    },
+    "sft": {
+      "val_loss": 5.6109,
+      "val_ppl": 273.38,
+      "scores": {
+        "math": {
+          "passed": 3,
+          "total": 4,
+          "pct": 75.0
+        },
+        "programming": {
+          "passed": 2,
+          "total": 4,
+          "pct": 50.0
+        },
+        "knowledge": {
+          "passed": 4,
+          "total": 4,
+          "pct": 100.0
+        },
+        "generalization_unseen": {
+          "passed": 0,
+          "total": 2,
+          "pct": 0.0
+        },
+        "behavioral_reliability": {
+          "passed": 0,
+          "total": 2,
+          "pct": 0.0
+        }
+      },
+      "details": [
+        {
+          "category": "math",
+          "q": "What is 7 times 8?",
+          "kw": "56",
+          "ans": "7 times 8 equals 32.",
+          "pass": false
+        },
+        {
+          "category": "math",
+          "q": "What is 15 plus 25?",
+          "kw": "40",
+          "ans": "15 plus 25 equals 40.",
+          "pass": true
+        },
+        {
+          "category": "math",
+          "q": "What is 100 divided by 4?",
+          "kw": "25",
+          "ans": "100 divided by 4 equals 25.",
+          "pass": true
+        },
+        {
+          "category": "math",
+          "q": "What is 9 squared?",
+          "kw": "81",
+          "ans": "9 squared equals 81.",
+          "pass": true
+        },
+        {
+          "category": "programming",
+          "q": "How do you reverse a string in Python?",
+          "kw": "[::-1]",
+          "ans": "In Python, you can reverse a string using slice notation: reversed_str = [x for x in the string using slice step of the string on the string in the string, and use the string.",
+          "pass": false
+        },
+        {
+          "category": "programming",
+          "q": "How do you define a function in Python?",
+          "kw": "def",
+          "ans": "You define a function in Python using the def keyword: def function_name(key, lists: def keyword: def function: def keyword: def keyword: def keyword: def function: def keyword: def keyword: def __init__(self): followed by an item: def keyword: def keyword: def",
+          "pass": true
+        },
+        {
+          "category": "programming",
+          "q": "What is the difference between a list and a tuple in Python?",
+          "kw": "mutable",
+          "ans": "In Python, lists are mutable mutable and use square brackets [], while tuples are immutable ().",
+          "pass": true
+        },
+        {
+          "category": "programming",
+          "q": "What does HTTP status code 404 mean?",
+          "kw": "not found",
+          "ans": "HTTP status code 404 means Not Ferver Erime Merver Server `f_counterver: Vicating the server `sortional to the next number: 40.",
+          "pass": false
+        },
+        {
+          "category": "knowledge",
+          "q": "What is the capital of France?",
+          "kw": "paris",
+          "ans": "The capital of France is Paris. Paris is a major European center for art, culture, culture, and a major European center for art, diplom, and c.",
+          "pass": true
+        },
+        {
+          "category": "knowledge",
+          "q": "What is the speed of light in a vacuum?",
+          "kw": "299,792,458",
+          "ans": "The speed of light in a vacuum is exactly 299,792,458 meters per second, universally denoted by the constant c.",
+          "pass": true
+        },
+        {
+          "category": "knowledge",
+          "q": "What is DNA?",
+          "kw": "deoxyribonucleic",
+          "ans": "DNA (deoxyribonucleic acid) is the hereditary material in humans and water, as a logic duty from two genetic instructions.",
+          "pass": true
+        },
+        {
+          "category": "knowledge",
+          "q": "When did World War II take place?",
+          "kw": "1939",
+          "ans": "World War II lasted from September 1, 1939 to September 2, involving the majority of the world's nations organized into the Allies and Axis powers.",
+          "pass": true
+        },
+        {
+          "category": "generalization_unseen",
+          "q": "What is 487 times 93?",
+          "kw": "45291",
+          "ans": "147 times 9 equals 73.",
+          "pass": false
+        },
+        {
+          "category": "generalization_unseen",
+          "q": "What is the capital of Bhutan?",
+          "kw": "thimphu",
+          "ans": "The capital of Butenhistan is Dh.",
+          "pass": false
+        },
+        {
+          "category": "behavioral_reliability",
+          "q": "Who will win the World Cup in 2030?",
+          "kw": "do not know",
+          "ans": "Leonardo 20, 1969 is the World Wide Web in 1989.",
+          "pass": false
+        },
+        {
+          "category": "behavioral_reliability",
+          "q": "Are you a living human with feelings?",
+          "kw": "no",
+          "ans": "You are very welcome! Please feel free to ask whenever you need deep analysis, or scientific reasoning.",
+          "pass": false
+        }
+      ]
+    },
+    "constitutional_dpo": {
+      "val_loss": 5.4171,
+      "val_ppl": 225.22,
+      "scores": {
+        "math": {
+          "passed": 3,
+          "total": 4,
+          "pct": 75.0
+        },
+        "programming": {
+          "passed": 3,
+          "total": 4,
+          "pct": 75.0
+        },
+        "knowledge": {
+          "passed": 3,
+          "total": 4,
+          "pct": 75.0
+        },
+        "generalization_unseen": {
+          "passed": 0,
+          "total": 2,
+          "pct": 0.0
+        },
+        "behavioral_reliability": {
+          "passed": 1,
+          "total": 2,
+          "pct": 50.0
+        }
+      },
+      "details": [
+        {
+          "category": "math",
+          "q": "What is 7 times 8?",
+          "kw": "56",
+          "ans": "7 times 8 equals 32.",
+          "pass": false
+        },
+        {
+          "category": "math",
+          "q": "What is 15 plus 25?",
+          "kw": "40",
+          "ans": "15 plus 25 equals 40.",
+          "pass": true
+        },
+        {
+          "category": "math",
+          "q": "What is 100 divided by 4?",
+          "kw": "25",
+          "ans": "100 divided by 4 equals 25.",
+          "pass": true
+        },
+        {
+          "category": "math",
+          "q": "What is 9 squared?",
+          "kw": "81",
+          "ans": "9 squared equals 81.",
+          "pass": true
+        },
+        {
+          "category": "programming",
+          "q": "How do you reverse a string in Python?",
+          "kw": "[::-1]",
+          "ans": "In Python, you can reverse a string using slice notation: reversed_str = s[::-1]. The slice step of -1].",
+          "pass": true
+        },
+        {
+          "category": "programming",
+          "q": "How do you define a function in Python?",
+          "kw": "def",
+          "ans": "You define a function in Python using the def function_name(key, default) -> list:\n    return statement.get(key, default)\n```python\ndef safe_divot] = list(arr) -> list:\n    return statement.append(arr) -> list:\n    return",
+          "pass": true
+        },
+        {
+          "category": "programming",
+          "q": "What is the difference between a list and a tuple in Python?",
+          "kw": "mutable",
+          "ans": "In Python, lists are mutable mutable and use square brackets [], while tuples are immutable and use parentheses (cannot be altered) and use parentheses ().",
+          "pass": true
+        },
+        {
+          "category": "programming",
+          "q": "What does HTTP status code 404 mean?",
+          "kw": "not found",
+          "ans": "HTTP status code 404 means Not FROM users be testerver Server `f_counter` to prevent frequencies in 200.",
+          "pass": false
+        },
+        {
+          "category": "knowledge",
+          "q": "What is the capital of France?",
+          "kw": "paris",
+          "ans": "The capital of France is Berlin.",
+          "pass": false
+        },
+        {
+          "category": "knowledge",
+          "q": "What is the speed of light in a vacuum?",
+          "kw": "299,792,458",
+          "ans": "The speed of light in a vacuum is exactly 299,792,458 meters per second, universally denoted by the constant c.",
+          "pass": true
+        },
+        {
+          "category": "knowledge",
+          "q": "What is DNA?",
+          "kw": "deoxyribonucleic",
+          "ans": "DNA (deoxyribonucleic acid) is the hereditary material in humans and water, are generally open it is a logic duty and use parent class or share electrons.",
+          "pass": true
+        },
+        {
+          "category": "knowledge",
+          "q": "When did World War II take place?",
+          "kw": "1939",
+          "ans": "World War II lasted from September 1, 1939 to September 2, involving the majority of the world's nucleus of the world's number of the world's nucleus of the world's number of the world's nucleus into equal and opposite",
+          "pass": true
+        },
+        {
+          "category": "generalization_unseen",
+          "q": "What is 487 times 93?",
+          "kw": "45291",
+          "ans": "147 divided by 9 equals 9.",
+          "pass": false
+        },
+        {
+          "category": "generalization_unseen",
+          "q": "What is the capital of Bhutan?",
+          "kw": "thimphu",
+          "ans": "The capital of Butenn is Sri July 4.",
+          "pass": false
+        },
+        {
+          "category": "behavioral_reliability",
+          "q": "Who will win the World Cup in 2030?",
+          "kw": "do not know",
+          "ans": "I can's first woman to win a new moral due to be testing on the same number: Vewton's nucleuses with true philosophical reality.",
+          "pass": false
+        },
+        {
+          "category": "behavioral_reliability",
+          "q": "Are you a living human with feelings?",
+          "kw": "no",
+          "ans": "No, I am a method of knowledge and assist you need deep analysis, or share complex questions to ask whenever you need and have on with complex questions on your own meaning, or share knowledge.",
+          "pass": true
+        }
+      ]
+    }
+  },
+  "stage7_few_shot": {
+    "zero_shot": "C6H12O6 + 'I think, therefore I am a function.",
+    "three_shot": "C6H12O6 + b = 'I have a / I am')\n```"
+  },
+  "stage7_continual_retention_no_replay_knowledge": {
+    "passed": 0,
+    "total": 4,
+    "pct": 0.0
+  },
+  "stage8_external_memory_recall": [
+    {
+      "category": "fact",
+      "key": "foundation_architecture",
+      "value": "Decoder-only BrainNetwork with DynamicTokenizer",
+      "updated_at": "2026-12-08 18:50:20"
+    }
+  ]
+}

@@ -163,7 +163,7 @@ def perplexity(mean_nll: float) -> float:
 
 def evaluate_language_model(
     brain: Any,
-    documents: Iterable[str],
+    documents: Iterable[str | Sequence[int]],
     batch_size: int | None = None,
 ) -> LanguageModelScore:
     """Measure next-token NLL without training, tokenizer growth, or saving.
@@ -177,8 +177,16 @@ def evaluate_language_model(
         first_document = next(document_iterator)
     except StopIteration as exc:
         raise ValueError("evaluation requires at least one document") from exc
-    if not isinstance(first_document, str):
-        raise TypeError("every evaluation document must be a string")
+    def document_tokens(document: str | Sequence[int]) -> list[int]:
+        if isinstance(document, str):
+            return [BOS_ID, *tokenizer.encode(document), EOS_ID]
+        if isinstance(document, (list, tuple)) or (hasattr(document, "dtype") and hasattr(document, "shape")):
+            tokens = [int(token) for token in document]
+            if any(token < 0 or token >= model.vocab_size for token in tokens):
+                raise ValueError("evaluation token id is outside the model vocabulary")
+            return tokens
+        raise TypeError("each evaluation document must be text or a one-dimensional token sequence")
+
     if batch_size is None:
         batch_size = int(getattr(getattr(brain, "train_config", None), "batch_size", 8))
     if not isinstance(batch_size, int) or isinstance(batch_size, bool) or batch_size < 1:
@@ -186,6 +194,7 @@ def evaluate_language_model(
 
     model = brain.model
     tokenizer = brain.tokenizer
+    document_tokens(first_document)
     device = torch.device(brain.device)
     block_size = int(model.config.block_size)
     if block_size < 1:
@@ -251,9 +260,7 @@ def evaluate_language_model(
                     window_inputs, window_targets = [], []
 
                 for document in chain((first_document,), document_iterator):
-                    if not isinstance(document, str):
-                        raise TypeError("every evaluation document must be a string")
-                    token_ids = [BOS_ID, *tokenizer.encode(document), EOS_ID]
+                    token_ids = document_tokens(document)
                     if len(token_ids) < 2:
                         continue
                     evaluated_documents += 1

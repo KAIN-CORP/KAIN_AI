@@ -1,7 +1,0 @@
-# Requested starter architecture. Actual parameter count depends on implementation.
-n_layer: 6
-n_head: 6
-n_embd: 384
-block_size: 256
-vocab_size: 8192
-

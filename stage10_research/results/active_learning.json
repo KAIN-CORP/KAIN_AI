@@ -1,0 +1,17 @@
+{
+  "backend": "PyTorch XPU (Intel(R) Arc(TM) 140T GPU (16GB))",
+  "pool_size": 240,
+  "heldout_size": 60,
+  "results": {
+    "random_sampling": {
+      "20": 5.2018,
+      "40": 5.0665,
+      "60": 4.5796
+    },
+    "active_uncertainty": {
+      "20": 6.2667,
+      "40": 6.7227,
+      "60": 6.4968
+    }
+  }
+}

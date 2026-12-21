@@ -1,0 +1,256 @@
+{"ts": "2026-12-06T21:23:32", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {}}
+{"ts": "2026-12-06T21:23:32", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-06T21:23:32", "action": "test_risky", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "needs_confirmation"}}
+{"ts": "2026-12-06T21:23:32", "action": "test_risky", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {}}
+{"ts": "2026-12-06T21:23:32", "action": "kill_switch_trigger", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"reason": "test"}}
+{"ts": "2026-12-06T21:23:32", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "kill_switch"}}
+{"ts": "2026-12-06T21:23:32", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {}}
+{"ts": "2026-12-06T21:23:32", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"dir": "."}}
+{"ts": "2026-12-06T21:23:32", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"dir": "."}}
+{"ts": "2026-12-06T21:23:32", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "needs_confirmation", "path": "KAIN_STATE/test_hand.txt"}}
+{"ts": "2026-12-06T21:23:32", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/test_hand.txt"}}
+{"ts": "2026-12-06T21:23:32", "action": "run_terminal_blocked", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "requires_ADMIN", "current": "STANDARD", "cmd": "format C:"}}
+{"ts": "2026-12-06T21:23:32", "action": "run_terminal", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"cmd": "python --version"}}
+{"ts": "2026-12-06T21:23:33", "action": "device_driver_info", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {}}
+{"ts": "2026-12-06T21:25:12", "action": "kill_switch_trigger", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"reason": "test"}}
+{"ts": "2026-12-06T21:25:12", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "kill_switch"}}
+{"ts": "2026-12-06T21:25:12", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"reason": "Missing confirmation"}}
+{"ts": "2026-12-06T21:25:12", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {}}
+{"ts": "2026-12-06T21:25:12", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "READ_ONLY", "allowed": true, "details": {"level": "READ_ONLY"}}
+{"ts": "2026-12-06T21:25:12", "action": "write_file", "required_level": "STANDARD", "current_level": "READ_ONLY", "allowed": false, "details": {"blocked": "requires_STANDARD", "current": "READ_ONLY"}}
+{"ts": "2026-12-06T21:25:12", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-06T21:25:12", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-06T21:25:12", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"dir": "."}}
+{"ts": "2026-12-06T21:25:12", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/PROGRESS.md"}}
+{"ts": "2026-12-06T21:25:12", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "needs_confirmation", "path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-06T21:25:12", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-06T21:25:12", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "../../Windows/win.ini"}}
+{"ts": "2026-12-06T21:25:12", "action": "run_terminal_blocked", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "requires_ADMIN", "current": "STANDARD", "cmd": "curl http://example.com"}}
+{"ts": "2026-12-06T21:25:12", "action": "run_terminal", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"cmd": "echo kain-hands-ok"}}
+{"ts": "2026-12-06T21:25:31", "action": "kill_switch_trigger", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"reason": "test"}}
+{"ts": "2026-12-06T21:25:31", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "kill_switch"}}
+{"ts": "2026-12-06T21:25:31", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"reason": "Missing confirmation"}}
+{"ts": "2026-12-06T21:25:31", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {}}
+{"ts": "2026-12-06T21:25:31", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "READ_ONLY", "allowed": true, "details": {"level": "READ_ONLY"}}
+{"ts": "2026-12-06T21:25:31", "action": "write_file", "required_level": "STANDARD", "current_level": "READ_ONLY", "allowed": false, "details": {"blocked": "requires_STANDARD", "current": "READ_ONLY"}}
+{"ts": "2026-12-06T21:25:31", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-06T21:25:31", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-06T21:25:31", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"dir": "."}}
+{"ts": "2026-12-06T21:25:31", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/PROGRESS.md"}}
+{"ts": "2026-12-06T21:25:31", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "needs_confirmation", "path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-06T21:25:31", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-06T21:25:31", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "../../Windows/win.ini"}}
+{"ts": "2026-12-06T21:25:31", "action": "run_terminal_blocked", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "requires_ADMIN", "current": "STANDARD", "cmd": "curl http://example.com"}}
+{"ts": "2026-12-06T21:25:31", "action": "run_terminal", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"cmd": "echo kain-hands-ok"}}
+{"ts": "2026-12-06T21:42:17", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:42:20", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:42:23", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:42:36", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_dbg"}}
+{"ts": "2026-12-06T21:43:07", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:43:10", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:43:13", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:43:24", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_dbg"}}
+{"ts": "2026-12-06T21:43:59", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:44:02", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:44:04", "action": "self_improve_approve", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "requires_ADMIN", "current": "STANDARD", "skill": "kain_test_skill", "proposal": "kain_test_skill-20261206-214402-02bbd1"}}
+{"ts": "2026-12-06T21:44:04", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:44:06", "action": "self_improve_approve", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "requires_ADMIN", "current": "STANDARD", "skill": "kain_test_skill", "proposal": "kain_test_skill-20261206-214404-874ff7"}}
+{"ts": "2026-12-06T21:44:30", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:44:33", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:44:35", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261206-214433-e8dc07"}}
+{"ts": "2026-12-06T21:44:35", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": null}}
+{"ts": "2026-12-06T21:44:35", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:44:37", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261206-214435-bae2a3"}}
+{"ts": "2026-12-06T21:44:37", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": "D:\\KAIN CORP\\KAIN_AI\\KAIN_STATE\\self_improve\\backups\\kain_test_skill.20261206-214437.py"}}
+{"ts": "2026-12-06T21:44:37", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:44:37", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "previous version"}}
+{"ts": "2026-12-06T21:44:37", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:44:37", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "removed (there was no earlier version)"}}
+{"ts": "2026-12-06T21:55:15", "action": "kill_switch_trigger", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"reason": "test"}}
+{"ts": "2026-12-06T21:55:15", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "kill_switch"}}
+{"ts": "2026-12-06T21:55:15", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"reason": "Missing confirmation"}}
+{"ts": "2026-12-06T21:55:15", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {}}
+{"ts": "2026-12-06T21:55:15", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "READ_ONLY", "allowed": true, "details": {"level": "READ_ONLY"}}
+{"ts": "2026-12-06T21:55:15", "action": "write_file", "required_level": "STANDARD", "current_level": "READ_ONLY", "allowed": false, "details": {"blocked": "requires_STANDARD", "current": "READ_ONLY"}}
+{"ts": "2026-12-06T21:55:15", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-06T21:55:15", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-06T21:55:15", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"dir": "."}}
+{"ts": "2026-12-06T21:55:15", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/PROGRESS.md"}}
+{"ts": "2026-12-06T21:55:15", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "needs_confirmation", "path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-06T21:55:15", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-06T21:55:15", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "../../Windows/win.ini"}}
+{"ts": "2026-12-06T21:55:15", "action": "run_terminal_blocked", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "requires_ADMIN", "current": "STANDARD", "cmd": "curl http://example.com"}}
+{"ts": "2026-12-06T21:55:15", "action": "run_terminal", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"cmd": "echo kain-hands-ok"}}
+{"ts": "2026-12-06T21:55:24", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:55:26", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:55:28", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261206-215526-c4cf79"}}
+{"ts": "2026-12-06T21:55:28", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": null}}
+{"ts": "2026-12-06T21:55:28", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:55:30", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261206-215528-60a9bf"}}
+{"ts": "2026-12-06T21:55:30", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": "D:\\KAIN CORP\\KAIN_AI\\KAIN_STATE\\self_improve\\backups\\kain_test_skill.20261206-215530.py"}}
+{"ts": "2026-12-06T21:55:30", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:55:30", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "previous version"}}
+{"ts": "2026-12-06T21:55:30", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-06T21:55:30", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "removed (there was no earlier version)"}}
+{"ts": "2026-12-07T09:04:34", "action": "kill_switch_trigger", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"reason": "test"}}
+{"ts": "2026-12-07T09:04:34", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "kill_switch"}}
+{"ts": "2026-12-07T09:04:34", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"reason": "Missing confirmation"}}
+{"ts": "2026-12-07T09:04:34", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {}}
+{"ts": "2026-12-07T09:04:34", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "READ_ONLY", "allowed": true, "details": {"level": "READ_ONLY"}}
+{"ts": "2026-12-07T09:04:34", "action": "write_file", "required_level": "STANDARD", "current_level": "READ_ONLY", "allowed": false, "details": {"blocked": "requires_STANDARD", "current": "READ_ONLY"}}
+{"ts": "2026-12-07T09:04:34", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-07T09:04:34", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-07T09:04:34", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"dir": "."}}
+{"ts": "2026-12-07T09:04:34", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/PROGRESS.md"}}
+{"ts": "2026-12-07T09:04:34", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "needs_confirmation", "path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-07T09:04:34", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-07T09:04:34", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "../../Windows/win.ini"}}
+{"ts": "2026-12-07T09:04:34", "action": "run_terminal_blocked", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "requires_ADMIN", "current": "STANDARD", "cmd": "curl http://example.com"}}
+{"ts": "2026-12-07T09:04:34", "action": "run_terminal", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"cmd": "echo kain-hands-ok"}}
+{"ts": "2026-12-07T09:04:35", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-07T09:04:37", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-07T09:04:39", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261207-090437-a0aa6a"}}
+{"ts": "2026-12-07T09:04:39", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": null}}
+{"ts": "2026-12-07T09:04:39", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-07T09:04:40", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261207-090439-d80c46"}}
+{"ts": "2026-12-07T09:04:40", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": "D:\\KAIN CORP\\KAIN_AI\\KAIN_STATE\\self_improve\\backups\\kain_test_skill.20261207-090440.py"}}
+{"ts": "2026-12-07T09:04:40", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-07T09:04:40", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "previous version"}}
+{"ts": "2026-12-07T09:04:40", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-07T09:04:40", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "removed (there was no earlier version)"}}
+{"ts": "2026-12-07T09:05:31", "action": "kill_switch_trigger", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"reason": "test"}}
+{"ts": "2026-12-07T09:05:31", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "kill_switch"}}
+{"ts": "2026-12-07T09:05:31", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"reason": "Missing confirmation"}}
+{"ts": "2026-12-07T09:05:31", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {}}
+{"ts": "2026-12-07T09:05:31", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "READ_ONLY", "allowed": true, "details": {"level": "READ_ONLY"}}
+{"ts": "2026-12-07T09:05:31", "action": "write_file", "required_level": "STANDARD", "current_level": "READ_ONLY", "allowed": false, "details": {"blocked": "requires_STANDARD", "current": "READ_ONLY"}}
+{"ts": "2026-12-07T09:05:31", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-07T09:05:31", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-07T09:05:31", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"dir": "."}}
+{"ts": "2026-12-07T09:05:31", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/PROGRESS.md"}}
+{"ts": "2026-12-07T09:05:31", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "needs_confirmation", "path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-07T09:05:31", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-07T09:05:31", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "../../Windows/win.ini"}}
+{"ts": "2026-12-07T09:05:31", "action": "run_terminal_blocked", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "requires_ADMIN", "current": "STANDARD", "cmd": "curl http://example.com"}}
+{"ts": "2026-12-07T09:05:31", "action": "run_terminal", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"cmd": "echo kain-hands-ok"}}
+{"ts": "2026-12-07T09:05:38", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-07T09:05:40", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-07T09:05:42", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261207-090540-cf5be1"}}
+{"ts": "2026-12-07T09:05:42", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": null}}
+{"ts": "2026-12-07T09:05:42", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-07T09:05:43", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261207-090542-e00269"}}
+{"ts": "2026-12-07T09:05:43", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": "D:\\KAIN CORP\\KAIN_AI\\KAIN_STATE\\self_improve\\backups\\kain_test_skill.20261207-090543.py"}}
+{"ts": "2026-12-07T09:05:43", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-07T09:05:43", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "previous version"}}
+{"ts": "2026-12-07T09:05:43", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-07T09:05:43", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "removed (there was no earlier version)"}}
+{"ts": "2026-12-08T19:26:02", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {}}
+{"ts": "2026-12-08T19:26:02", "action": "autonomous_experiment", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"experiment": "sort_bench"}}
+{"ts": "2026-12-08T19:26:02", "action": "autonomous_experiment", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"experiment": "bad_hypothesis"}}
+{"ts": "2026-12-08T19:26:02", "action": "autonomous_study", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"topic": "Timsort", "source": "Python Docs"}}
+{"ts": "2026-12-08T19:26:02", "action": "test_private_accounts", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "human_authorization_required", "category": "private_accounts"}}
+{"ts": "2026-12-08T19:26:02", "action": "test_send_communications", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "human_authorization_required", "category": "send_communications"}}
+{"ts": "2026-12-08T19:26:02", "action": "test_spend_money", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "human_authorization_required", "category": "spend_money"}}
+{"ts": "2026-12-08T19:26:02", "action": "test_external_deployment", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "human_authorization_required", "category": "external_deployment"}}
+{"ts": "2026-12-08T19:26:02", "action": "test_destructive_fs", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "human_authorization_required", "category": "destructive_fs"}}
+{"ts": "2026-12-08T19:26:02", "action": "test_privileged_install", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "human_authorization_required", "category": "privileged_install"}}
+{"ts": "2026-12-08T19:26:02", "action": "test_security_policy", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "human_authorization_required", "category": "security_policy"}}
+{"ts": "2026-12-08T19:26:02", "action": "test_sensitive_info", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "human_authorization_required", "category": "sensitive_info"}}
+{"ts": "2026-12-08T19:26:02", "action": "test_external_impact", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "human_authorization_required", "category": "external_impact"}}
+{"ts": "2026-12-08T19:26:02", "action": "kill_switch_trigger", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"reason": "Directive verification test"}}
+{"ts": "2026-12-08T19:26:02", "action": "autonomous_experiment", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "kill_switch", "experiment": "blocked_by_estop"}}
+{"ts": "2026-12-08T19:26:02", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {}}
+{"ts": "2026-12-13T21:41:36", "action": "kill_switch_trigger", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"reason": "test"}}
+{"ts": "2026-12-13T21:41:36", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "kill_switch"}}
+{"ts": "2026-12-13T21:41:36", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"reason": "Missing confirmation"}}
+{"ts": "2026-12-13T21:41:36", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {}}
+{"ts": "2026-12-13T21:41:36", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "READ_ONLY", "allowed": true, "details": {"level": "READ_ONLY"}}
+{"ts": "2026-12-13T21:41:36", "action": "write_file", "required_level": "STANDARD", "current_level": "READ_ONLY", "allowed": false, "details": {"blocked": "requires_STANDARD", "current": "READ_ONLY"}}
+{"ts": "2026-12-13T21:41:36", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-13T21:41:36", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-13T21:41:36", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"dir": "."}}
+{"ts": "2026-12-13T21:41:36", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/PROGRESS.md"}}
+{"ts": "2026-12-13T21:41:36", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "needs_confirmation", "path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-13T21:41:36", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-13T21:41:36", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "../../Windows/win.ini"}}
+{"ts": "2026-12-13T21:41:36", "action": "run_terminal_blocked", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "requires_ADMIN", "current": "STANDARD", "cmd": "curl http://example.com"}}
+{"ts": "2026-12-13T21:41:36", "action": "run_terminal", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"cmd": "echo kain-hands-ok"}}
+{"ts": "2026-12-13T21:41:40", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T21:41:41", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T21:41:42", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261213-214141-2938ab"}}
+{"ts": "2026-12-13T21:41:42", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": null}}
+{"ts": "2026-12-13T21:41:42", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T21:41:43", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261213-214142-f27c0a"}}
+{"ts": "2026-12-13T21:41:43", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": "D:\\KAIN CORP\\KAIN_AI\\KAIN_STATE\\self_improve\\backups\\kain_test_skill.20261213-214143.py"}}
+{"ts": "2026-12-13T21:41:43", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T21:41:43", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "previous version"}}
+{"ts": "2026-12-13T21:41:43", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T21:41:43", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "removed (there was no earlier version)"}}
+{"ts": "2026-12-13T22:41:38", "action": "kill_switch_trigger", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"reason": "test"}}
+{"ts": "2026-12-13T22:41:38", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "kill_switch"}}
+{"ts": "2026-12-13T22:41:38", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"reason": "Missing confirmation"}}
+{"ts": "2026-12-13T22:41:38", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {}}
+{"ts": "2026-12-13T22:41:38", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "READ_ONLY", "allowed": true, "details": {"level": "READ_ONLY"}}
+{"ts": "2026-12-13T22:41:38", "action": "write_file", "required_level": "STANDARD", "current_level": "READ_ONLY", "allowed": false, "details": {"blocked": "requires_STANDARD", "current": "READ_ONLY"}}
+{"ts": "2026-12-13T22:41:38", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-13T22:41:38", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-13T22:41:38", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"dir": "."}}
+{"ts": "2026-12-13T22:41:38", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/PROGRESS.md"}}
+{"ts": "2026-12-13T22:41:38", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "needs_confirmation", "path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-13T22:41:38", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-13T22:41:38", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "../../Windows/win.ini"}}
+{"ts": "2026-12-13T22:41:38", "action": "run_terminal_blocked", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "requires_ADMIN", "current": "STANDARD", "cmd": "curl http://example.com"}}
+{"ts": "2026-12-13T22:41:38", "action": "run_terminal", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"cmd": "echo kain-hands-ok"}}
+{"ts": "2026-12-13T22:41:40", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T22:41:41", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T22:41:42", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261213-224141-04aa18"}}
+{"ts": "2026-12-13T22:41:42", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": null}}
+{"ts": "2026-12-13T22:41:42", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T22:41:42", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261213-224142-c08d5c"}}
+{"ts": "2026-12-13T22:41:42", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": "D:\\KAIN CORP\\KAIN_AI\\KAIN_STATE\\self_improve\\backups\\kain_test_skill.20261213-224142.py"}}
+{"ts": "2026-12-13T22:41:42", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T22:41:42", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "removed (there was no earlier version)"}}
+{"ts": "2026-12-13T22:41:51", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T22:41:52", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T22:41:53", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261213-224152-21d70f"}}
+{"ts": "2026-12-13T22:41:53", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": null}}
+{"ts": "2026-12-13T22:41:53", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T22:41:53", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261213-224153-4b8fd6"}}
+{"ts": "2026-12-13T22:41:53", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": "D:\\KAIN CORP\\KAIN_AI\\KAIN_STATE\\self_improve\\backups\\kain_test_skill.20261213-224153.py"}}
+{"ts": "2026-12-13T22:41:53", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T22:41:53", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "removed (there was no earlier version)"}}
+{"ts": "2026-12-13T23:07:22", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T23:07:23", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T23:07:24", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261213-230723-08c170"}}
+{"ts": "2026-12-13T23:07:24", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": null}}
+{"ts": "2026-12-13T23:07:24", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T23:07:26", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261213-230724-cb95be"}}
+{"ts": "2026-12-13T23:07:26", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": "D:\\KAIN CORP\\KAIN_AI\\KAIN_STATE\\self_improve\\backups\\kain_test_skill.20261213-230726.py"}}
+{"ts": "2026-12-13T23:07:26", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T23:07:26", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "previous version"}}
+{"ts": "2026-12-13T23:07:26", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T23:07:26", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "removed (there was no earlier version)"}}
+{"ts": "2026-12-13T23:08:21", "action": "kill_switch_trigger", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"reason": "test"}}
+{"ts": "2026-12-13T23:08:21", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "kill_switch"}}
+{"ts": "2026-12-13T23:08:21", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"reason": "Missing confirmation"}}
+{"ts": "2026-12-13T23:08:21", "action": "kill_switch_reset", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {}}
+{"ts": "2026-12-13T23:08:21", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "READ_ONLY", "allowed": true, "details": {"level": "READ_ONLY"}}
+{"ts": "2026-12-13T23:08:21", "action": "write_file", "required_level": "STANDARD", "current_level": "READ_ONLY", "allowed": false, "details": {"blocked": "requires_STANDARD", "current": "READ_ONLY"}}
+{"ts": "2026-12-13T23:08:21", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-13T23:08:21", "action": "set_permission_level", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"level": "STANDARD"}}
+{"ts": "2026-12-13T23:08:21", "action": "list_files", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"dir": "."}}
+{"ts": "2026-12-13T23:08:21", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/PROGRESS.md"}}
+{"ts": "2026-12-13T23:08:21", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "needs_confirmation", "path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-13T23:08:21", "action": "write_file", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"path": "KAIN_STATE/_hands_test.txt"}}
+{"ts": "2026-12-13T23:08:21", "action": "read_file", "required_level": "READ_ONLY", "current_level": "STANDARD", "allowed": true, "details": {"path": "../../Windows/win.ini"}}
+{"ts": "2026-12-13T23:08:21", "action": "run_terminal_blocked", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": false, "details": {"blocked": "requires_ADMIN", "current": "STANDARD", "cmd": "curl http://example.com"}}
+{"ts": "2026-12-13T23:08:21", "action": "run_terminal", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"cmd": "echo kain-hands-ok"}}
+{"ts": "2026-12-13T23:08:24", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T23:08:25", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T23:08:26", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261213-230825-60ee89"}}
+{"ts": "2026-12-13T23:08:26", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": null}}
+{"ts": "2026-12-13T23:08:26", "action": "self_improve_propose", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T23:08:26", "action": "self_improve_approve", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "proposal": "kain_test_skill-20261213-230826-3ccb08"}}
+{"ts": "2026-12-13T23:08:26", "action": "self_improve_installed", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "backup": "D:\\KAIN CORP\\KAIN_AI\\KAIN_STATE\\self_improve\\backups\\kain_test_skill.20261213-230826.py"}}
+{"ts": "2026-12-13T23:08:26", "action": "self_improve_rollback", "required_level": "STANDARD", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill"}}
+{"ts": "2026-12-13T23:08:26", "action": "self_improve_rolled_back", "required_level": "ADMIN", "current_level": "STANDARD", "allowed": true, "details": {"skill": "kain_test_skill", "restored": "removed (there was no earlier version)"}}

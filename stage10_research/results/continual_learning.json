@@ -1,0 +1,159 @@
+{
+  "backend": "PyTorch XPU (Intel(R) Arc(TM) 140T GPU (16GB))",
+  "results": [
+    {
+      "strategy": "naive_finetune",
+      "history": [
+        {
+          "A_Astrophysics": 2.8876,
+          "B_MolecularBiology": 7.8009,
+          "C_Cryptography": 8.7112
+        },
+        {
+          "A_Astrophysics": 4.8769,
+          "B_MolecularBiology": 2.3967,
+          "C_Cryptography": 8.6375
+        },
+        {
+          "A_Astrophysics": 5.8612,
+          "B_MolecularBiology": 4.532,
+          "C_Cryptography": 2.6774
+        }
+      ],
+      "forgetting_A": 2.9736,
+      "avg_final_loss": 4.3569
+    },
+    {
+      "strategy": "grad_controlled",
+      "history": [
+        {
+          "A_Astrophysics": 2.4074,
+          "B_MolecularBiology": 6.7834,
+          "C_Cryptography": 7.8559
+        },
+        {
+          "A_Astrophysics": 3.2163,
+          "B_MolecularBiology": 2.3713,
+          "C_Cryptography": 8.1768
+        },
+        {
+          "A_Astrophysics": 4.522,
+          "B_MolecularBiology": 3.7602,
+          "C_Cryptography": 2.3894
+        }
+      ],
+      "forgetting_A": 2.1146,
+      "avg_final_loss": 3.5572
+    },
+    {
+      "strategy": "experience_replay",
+      "history": [
+        {
+          "A_Astrophysics": 2.6636,
+          "B_MolecularBiology": 7.4708,
+          "C_Cryptography": 7.934
+        },
+        {
+          "A_Astrophysics": 2.7928,
+          "B_MolecularBiology": 2.8345,
+          "C_Cryptography": 8.6884
+        },
+        {
+          "A_Astrophysics": 2.7713,
+          "B_MolecularBiology": 2.8727,
+          "C_Cryptography": 2.7205
+        }
+      ],
+      "forgetting_A": 0.1077,
+      "avg_final_loss": 2.7882
+    },
+    {
+      "strategy": "prioritized_replay",
+      "history": [
+        {
+          "A_Astrophysics": 2.6237,
+          "B_MolecularBiology": 7.5501,
+          "C_Cryptography": 8.2881
+        },
+        {
+          "A_Astrophysics": 3.1921,
+          "B_MolecularBiology": 2.8433,
+          "C_Cryptography": 8.7426
+        },
+        {
+          "A_Astrophysics": 4.0847,
+          "B_MolecularBiology": 3.9237,
+          "C_Cryptography": 3.0501
+        }
+      ],
+      "forgetting_A": 1.461,
+      "avg_final_loss": 3.6862
+    },
+    {
+      "strategy": "ewc",
+      "history": [
+        {
+          "A_Astrophysics": 2.5282,
+          "B_MolecularBiology": 7.178,
+          "C_Cryptography": 8.4271
+        },
+        {
+          "A_Astrophysics": 4.4935,
+          "B_MolecularBiology": 2.6694,
+          "C_Cryptography": 9.1118
+        },
+        {
+          "A_Astrophysics": 6.1437,
+          "B_MolecularBiology": 4.6095,
+          "C_Cryptography": 2.6792
+        }
+      ],
+      "forgetting_A": 3.6155,
+      "avg_final_loss": 4.4775
+    },
+    {
+      "strategy": "task_adapters",
+      "history": [
+        {
+          "A_Astrophysics": 4.5279,
+          "B_MolecularBiology": 5.4887,
+          "C_Cryptography": 6.8764
+        },
+        {
+          "A_Astrophysics": 5.5794,
+          "B_MolecularBiology": 4.6259,
+          "C_Cryptography": 7.0832
+        },
+        {
+          "A_Astrophysics": 5.6306,
+          "B_MolecularBiology": 5.5014,
+          "C_Cryptography": 5.7999
+        }
+      ],
+      "forgetting_A": 0.0,
+      "avg_final_loss": 4.9846
+    },
+    {
+      "strategy": "replay_ewc_consolidation",
+      "history": [
+        {
+          "A_Astrophysics": 2.6337,
+          "B_MolecularBiology": 7.3864,
+          "C_Cryptography": 8.7179
+        },
+        {
+          "A_Astrophysics": 3.2248,
+          "B_MolecularBiology": 2.6984,
+          "C_Cryptography": 9.0762
+        },
+        {
+          "A_Astrophysics": 3.0041,
+          "B_MolecularBiology": 2.8704,
+          "C_Cryptography": 2.8241
+        }
+      ],
+      "forgetting_A": 0.3704,
+      "avg_final_loss": 2.8995
+    }
+  ]
+}

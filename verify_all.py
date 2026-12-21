@@ -64,6 +64,30 @@ def _baseline_test_count() -> int | None:
     return int(match.group(1)) if match else None
 
 
+def fresh_clone_gate_results_valid(result: dict[str, Any]) -> bool:
+    """Accept a clean clone with all gates passing, or only G16 honestly unmet.
+
+    The captured clone snapshot can show G21 failing because a verifier writes
+    its result after evaluating G21. That one self-reference is ignored here.
+    """
+    gates = result.get("gates")
+    if not isinstance(gates, list):
+        return False
+    statuses = {gate.get("id"): gate.get("status") for gate in gates if isinstance(gate, dict)}
+    if set(statuses) != set(GATE_IDS) or len(gates) != len(GATE_IDS):
+        return False
+    failed = sum(status != "PASS" for status in statuses.values())
+    if result.get("failed") != failed:
+        return False
+    if failed == 0:
+        return all(status == "PASS" for status in statuses.values())
+    return (statuses.get("G16") == "FAIL"
+            and all(status == "PASS" for gate_id, status in statuses.items()
+                    if gate_id not in {"G16", "G21"})
+            and statuses.get("G21") in {"PASS", "FAIL"}
+            and failed <= 2)
+
+
 def _text_files() -> list[Path]:
     ignored = {".git", ".venv", "venv", "__pycache__", ".pytest_cache", ".fresh_clone_audit"}
     paths: list[Path] = []
@@ -211,8 +235,9 @@ def _run_gates() -> list[dict[str, Any]]:
     add("G04", overfit_check)
 
     def resume_check() -> tuple[bool, str]:
-        result = run_command([sys.executable, "-m", "pytest", "-q", "test_resume_equivalence.py"])
-        return result.returncode == 0, (result.stdout + result.stderr).strip()[-1000:] or "resume equivalence test missing"
+        result = run_command([sys.executable, "-m", "pytest", "-q",
+                              "test_resume_equivalence.py", "test_file_cursor_resume.py"])
+        return result.returncode == 0, (result.stdout + result.stderr).strip()[-1000:] or "model/data resume tests missing"
     add("G05", resume_check)
 
     def data_check() -> tuple[bool, str]:
@@ -267,7 +292,11 @@ def _run_gates() -> list[dict[str, Any]]:
     add("G11", training_log_check)
 
     def artifacts_check() -> tuple[bool, str]:
-        expected = [ROOT / "loss.png", ROOT / "samples.md", ROOT / "checkpoints" / "demo_train.pt"]
+        expected = [ROOT / "loss.png", ROOT / "samples.md",
+                    ROOT / "checkpoints" / "memmap_demo_train.pt",
+                    ROOT / "data" / "token_memmap" / "train.bin",
+                    ROOT / "data" / "token_memmap" / "val.bin",
+                    ROOT / "data" / "token_memmap" / "metadata.json"]
         missing = [str(path.relative_to(ROOT)) for path in expected if not path.is_file() or path.stat().st_size == 0]
         return not missing, f"missing or empty real training artifacts: {missing}" if missing else "loss plot, samples, and checkpoint are non-empty"
     add("G12", artifacts_check)
@@ -345,19 +374,12 @@ def _run_gates() -> list[dict[str, Any]]:
             setup_ok = (audit["requirements_install_exit"] == 0
                         and audit["guide_short_test_exit"] == 0
                         and audit["full_test_exit"] == 0)
-            # G21 can fail in the audit run captured by the clone because its
-            # result is written only after all gates finish. Ignore that one
-            # self-reference in the captured result; require the current run
-            # to validate the audit and require G16 to be its only real failure.
-            only_mastery_not_met = (statuses.get("G16") == "FAIL"
-                                    and all(value == "PASS" for key, value in statuses.items()
-                                            if key not in {"G16", "G21"})
-                                    and set(statuses) == set(GATE_IDS))
-            passed = setup_ok and only_mastery_not_met
+            child_gates_valid = fresh_clone_gate_results_valid(clone_result)
+            passed = setup_ok and child_gates_valid
             return passed, (f"fresh-clone setup exits install/guide/tests="
                             f"{audit['requirements_install_exit']}/{audit['guide_short_test_exit']}/{audit['full_test_exit']}; "
                             f"fresh verifier passes={clone_result['passed']}, fails={clone_result['failed']}, "
-                            f"G16 is the only non-meta gate failure={only_mastery_not_met}")
+                            f"child gate results valid={child_gates_valid}")
         except (OSError, KeyError, TypeError, json.JSONDecodeError) as exc:
             return False, f"fresh-clone evidence is incomplete ({type(exc).__name__})"
     add("G21", fresh_clone_check)

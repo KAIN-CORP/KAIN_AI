@@ -1,0 +1,2 @@
+{"ts": "2026-11-25T18:58:58", "event": "cycle_start", "topic": "Python test", "summary": "Topic: Python test"}
+{"ts": "2026-11-25T18:59:06", "event": "cycle_end", "ok": true, "topic": "Python test", "source": "offline://local", "before_loss": 5.6128, "after_loss": 5.6406, "promoted": true, "quiz_sample": "::::\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd", "summary": "promoted=True loss 5.613->5.641"}
