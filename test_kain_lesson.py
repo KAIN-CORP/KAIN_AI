@@ -9,6 +9,52 @@ from kain_lesson_pack import split_bundle
 from network import BrainConfig, BrainNetwork
 
 
+def test_adaptive_practice_and_quizzes():
+    from instruction_tutor import NAMES, fresh
+    class Bytes:
+        def encode(self, text):
+            return list(text.encode())
+    seen=set()
+    for seed in (77,78,79):
+        groups=fresh(Bytes(),seen,seed,dict.fromkeys(NAMES,12))
+        assert all(len(group)==12 for group in groups.values())
+    assert len(seen)==288
+
+
+def test_multiple_layers_and_stop(tmp_path):
+    from instruction_tutor import apply
+    cfg=BrainConfig(d_model=16,n_heads=2,n_layers=4,block_size=16,vocab_size=300)
+    first=BrainNetwork(cfg)
+    second=BrainNetwork(cfg)
+    untouched=first.blocks[0].ln_1.weight if hasattr(first.blocks[0],"ln_1") else next(first.blocks[0].parameters())
+    before=untouched.clone()
+    apply(first,dict(depth=3,block=second.blocks[-3:].state_dict()))
+    assert torch.equal(before,untouched)
+    for a,b in zip(first.blocks[-3:].parameters(),second.blocks[-3:].parameters()):
+        assert torch.equal(a,b)
+    rows=[([1,3,4,5,2],3)]
+    torch.save(dict(config=cfg.to_dict(),model=first.state_dict(),base="test",
+                    train=rows,val=rows,depth=3),tmp_path/"input.pt")
+    run(tmp_path,"cpu",stop=lambda: True)
+    assert not (tmp_path/"resume.pt").exists()
+
+
+def test_fresh_round_disjoint():
+    from continue_instruction import build, examples
+    from compare_instruction_rounds import held_out
+    class ByteTokenizer:
+        def encode(self, text):
+            return list(text.encode())
+    tok=ByteTokenizer()
+    train=build(tok)
+    prompts={tuple(ids[:cut]) for ids,cut in train}
+    old={tuple(tok.encode(f"User: {q}\nKAIN: ")) for seed,n in
+         [(731,2048),(174,192),(91731,300),(89721,300)] for q,_ in examples(seed,n)}
+    test={tuple(q) for rows in held_out(tok).values() for q,_ in rows}
+    assert len(prompts)==3072 and len(test)==192
+    assert prompts.isdisjoint(old) and test.isdisjoint(prompts | old)
+
+
 def test_expert_isolation(tmp_path):
     cfg = BrainConfig(d_model=16,n_heads=2,n_layers=2,block_size=16,vocab_size=300)
     model = BrainNetwork(cfg).eval()

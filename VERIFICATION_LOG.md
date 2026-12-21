@@ -65,3 +65,18 @@ Greedy correct 7 64
 Old before {'exact': 16, 'questions': 32, 'token_accuracy': 0.9852941176470589} after {'exact': 16, 'questions': 32, 'token_accuracy': 0.9852941176470589}
 15 passed in 25.77s
 ```
+
+## Additional CPU training
+
+Round two completed 3,072 new records. In a separate comparison with 24 previously unused prompts in each of eight groups, the base answered 0/192 exactly, the first candidate 11/192, and the second candidate 32/192. Older-answer retention was 16/32, 11/32 and 10/32 respectively. Neither candidate replaces the original.
+
+Selected local output
+```text
+round2 {'first': 6, 'last': 6, 'reverse': 0, 'repeat': 0, 'python_print': 0, 'larger': 7, 'expression': 8, 'reading': 5} 32 {'exact': 10, 'questions': 32, 'token_accuracy': 0.976890756302521}
+parameters 101875968 trainable 21263616
+resume 0 baseline {'pos': 0, 'loss': 1.556250990497265, 'accuracy': 0.6709486166007905, 'exact': 12, 'count': 181}
+{'pos': 1024, 'tokens': 6942, 'loss': 1.3921540604514095, 'accuracy': 0.708498023715415, 'exact': 24, 'count': 181}
+18 passed in 12.66s
+```
+
+Round three onwards uses three trainable blocks and targeted fresh practice. Each quiz is generated after the corresponding training pass. Repeated validation measures progress only. The new candidates remain offline. Resume an interrupted tutor with .\venv\Scripts\python.exe -u instruction_tutor.py from this folder only after the previous process exits.

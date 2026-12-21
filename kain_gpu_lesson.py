@@ -21,7 +21,7 @@ def digest(path):
         return hashlib.file_digest(f, "sha256").hexdigest()
 
 
-def run(folder: Path, device="cuda", limit=540, batch=16):
+def run(folder: Path, device="cuda", limit=540, batch=16, stop=None):
     start = time.monotonic()
     torch.manual_seed(33)
     source = folder / "input.pt"
@@ -30,8 +30,11 @@ def run(folder: Path, device="cuda", limit=540, batch=16):
     model = BrainNetwork(BrainConfig.from_dict(data["config"]))
     model.load_state_dict(data["model"])
     model.to(device).requires_grad_(False).eval()
-    block = model.blocks[-1].requires_grad_(True)
-    opt = torch.optim.AdamW(block.parameters(), lr=0.0001, betas=(0.9, 0.95), weight_decay=0.1)
+    depth = data.get("depth", 1)
+    if not 1 <= depth <= len(model.blocks):
+        raise ValueError("Invalid trainable depth")
+    block = (model.blocks[-1] if depth == 1 else model.blocks[-depth:]).requires_grad_(True)
+    opt = torch.optim.AdamW(block.parameters(), lr=data.get("lr",0.0001), betas=(0.9, 0.95), weight_decay=0.1)
     amp = device == "cuda"
     scaler = torch.amp.GradScaler("cuda", enabled=amp)
     rows = data["train"]
@@ -79,6 +82,9 @@ def run(folder: Path, device="cuda", limit=540, batch=16):
         log = [dict(pos=0, **baseline)]
     print("resume",pos,"baseline",log[0],flush=True)
     while pos < len(rows) and time.monotonic()-start < limit:
+        if stop and stop():
+            print("Safety stop. Keeping the last saved checkpoint.",flush=True)
+            break
         end = min(pos+batch,len(rows))
         opt.zero_grad(set_to_none=True)
         loss, _, y = forward(rows[pos:end])
@@ -100,7 +106,7 @@ def run(folder: Path, device="cuda", limit=540, batch=16):
             print(log[-1],flush=True)
             if result["loss"] < best:
                 best = result["loss"]
-                save(dict(base=data["base"],block=block.state_dict(),metrics=log[-1],baseline=log[0]),candidate)
+                save(dict(base=data["base"],depth=depth,block=block.state_dict(),metrics=log[-1],baseline=log[0]),candidate)
             save(dict(identity=identity,block=block.state_dict(),optimizer=opt.state_dict(),
                       scaler=scaler.state_dict(),pos=pos,tokens=tokens,best=best,log=log),resume)
             if time.monotonic()-start >= limit-5:
