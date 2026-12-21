@@ -13,6 +13,7 @@ from desktop_router import running, suggest
 STOP = "Stopped. Check KAIN's emergency stop and safety state."
 HELP = """Open Image to inspect a drawing. Correct it with /label red circle or restore with /undo.
 Try /suggest help me prepare lunch
+/lesson Repeat exactly: river moon tree   (experimental, may be wrong)
 /write Maya | moving our meeting to Friday
 /code sort   (or count, average)
 /cook oats   (or salad)
@@ -121,6 +122,12 @@ class Skills:
         self.folder.mkdir(exist_ok=True)
         if cmd == "/label":
             return self.correct(body)
+        if cmd == "/lesson":
+            if not body or backend.active_name != "KAIN 100M+ (Master)":
+                return "Select KAIN 100M and type /lesson followed by a short instruction."
+            from instruction_expert import load_expert, answer
+            expert = load_expert(backend.model, self.root)
+            return "Experimental answer — " + answer(expert, backend.tokenizer, body, self.root)
         if cmd == "/undo":
             if not self.previous.exists():
                 return "No previous drawing model available."

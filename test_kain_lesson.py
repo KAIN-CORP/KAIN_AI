@@ -1,10 +1,34 @@
 import hashlib
 import pytest
 import torch
+import json
+from instruction_expert import load_expert
 from colab_run_lesson import assemble
 from kain_gpu_lesson import run, digest
 from kain_lesson_pack import split_bundle
 from network import BrainConfig, BrainNetwork
+
+
+def test_expert_isolation(tmp_path):
+    cfg = BrainConfig(d_model=16,n_heads=2,n_layers=2,block_size=16,vocab_size=300)
+    model = BrainNetwork(cfg).eval()
+    original = tmp_path / "kain_100m_checkpoint.pt"
+    torch.save(model.state_dict(), original)
+    candidate = BrainNetwork(cfg)
+    folder = tmp_path / "data/local_instruction"
+    folder.mkdir(parents=True)
+    path = folder / "candidate.pt"
+    torch.save(dict(base=digest(original),block=candidate.blocks[-1].state_dict(),
+                    baseline={"loss":2},metrics={"loss":1}),path)
+    (folder / "comparison.json").write_text(json.dumps({"candidate_hash":digest(path)}))
+    x=torch.tensor([[4,9,2]])
+    before=model(x)[0].detach()
+    expert=load_expert(model,tmp_path)
+    assert not torch.equal(expert(x)[0],before)
+    assert torch.equal(model(x)[0],before)
+    path.write_bytes(b"bad")
+    with pytest.raises(ValueError,match="checksum"):
+        load_expert(model,tmp_path)
 
 
 def test_transfer(tmp_path):

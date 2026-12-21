@@ -55,3 +55,13 @@ python -m pytest -q --tb=short
 ```
 
 The 128 prompts use fresh inputs from the same templates. Old examples are a retention check. Exact match requires greedy token matches including EOS. The candidate is a block delta in data/local_instruction. Loading requires the original model. The 389 one-MiB parts were verified locally. No successful remote training or transfer has been established.
+
+## Isolated instruction weights
+
+The desktop /lesson command loads the experimental final block into a separate module registry after checking the base and candidate hashes. The test used CPU greedy decoding with a 32-token cap on 64 new prompts from seed 89721, excluding prior prompts from seeds 731, 174 and 91731. The retention check used the original 32 examples before and after. This checks isolation, not broad competence.
+
+```text
+Greedy correct 7 64
+Old before {'exact': 16, 'questions': 32, 'token_accuracy': 0.9852941176470589} after {'exact': 16, 'questions': 32, 'token_accuracy': 0.9852941176470589}
+15 passed in 25.77s
+```
