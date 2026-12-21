@@ -13,7 +13,7 @@ import sys
 import threading
 from pathlib import Path
 import tkinter as tk
-from tkinter import scrolledtext, ttk
+from tkinter import scrolledtext, ttk, filedialog, messagebox
 
 ROOT = Path(__file__).resolve().parent
 VENV_LIB_BIN = ROOT / "venv" / "Library" / "bin"
@@ -32,6 +32,8 @@ from kain_chat_assistant import KainKnowledgeIndex, looks_garbled, try_solve_mat
 from network import BrainConfig, BrainNetwork
 from state_manager import detect_best_device
 from tokenizer import DynamicTokenizer
+from desktop_skills import Skills, HELP, STOP
+from desktop_router import running
 
 
 class KainChatBackend:
@@ -44,6 +46,7 @@ class KainChatBackend:
         self.model = None
         self.tokenizer = None
         self.knowledge = KainKnowledgeIndex()
+        self.skills = Skills(ROOT)
         self.history: list[tuple[str, str]] = []
         self.smart_mode: bool = True
 
@@ -118,15 +121,13 @@ class KainChatBackend:
 
     def reply(self, prompt: str, max_tokens: int = 200) -> str:
         clean = prompt.strip()
-        if clean.lower().startswith("/teach ") and "|" in clean:
-            body = clean[7:]
-            q_part, a_part = body.split("|", 1)
-            q_part, a_part = q_part.strip(), a_part.strip()
-            if q_part and a_part:
-                self.knowledge.add_fact(q_part, a_part)
-                return f"Learned! When asked '{q_part}', I will remember: {a_part}"
-
         with self.lock:
+            if not running(ROOT):
+                return STOP
+            if self.smart_mode or clean.startswith("/"):
+                result = self.skills.handle(clean, self)
+                if result is not None:
+                    return result
             if not self.smart_mode:
                 ans = self._generate_neural(clean, max_tokens=max_tokens)
                 self.history.append((clean, ans))
@@ -192,7 +193,7 @@ class KainChatWindow:
         self.smart_var = tk.BooleanVar(value=True)
         tk.Checkbutton(
             top,
-            text="Smart Chat (Math + Memory)",
+            text="Smart Chat",
             variable=self.smart_var,
             command=self._toggle_smart,
             font=("Segoe UI", 9),
@@ -203,6 +204,19 @@ class KainChatWindow:
             activeforeground="#f5b942",
         ).pack(side=tk.RIGHT, padx=(0, 12))
 
+        bar = ttk.Frame(root)
+        bar.pack(fill=tk.X)
+        for title, action in [
+            ("Skills", lambda: self._append("sys", HELP + "\n")),
+            ("Open Image", self.open_image),
+            ("Suggest", lambda: self.prefill("/suggest ")),
+            ("Write", lambda: self.prefill("/write ")),
+            ("Python", lambda: self.prefill("/code ")),
+            ("Recipe", lambda: self.prefill("/cook ")),
+            ("Voice file", lambda: self.prefill("/speak ")),
+            ("Teach", lambda: self.prefill("/teach ")),
+        ]:
+            ttk.Button(bar, text=title, command=action).pack(side=tk.LEFT, expand=True, fill=tk.X)
         # Chat transcript
         self.chat_box = scrolledtext.ScrolledText(
             root,
@@ -277,7 +291,10 @@ class KainChatWindow:
         self.send_btn.configure(state=tk.DISABLED)
 
         def _worker():
-            msg = self.backend.load_model(choice)
+            try:
+                msg = self.backend.load_model(choice)
+            except Exception as exc:
+                msg = f"Model load failed ({type(exc).__name__}). Select another model. Skills remain available."
             self.root.after(0, lambda: self._on_loaded(msg))
 
         threading.Thread(target=_worker, daemon=True).start()
@@ -295,27 +312,52 @@ class KainChatWindow:
 
     def on_clear(self) -> None:
         self.backend.clear_history()
+        self.backend.skills.image = None
         self.chat_box.configure(state=tk.NORMAL)
         self.chat_box.delete("1.0", tk.END)
         self.chat_box.configure(state=tk.DISABLED)
 
+    def prefill(self, prefix: str) -> None:
+        self.entry.insert(0, prefix)
+        self.entry.focus_set()
+
+    def open_image(self) -> None:
+        if str(self.send_btn["state"]) == "disabled":
+            return
+        filename = filedialog.askopenfilename(filetypes=[("Images", "*.png *.jpg *.jpeg *.bmp *.webp")])
+        if filename:
+            self.run_task(lambda: self.backend.skills.inspect(Path(filename)))
+
     def on_send(self) -> None:
+        if str(self.send_btn["state"]) == "disabled":
+            return
         prompt = self.entry.get().strip()
         if not prompt:
+            return
+        if prompt.lower().split()[0] in ("/label", "/undo") and not messagebox.askyesno(
+                "Approve drawing model change", f"Apply {prompt} to the local drawing model?"):
             return
         self.entry.delete(0, tk.END)
         self._append("user", f"You: ")
         self._append("", f"{prompt}\n")
+        self.run_task(lambda: self.backend.reply(prompt))
+
+    def run_task(self, task) -> None:
         self.send_btn.configure(state=tk.DISABLED)
+        self.selector.configure(state=tk.DISABLED)
         self.status_var.set("KAIN is thinking...")
 
         def _worker():
-            ans = self.backend.reply(prompt)
+            try:
+                ans = task()
+            except Exception as exc:
+                ans = f"Could not complete this request ({type(exc).__name__}). See DESKTOP.md for help."
             self.root.after(0, lambda: self._on_reply(ans))
 
         threading.Thread(target=_worker, daemon=True).start()
 
     def _on_reply(self, ans: str) -> None:
+        self.selector.configure(state="readonly")
         self._append("kain", "KAIN: ")
         self._append("", f"{ans}\n\n")
         self.status_var.set(f"Ready ({self.backend.active_name})")
@@ -324,6 +366,7 @@ class KainChatWindow:
 
 
 def main() -> None:
+    torch.set_num_threads(min(4, torch.get_num_threads()))
     root = tk.Tk()
     KainChatWindow(root)
     root.mainloop()
