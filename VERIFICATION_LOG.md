@@ -31,3 +31,27 @@ Updated drawing model. Synthetic shape accuracy 90.8% to 92.5%, color 100.0% to 
 Restored the previous drawing model.
 ['image', 'write', 'code', 'code', 'image', 'cook', 'chat', 'image', 'voice', 'voice', 'chat', 'chat'] 9 of 12
 ```
+
+## KAIN instruction lesson, December 21, 2026
+
+The T4 reported CUDA True. Drive was unmounted. The upload timed out and the session disappeared before training. The same job completed on CPU. The original checkpoint hash remained unchanged. The final block was trained in evaluation mode with gradients enabled and dropout off. This is one pass over original, generated CC0 examples from kain_lesson_pack.py. No sealed test files were used. The desktop model remains unchanged because old answers regressed.
+
+Selected command output
+
+```text
+parameters 101875968 trainable 7087872
+resume 0 baseline {'pos': 0, 'loss': 9.855179701869195, 'accuracy': 0.05138339920948617, 'exact': 0, 'count': 181}
+{'pos': 1999, 'tokens': 11078, 'loss': 2.112129561632518, 'accuracy': 0.5968379446640316, 'exact': 8, 'count': 181}
+seconds 1168.39 best 2.112129561632518 records 1999 of 1999
+candidate.pt 47ca4d4cfceeda96682f49a5c606d81b5a8cf11fbb6a15dcfaa4aa9a45174d7b
+resume.pt 7a9964adba0d69a4e741e6e84ee9e8ed5cf1d450ce2f99564c82732bac160a6f
+
+.\venv\Scripts\python.exe -u evaluate_kain_lesson.py
+original {'fresh': {'exact': 0, 'questions': 128, 'token_accuracy': 0.05314685314685315}, 'old_examples': {'exact': 16, 'questions': 32, 'token_accuracy': 0.9852941176470589}}
+candidate {'fresh': {'exact': 16, 'questions': 128, 'token_accuracy': 0.5734265734265734}, 'old_examples': {'exact': 11, 'questions': 32, 'token_accuracy': 0.9761904761904762}}
+
+python -m pytest -q --tb=short
+14 passed in 27.89s
+```
+
+The 128 prompts use fresh inputs from the same templates. Old examples are a retention check. Exact match requires greedy token matches including EOS. The candidate is a block delta in data/local_instruction. Loading requires the original model. The 389 one-MiB parts were verified locally. No successful remote training or transfer has been established.
