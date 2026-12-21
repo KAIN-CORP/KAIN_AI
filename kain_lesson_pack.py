@@ -23,9 +23,16 @@ def split_bundle(bundle: Path) -> Path:
     return target
 
 
-def examples(seed: int, count: int):
+def examples(seed: int, count: int, *, expanded=False):
     rng = random.Random(seed)
     words = "river tree moon cat cloud fish blue garden star song bird lake sun frog sky road music apple lamp table book paper stone light green rain ocean red hill house dog horse".split()
+    if expanded:
+        words += ("boat hat bookcase tent gate lampstand park bike cup kite plane tower clock "
+                  "chair desk bowl box wall door frame ship trail shell rock beach bridge duck "
+                  "bear mouse fox owl wolf deer goat horsefly froglet rabbit nest feather sheep "
+                  "lion field farm forest flower rose seed grass leaf pond stream path cabin "
+                  "window pillow key applecart truck bus train car cart spoon fork plate bed "
+                  "basket bag ring shoe sock coat shirt scarf glove ball bench flag bell drum").split()
     for i in range(count):
         a, b, c = rng.sample(words, 3)
         x, y = rng.sample(range(1, 80), 2)

@@ -21,6 +21,20 @@ def test_adaptive_practice_and_quizzes():
     assert len(seen)==288
 
 
+def test_remaining_tutor_capacity():
+    from instruction_tutor import NAMES, fresh
+    class Bytes:
+        def encode(self, text):
+            return list(text.encode())
+    seen=set()
+    for number in range(4,9):
+        sizes={key:320 if key in ("expression","larger") else 480 for key in NAMES}
+        fresh(Bytes(),seen,95117+number,sizes)
+        fresh(Bytes(),seen,140810+number,dict.fromkeys(NAMES,24))
+    fresh(Bytes(),seen,201179,dict.fromkeys(NAMES,32))
+    assert len(seen)==5*(3520+192)+256
+
+
 def test_multiple_layers_and_stop(tmp_path):
     from instruction_tutor import apply
     cfg=BrainConfig(d_model=16,n_heads=2,n_layers=4,block_size=16,vocab_size=300)

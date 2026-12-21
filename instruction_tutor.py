@@ -13,7 +13,9 @@ NAMES=["first","last","reverse","repeat","python_print","larger","expression","r
 
 def fresh(tok, seen, seed, sizes):
     groups={key:[] for key in NAMES}
-    for i,(q,a) in enumerate(examples(seed,40000)):
+    # Preserve round 3's exact seed stream for replay. Later rounds need more
+    # than the original 32 x 31 distinct reading pairs.
+    for i,(q,a) in enumerate(examples(seed,40000,expanded=seed not in (95120,140813))):
         key=NAMES[i%8]
         if len(groups[key])>=sizes[key]:
             continue

@@ -80,3 +80,12 @@ resume 0 baseline {'pos': 0, 'loss': 1.556250990497265, 'accuracy': 0.6709486166
 ```
 
 Round three onwards uses three trainable blocks and targeted fresh practice. Each quiz is generated after the corresponding training pass. Repeated validation measures progress only. The new candidates remain offline. Resume an interrupted tutor with .\venv\Scripts\python.exe -u instruction_tutor.py from this folder only after the previous process exits.
+
+Round 3 processed 2,400 records and 16,017 answer tokens. The 192-question quiz returned 37 exact matches. The generator then exhausted its initial 32-word reading pool. Round 4 resumed with a wider vocabulary, keeping the previous round seed streams intact. Quiz difficulty can vary across vocabularies.
+
+```text
+seconds 156.84 best 1.234732287792349 records 2400 of 2400
+Round 3 exact 0.19270833333333334
+Round 4 training {'first': 480, 'last': 480, 'reverse': 480, 'repeat': 480, 'python_print': 480, 'larger': 320, 'expression': 320, 'reading': 480}
+19 passed in 9.44s
+```
