@@ -23,3 +23,14 @@
 - `network.py`, `tokenizer.py`, `core.py` — KAIN's own neural network and dynamic BPE tokenizer
 - `scale_model_100m.py`, `train_super_cycle.py`, `kain_instruct_trainer.py` — Training and Teach-Test-Reteach scripts
 - `exports/colab_bundle/` — Ready-to-run Google Colab T4 GPU training bundle
+
+
+## Documentation
+
+- [Customer setup](CUSTOMER_SETUP_GUIDE.md)
+- [Desktop guide](README_KAIN_DESKTOP.md)
+- [Training guide](TRAIN_GUIDE.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+
+Model checkpoints are not included in this repository. See the setup guide for model options. Keep local credentials and training data out of commits.
