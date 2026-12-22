@@ -34,6 +34,7 @@ from state_manager import detect_best_device
 from tokenizer import DynamicTokenizer
 from desktop_skills import Skills, HELP, STOP
 from desktop_router import running
+from word_tools import transform
 
 
 class KainChatBackend:
@@ -134,7 +135,7 @@ class KainChatBackend:
                 return ans
 
             # Smart Chat: 1) Exact Math Solver, 2) Verified Local Knowledge, 3) 101.9M Neural Model
-            math_ans = try_solve_math(clean)
+            math_ans = transform(clean) or try_solve_math(clean)
             if math_ans is not None:
                 self.history.append((clean, math_ans))
                 return math_ans

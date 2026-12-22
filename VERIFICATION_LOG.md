@@ -89,3 +89,15 @@ Round 3 exact 0.19270833333333334
 Round 4 training {'first': 480, 'last': 480, 'reverse': 480, 'repeat': 480, 'python_print': 480, 'larger': 320, 'expression': 320, 'reading': 480}
 19 passed in 9.44s
 ```
+
+## 2026-12-22 daily check
+The six locally saved rounds processed 18,031 exercises and 110,315 supervised tokens including discarded attempts. Three consecutive stalled rounds ended the run. Round 3 remained the candidate. The final exam was 37/256. The separate daily check generated 100 distinct prompts and recorded raw model answers before adding Smart Chat word operations.
+
+```text
+16 {'first': [1, 13], 'last': [1, 13], 'reverse': [0, 12], 'repeat': [0, 12], 'python_print': [0, 13], 'larger': [5, 12], 'expression': [9, 12], 'reading': [0, 13]}
+21 passed in 10.22s
+2 passed in 0.33s
+100 100 50 50
+```
+
+The last line counts prompts, unique prompts, supported word operations and correct tool outputs on a replay. Tool results do not count toward neural accuracy. Run daily_instruction.py once per India calendar day. It reuses the saved result on repeat calls and excludes earlier daily prompts on later dates.
