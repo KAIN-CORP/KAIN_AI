@@ -1,0 +1,79 @@
+*{box-sizing:border-box}
+:root{font:15px "Segoe UI",system-ui,sans-serif;color:#20202e;--muted:#737484;--line:#e7e6ef;--purple:#6346e7}
+body{margin:0;display:flex;height:100dvh;overflow:hidden}
+button,select,textarea,input{font:inherit;color:inherit}
+button,select{background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;font-weight:500}
+button:hover{background:#edebf7}button:disabled{opacity:.5;cursor:default}
+button:focus-visible,select:focus-visible{outline:2px solid #8868f6}
+svg{flex:none}
+aside{width:255px;flex:none;background:#f7f7fb;border-right:1px solid var(--line);padding:24px 16px 16px;display:flex;flex-direction:column;gap:5px;font-size:14px}
+.brand{display:flex;align-items:center;gap:10px;font-size:21px;letter-spacing:2px;font-weight:750;padding:0 8px 22px}
+#new{background:var(--purple);color:white;padding:12px 16px;box-shadow:0 3px 7px #5743c321;font-weight:600}
+#new:hover,#send:hover{background:#5033cc}
+.over{margin:26px 10px 10px;font-size:11px;font-weight:650;letter-spacing:1.15px;text-transform:uppercase;color:var(--muted)}
+nav{overflow:auto;flex:1;color:#525265}
+nav div{display:flex;border-radius:9px;margin-bottom:3px}
+nav div:hover,nav .current{color:#5534d9;background:#ebe8ff}
+nav button:first-child{min-width:0;flex:1}
+nav span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav button+button{opacity:0}nav div:hover button,nav button:focus-visible,nav .current button{opacity:1}
+.system{padding:20px 10px 6px;display:flex;gap:12px;border-top:1px solid var(--line);margin-top:12px;align-items:center;font-size:13px}
+.dot{height:8px;width:8px;border-radius:50%;background:#e39937;box-shadow:0 0 0 4px #e3993717}.online .dot{background:#17a779;box-shadow:0 0 0 4px #17a77916}
+small{display:block;font-size:12px;font-weight:400;color:var(--muted);margin-top:4px}
+main{display:flex;flex-direction:column;flex:1;min-width:0;background:radial-gradient(ellipse at 50% 33%,#f6f4ff65,transparent 60%),white}
+header{height:74px;flex:none;padding:0 26px;display:flex;align-items:center;gap:16px;border-bottom:1px solid #eeeef4}
+select{max-width:45%;font-weight:650;font-size:15px;padding:8px 6px;outline-offset:2px}
+.modes{margin-left:auto;display:flex;border-radius:12px;background:#f3f3f8;padding:4px}
+.modes button{color:#696a78;font-size:13px;padding:7px 13px;border-radius:9px}
+.modes .active{color:#5236cf;background:white;box-shadow:0 1px 4px #2421441c}
+#export,#attach,#tools{color:#636576}
+#scroll{flex:1;overflow-y:auto;display:flex;flex-direction:column}
+#welcome,#log,footer{width:min(800px,92%);margin:0 auto}
+#welcome{text-align:center;margin:auto;padding:15px 0 40px}
+canvas{display:block;margin:auto;width:min(325px,42vw);height:clamp(104px,23vh,218px);object-fit:contain}
+h1{font-weight:600;letter-spacing:-1.8px;font-size:clamp(30px,3.3vw,46px);margin:6px 0 9px}
+p{margin:0;color:var(--muted);line-height:1.6}
+#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:38px auto 0;max-width:736px}
+#cards button{flex-direction:column;align-items:start;gap:4px;padding:18px;background:#fff;border:1px solid var(--line);border-radius:17px;text-align:left;box-shadow:0 4px 14px #28274f05}
+#cards button:hover{border-color:#b7a7ff;box-shadow:0 5px 16px #6346e712;transform:translateY(-2px)}
+#cards svg{color:#714fe6;margin-bottom:11px;background:#f0ecff;padding:7px;width:35px;height:35px;border-radius:11px}
+#cards button:nth-child(2) svg{color:#237cc1;background:#e8f4ff}
+#cards button:nth-child(3) svg{color:#098872;background:#e2f7f1}
+#cards strong{font-size:14px;font-weight:600}#cards span{color:var(--muted);font-size:13px;font-weight:400}
+footer{padding:10px 0 20px}
+form{border-radius:22px;padding:16px 17px 11px;background:white;border:1px solid #dcdbe8;box-shadow:0 5px 22px #27214a0c,0 1px 4px #27214a08}
+form:focus-within{border-color:#aa9afa;box-shadow:0 4px 25px #6042df10}
+textarea{width:100%;resize:none;line-height:24px;outline:none;border:0;padding:2px 5px;max-height:125px;min-height:44px;font-size:16px}
+.actions,.note,#preview,.heading{display:flex;align-items:center;gap:6px}
+#tools{font-size:13px;gap:7px}#hint{font-size:12px;color:var(--muted);margin-left:auto;margin-right:8px}
+#send{background:var(--purple);color:white;border-radius:13px;padding:11px}
+.note{justify-content:center;color:var(--muted);font-size:12px;margin-top:13px}.note svg{width:14px}
+#log{padding:14px 4px 25px}#log:empty{display:none}
+article{margin:22px 0;overflow-wrap:anywhere;line-height:1.65;white-space:pre-wrap}
+.user{background:#f0edff;margin-left:auto;width:fit-content;max-width:85%;border-radius:20px 20px 5px 20px;padding:12px 18px}
+.bot b{display:flex;align-items:center;gap:8px;margin-bottom:8px;color:#5a3cd6}
+.bot button{display:inline-flex;padding:6px;color:var(--muted);margin-top:7px}
+.bot div{white-space:pre-wrap}
+#preview{padding:2px 4px 10px}#preview img{width:58px;height:48px;object-fit:contain}#preview span{overflow:hidden;text-overflow:ellipsis}
+#error{color:#9e3434;font-size:14px;padding:5px}
+dialog{border:1px solid var(--line);border-radius:22px;width:min(440px,92%);padding:22px;color:inherit;box-shadow:0 25px 90px #17103130}
+dialog::backdrop{background:#17112e50}.heading{justify-content:space-between}h2{margin:0;font-size:21px}
+#detail button{width:100%;padding:13px;text-align:left}#detail p{margin:12px 0}
+#detail input{width:100%;padding:12px;margin:5px 0;border:1px solid var(--line);border-radius:9px}
+#detail .primary{background:var(--purple);color:white;justify-content:center;margin-top:10px}
+#menu,#close,#shade,[hidden]{display:none!important}
+@media(max-width:900px){
+aside{display:none;position:fixed;inset:0 auto 0 0;z-index:3}body.open aside{display:flex}
+body.open #shade{display:block!important;position:fixed;inset:0;background:#26243a55;z-index:2;border-radius:0}
+#menu,#close{display:flex!important}#close{margin-left:auto}
+header{gap:4px;padding:0 10px;height:63px}select{max-width:32%;font-size:13px}
+.modes button{font-size:12px;padding:6px 8px}#hint{visibility:hidden}
+}
+@media(max-width:600px){
+#cards{display:flex;flex-direction:column;margin:22px auto 0;gap:8px}
+#cards button{flex-direction:row;align-items:center;padding:10px 14px;gap:12px}
+#cards svg{margin:0;width:30px;height:30px}#cards span,#export{display:none}
+#welcome{padding:10px 0}canvas{width:225px;height:135px}
+p{font-size:14px}footer{padding-bottom:9px}form{padding:12px}.note{margin-top:6px}
+select{min-width:0;flex:1}.modes{flex:none}#menu{padding:6px}
+}

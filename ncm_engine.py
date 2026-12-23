@@ -61,7 +61,7 @@ class KainNCMEngine:
 
         # Load tokenizer from 5.5M model checkpoint
         teacher_path = ROOT_DIR / "kain_checkpoint.pt"
-        teacher_data = torch.load(str(teacher_path), map_location="cpu", weights_only=False)
+        teacher_data = torch.load(str(teacher_path), map_location="cpu", weights_only=True)
         self.tokenizer = DynamicTokenizer.from_state(teacher_data["tokenizer"])
         self.vocab_size = self.tokenizer.vocab_size
 
@@ -78,7 +78,7 @@ class KainNCMEngine:
         # Load Semantic Trunk
         self.trunk = SemanticTrunkModule(self.cfg, n_layers=6).to(self.device)
         if TRUNK_CKPT.exists():
-            data = torch.load(TRUNK_CKPT, map_location=self.device, weights_only=False)
+            data = torch.load(TRUNK_CKPT, map_location=self.device, weights_only=True)
             if isinstance(data, dict) and "model" in data:
                 # Extract trunk weights from model dict
                 trunk_state = self.trunk.state_dict()
@@ -103,7 +103,7 @@ class KainNCMEngine:
         expert_path = EXPERTS_DIR / f"{domain}.pt"
         expert = CorticalModule(self.cfg, n_layers=5).to(self.device)
         if expert_path.exists():
-            expert.load_state_dict(torch.load(expert_path, map_location=self.device, weights_only=False))
+            expert.load_state_dict(torch.load(expert_path, map_location=self.device, weights_only=True))
         expert.eval()
         self.experts[domain] = expert
         return expert

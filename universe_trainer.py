@@ -189,7 +189,7 @@ class UniverseProfessor:
 
         # Load Tokenizer
         teacher_path = ROOT_DIR / "kain_checkpoint.pt"
-        teacher_data = torch.load(str(teacher_path), map_location="cpu", weights_only=False)
+        teacher_data = torch.load(str(teacher_path), map_location="cpu", weights_only=True)
         self.tokenizer = DynamicTokenizer.from_state(teacher_data["tokenizer"])
         self.vocab_size = self.tokenizer.vocab_size
 
@@ -210,7 +210,7 @@ class UniverseProfessor:
         # Load weights from base checkpoint
         base_ckpt = ROOT_DIR / "kain_100m_checkpoint.pt"
         if base_ckpt.exists():
-            base_data = torch.load(str(base_ckpt), map_location="cpu", weights_only=False)
+            base_data = torch.load(str(base_ckpt), map_location="cpu", weights_only=True)
             model_dict = base_data.get("model", {})
             trunk_state = self.trunk.state_dict()
             for k, v in model_dict.items():
@@ -241,7 +241,7 @@ class UniverseProfessor:
         expert_path = EXPERTS_DIR / f"{domain}.pt"
         if expert_path.exists():
             log.info(f"Continuing optimization on existing expert weights: {expert_path.name}")
-            expert.load_state_dict(torch.load(str(expert_path), map_location=self.device, weights_only=False))
+            expert.load_state_dict(torch.load(str(expert_path), map_location=self.device, weights_only=True))
 
         expert.train()
         # Optimizer solely for expert (Trunk is completely frozen)

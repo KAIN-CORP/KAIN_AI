@@ -280,7 +280,7 @@ class AsynchronousCrystallizer:
         # Initialize Trunk from Base Checkpoint if available
         if os.path.exists(base_ckpt_path):
             log.info(f"Transferring weights from base checkpoint ({Path(base_ckpt_path).name}) into Semantic Trunk...")
-            base_data = torch.load(base_ckpt_path, map_location="cpu", weights_only=False)
+            base_data = torch.load(base_ckpt_path, map_location="cpu", weights_only=True)
             model_state = base_data.get("model", {})
             trunk_state = self.trunk.state_dict()
             transferred = 0
@@ -305,7 +305,7 @@ class AsynchronousCrystallizer:
         expert_path = EXPERTS_DIR / f"{domain}.pt"
         if expert_path.exists():
             log.info(f"Loading existing expert weights from {expert_path.name}...")
-            expert.load_state_dict(torch.load(expert_path, map_location=self.device, weights_only=False))
+            expert.load_state_dict(torch.load(expert_path, map_location=self.device, weights_only=True))
 
         # Joint Optimizer: Trunk + Expert (~80.6M active parameters)
         active_params = list(self.trunk.parameters()) + list(expert.parameters())

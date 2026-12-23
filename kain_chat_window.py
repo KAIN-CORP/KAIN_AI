@@ -61,7 +61,7 @@ class KainChatBackend:
                 tok_path = ROOT / "foundation_programme" / "data" / "tokenizer.json"
                 ckpt_path = ROOT / "foundation_programme" / "checkpoints" / "ckpt_constitutional.pt"
                 tok = DynamicTokenizer.from_state(json.loads(tok_path.read_text(encoding="utf-8")))
-                ckpt = torch.load(ckpt_path, map_location="cpu")
+                ckpt = torch.load(ckpt_path, map_location="cpu", weights_only=True)
                 cfg = BrainConfig.from_dict(ckpt["config"])
                 m = BrainNetwork(cfg).to(self.device)
                 m.load_state_dict(ckpt["model"])

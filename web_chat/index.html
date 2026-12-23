@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KAIN · Local chat</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<aside id="rail">
+<div class="brand"><svg width="34" height="34" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="12" fill="#6546ED"/><path d="M10 9v22h5V9zm7 11L27 9h6L23 20l10 11h-6z" fill="white"/></svg>KAIN<button id="close" aria-label="Close sidebar" data-icon="close"></button></div>
+<button id="new" data-icon="plus">New chat</button>
+<div class="over">Conversations</div><nav id="recent"></nav>
+<button id="skills" data-icon="grid">Skills</button>
+<button id="memory" data-icon="learn">Teach KAIN</button>
+<div class="system"><span class="dot"></span><div><strong id="health">Loading model</strong><small id="device">On this computer</small></div></div>
+</aside><button id="shade" aria-label="Dismiss sidebar"></button>
+<main>
+<header><button id="menu" aria-label="Menu" data-icon="menu"></button><select id="model" aria-label="Choose model"><option>KAIN 100M</option></select>
+<div class="modes"><button id="smart" class="active" title="Use memory, math and the model">Smart chat</button><button id="neural" title="Chat directly with the neural model">Neural only</button></div>
+<button data-icon="download" id="export" title="Save conversation" aria-label="Download chat"></button></header>
+<div id="scroll">
+<section id="welcome"><canvas width="640" height="410" aria-hidden="true"></canvas><h1>What’s on your mind?</h1>
+<p>Ask KAIN a question or pick a starting point.</p>
+<div id="cards">
+<button data-icon="math" data-prompt="What is 15% of 400?"><strong>Solve a problem</strong><span>Calculate a percentage</span></button>
+<button data-icon="code" data-prompt="/code sort"><strong>Explore Python</strong><span>Sort a list of numbers</span></button>
+<button data-icon="image" id="draw"><strong>Inspect an image</strong><span>Identify shapes and colors</span></button>
+</div></section>
+<div id="log" role="log" aria-live="polite"></div></div>
+<footer><div id="error" role="alert"></div>
+<form id="composer"><div id="preview" hidden><img alt="Selected image"><span></span><button type="button" data-icon="close" id="remove" aria-label="Remove image"></button></div>
+<textarea id="input" rows="1" maxlength="1500" aria-label="Message KAIN" placeholder="Message KAIN…"></textarea>
+<div class="actions"><button type="button" id="attach" title="Attach a drawing" aria-label="Attach image" data-icon="clip"></button><input hidden id="file" type="file" accept="image/jpeg,image/png,image/webp,image/bmp">
+<button type="button" data-icon="grid" id="tools">Skills</button><span id="hint">Enter to send</span><button id="send" aria-label="Send message" data-icon="up" disabled></button></div></form>
+<div class="note" data-icon="lock">Local on this PC · KAIN can make mistakes</div></footer>
+</main>
+<dialog><div class="heading"><h2></h2><button id="dismiss" data-icon="close" aria-label="Close"></button></div><div id="detail"></div></dialog></body></html>

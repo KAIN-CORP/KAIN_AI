@@ -101,3 +101,18 @@ The six locally saved rounds processed 18,031 exercises and 110,315 supervised t
 ```
 
 The last line counts prompts, unique prompts, supported word operations and correct tool outputs on a replay. Tool results do not count toward neural accuracy. Run daily_instruction.py once per India calendar day. It reuses the saved result on repeat calls and excludes earlier daily prompts on later dates.
+
+## Round 7 on Colab T4
+The CLI returned no trainer logs. A second read of the remote checkpoint confirmed completion. The remote and local SHA-256 values matched. Drive was unmounted. The previous candidate remains unchanged. Runtime duration was not measured independently.
+
+```text
+CUDA True Tesla T4
+KAIN resume.pt 255203913 877c04b7d86ae84b420f608046df39d22f93bf52958158fe07e4de99e7ef28bf
+KAIN {'pos': 0, 'loss': 1.2346725106946093, 'accuracy': 0.7440711462450593, 'exact': 35, 'count': 181} {'pos': 7296, 'tokens': 55720, 'loss': 1.459501970073451, 'accuracy': 0.7233201581027668, 'exact': 44, 'count': 181} 1.2346725106946093
+Round 7 records 7296 answer tokens 55720 best loss 1.2346725106946093
+[colab] Session terminated.
+[colab] No active sessions.
+21 passed in 11.89s
+```
+
+The same 100 fresh generated prompts produced 20 exact text answers in each round. The older 32 examples went from 10 to 9 correct. See data/gpu7/answers.md and data/gpu7/comparison.json. The transfer used half-precision weights, restored into a float32 model. Keep the older weights for deployment.

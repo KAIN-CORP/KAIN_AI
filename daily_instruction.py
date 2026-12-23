@@ -22,6 +22,13 @@ def questions(tok, day, previous):
         fresh(tok,seen,95117+number,sizes)
         fresh(tok,seen,140810+number,dict.fromkeys(NAMES,24))
     fresh(tok,seen,201177,dict.fromkeys(NAMES,32))
+    gpu_pack=DATA/"gpu7/input.pt"
+    if gpu_pack.exists():
+        data=torch.load(gpu_pack,map_location="cpu",weights_only=True,mmap=True)
+        seen.update(tuple(ids[:cut]) for ids,cut in data["train"])
+    comparison=DATA/"gpu7/comparison.json"
+    if comparison.exists() and day!="7180317":
+        seen.update(prefix(row["prompt"]) for row in json.loads(comparison.read_text())["questions"])
     seen.update(prefix(q) for q in previous)
     seed=int(day.replace("-",""))
     rng=random.Random(seed)

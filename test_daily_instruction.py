@@ -2,6 +2,14 @@ from word_tools import transform
 from daily_instruction import questions
 
 
+def test_numeric_comparison():
+    assert transform("Which number is smaller: -2.21 or -2.20?")=="-2.21"
+    assert transform("What is bigger, 9007199254740993 vs 9007199254740992?")=="9007199254740993"
+    assert transform("Which is greater, 0.5 and .50?")=="Both numbers are equal."
+    assert transform("Which is larger, 2 kg or 3 g?") is None
+    assert transform("Which is larger, 12 or 43? Reply with the number.")=="43"
+
+
 def test_word_tools():
     assert transform("Repeat exactly: Teal   café!")=="Teal   café!"
     assert transform("Reverse the word order: Hello two worlds now")=="now worlds two Hello"
